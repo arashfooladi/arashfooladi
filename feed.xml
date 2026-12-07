@@ -5,8 +5,16 @@
     <link>https://arashfooladi.ir/journal/</link>
     <description>دفتر یادداشت آرش فولادی درباره برنامه‌نویسی، هوش مصنوعی، فناوری و علایق شخصی، نوشته‌هایی از تجربه ساختن و یاد گرفتن.</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0330</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0330</lastBuildDate>
     <atom:link href="https://arashfooladi.ir/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>مدل‌های تازهٔ هوش مصنوعی؛ از Juice-1 تا MiniMax M4</title>
+      <link>https://arashfooladi.ir/journal/juice-1-minimax-m4-open-weights/</link>
+      <guid isPermaLink="true">https://arashfooladi.ir/journal/juice-1-minimax-m4-open-weights/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0330</pubDate>
+      <description>یادداشتی کوتاه دربارهٔ مدل طراحی Juice-1، عرضهٔ MiniMax M4 و اینکه وزن‌های باز Qwen4 چه فرقی با دسترسی از طریق API دارند.</description>
+      <category>هوش مصنوعی</category>
+    </item>
     <item>
       <title>جست‌وجوی زنده و تلهٔ پاسخ‌های دیررس</title>
       <link>https://arashfooladi.ir/journal/async-search-race-conditions/</link>

@@ -1,0 +1,229 @@
+<!doctype html>
+<!-- Generated from a journal/_posts Markdown file. -->
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مدل‌های تازهٔ هوش مصنوعی؛ از Juice-1 تا MiniMax M4 | آرش فولادی</title>
+  <meta name="description" content="یادداشتی کوتاه دربارهٔ مدل طراحی Juice-1، عرضهٔ MiniMax M4 و اینکه وزن‌های باز Qwen4 چه فرقی با دسترسی از طریق API دارند.">
+  <link rel="canonical" href="https://arashfooladi.ir/journal/juice-1-minimax-m4-open-weights/">
+  <link rel="stylesheet" href="/assets/css/fonts.css?v=ascii-20261015">
+  <link rel="stylesheet" href="/assets/css/site.css?v=review-20261104">
+  <link rel="stylesheet" href="/assets/css/journal.css?v=topics-20261127">
+  <meta name="author" content="آرش فولادی">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@arashfooladiorg">
+  <meta name="twitter:creator" content="@arashfooladiorg">
+  <meta name="twitter:title" content="مدل‌های تازهٔ هوش مصنوعی؛ از Juice-1 تا MiniMax M4 | آرش فولادی">
+  <meta name="twitter:description" content="یادداشتی کوتاه دربارهٔ مدل طراحی Juice-1، عرضهٔ MiniMax M4 و اینکه وزن‌های باز Qwen4 چه فرقی با دسترسی از طریق API دارند.">
+  <meta name="twitter:image" content="https://arashfooladi.ir/assets/images/social/journal.png">
+  <meta name="twitter:image:alt" content="نوشته‌های آرش فولادی">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="مدل‌های تازهٔ هوش مصنوعی؛ از Juice-1 تا MiniMax M4 | آرش فولادی">
+  <meta property="og:description" content="یادداشتی کوتاه دربارهٔ مدل طراحی Juice-1، عرضهٔ MiniMax M4 و اینکه وزن‌های باز Qwen4 چه فرقی با دسترسی از طریق API دارند.">
+  <meta property="og:url" content="https://arashfooladi.ir/journal/juice-1-minimax-m4-open-weights/">
+  <meta property="og:site_name" content="آرش فولادی">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:image" content="https://arashfooladi.ir/assets/images/social/journal.png">
+  <meta property="og:image:secure_url" content="https://arashfooladi.ir/assets/images/social/journal.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="نوشته‌های آرش فولادی">
+  <meta property="article:published_time" content="2026-12-07">
+  <meta property="article:modified_time" content="2026-12-07">
+  <meta property="article:author" content="https://arashfooladi.ir/">
+  <meta property="article:section" content="هوش مصنوعی">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+  <link rel="alternate" type="application/rss+xml" title="نوشته‌های آرش فولادی" href="/feed.xml">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://arashfooladi.ir/#website",
+      "url": "https://arashfooladi.ir/",
+      "name": "آرش فولادی",
+      "alternateName": "Arash Fooladi",
+      "inLanguage": "fa",
+      "publisher": {
+        "@id": "https://arashfooladi.ir/#arash-fooladi"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://arashfooladi.ir/#arash-fooladi",
+      "name": "آرش فولادی",
+      "alternateName": [
+        "Arash Fooladi",
+        "ارش فولادی"
+      ],
+      "url": "https://arashfooladi.ir/",
+      "image": "https://arashfooladi.ir/assets/images/arash-fooladi-logo.jpg",
+      "description": "طراحی و ساخت فروشگاه‌های آنلاین و توسعه نرم‌افزار؛ دانشجوی علوم کامپیوتر.",
+      "knowsLanguage": [
+        "fa",
+        "en"
+      ],
+      "sameAs": [
+        "https://github.com/arashfooladi",
+        "https://www.linkedin.com/in/arashfooladi",
+        "https://x.com/arashfooladiorg",
+        "https://dev.to/arashfooladi",
+        "https://hashnode.com/@arashfooladi",
+        "https://www.instagram.com/arashfooladi_/",
+        "https://t.me/onewith_aklilighalb"
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://arashfooladi.ir/journal/juice-1-minimax-m4-open-weights/#image",
+      "url": "https://arashfooladi.ir/assets/images/social/journal.png",
+      "contentUrl": "https://arashfooladi.ir/assets/images/social/journal.png",
+      "width": 1200,
+      "height": 630,
+      "caption": "نوشته‌های آرش فولادی"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://arashfooladi.ir/journal/juice-1-minimax-m4-open-weights/#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://arashfooladi.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "نوشته‌ها",
+          "item": "https://arashfooladi.ir/journal/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "مدل‌های تازهٔ هوش مصنوعی؛ از Juice-1 تا MiniMax M4",
+          "item": "https://arashfooladi.ir/journal/juice-1-minimax-m4-open-weights/"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://arashfooladi.ir/journal/juice-1-minimax-m4-open-weights/#article",
+      "headline": "مدل‌های تازهٔ هوش مصنوعی؛ از Juice-1 تا MiniMax M4",
+      "description": "یادداشتی کوتاه دربارهٔ مدل طراحی Juice-1، عرضهٔ MiniMax M4 و اینکه وزن‌های باز Qwen4 چه فرقی با دسترسی از طریق API دارند.",
+      "url": "https://arashfooladi.ir/journal/juice-1-minimax-m4-open-weights/",
+      "mainEntityOfPage": {
+        "@id": "https://arashfooladi.ir/journal/juice-1-minimax-m4-open-weights/#webpage"
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "inLanguage": "fa",
+      "author": {
+        "@id": "https://arashfooladi.ir/#arash-fooladi"
+      },
+      "publisher": {
+        "@id": "https://arashfooladi.ir/#arash-fooladi"
+      },
+      "image": {
+        "@id": "https://arashfooladi.ir/journal/juice-1-minimax-m4-open-weights/#image"
+      },
+      "wordCount": 221,
+      "isAccessibleForFree": true,
+      "articleSection": "هوش مصنوعی",
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://arashfooladi.ir/journal/#blog",
+        "url": "https://arashfooladi.ir/journal/",
+        "name": "نوشته‌های آرش فولادی"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://arashfooladi.ir/journal/juice-1-minimax-m4-open-weights/#webpage",
+      "url": "https://arashfooladi.ir/journal/juice-1-minimax-m4-open-weights/",
+      "name": "مدل‌های تازهٔ هوش مصنوعی؛ از Juice-1 تا MiniMax M4 | آرش فولادی",
+      "description": "یادداشتی کوتاه دربارهٔ مدل طراحی Juice-1، عرضهٔ MiniMax M4 و اینکه وزن‌های باز Qwen4 چه فرقی با دسترسی از طریق API دارند.",
+      "inLanguage": "fa",
+      "isPartOf": {
+        "@id": "https://arashfooladi.ir/#website"
+      },
+      "dateModified": "2026-12-07",
+      "primaryImageOfPage": {
+        "@id": "https://arashfooladi.ir/journal/juice-1-minimax-m4-open-weights/#image"
+      },
+      "breadcrumb": {
+        "@id": "https://arashfooladi.ir/journal/juice-1-minimax-m4-open-weights/#breadcrumbs"
+      },
+      "mainEntity": {
+        "@id": "https://arashfooladi.ir/journal/juice-1-minimax-m4-open-weights/#article"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body class="note-page">
+<a class="skip-link" href="#article">رفتن به متن نوشته</a>
+<header class="site-header"><nav class="container nav" aria-label="ناوبری اصلی"><a class="brand" href="/" aria-label="صفحه اصلی آرش فولادی"><img src="/assets/images/icon-192.png" width="44" height="44" alt="آرش فولادی"></a><ul><li><a href="/">خانه</a></li><li><a href="/projects/">پروژه‌ها</a></li><li><a href="/journal/" aria-current="page">نوشته‌ها</a></li></ul></nav></header>
+<main>
+  <header class="page-heading note-heading">
+    <div class="reading-container">
+      <nav aria-label="مسیر صفحه" class="breadcrumbs"><a href="/">خانه</a><span aria-hidden="true">/</span><a href="/journal/">نوشته‌ها</a><span aria-hidden="true">/</span><span aria-current="page">مدل‌های تازهٔ هوش مصنوعی؛ از Juice-1 تا MiniMax M4</span></nav>
+      <h1>مدل‌های تازهٔ هوش مصنوعی؛ از Juice-1 تا MiniMax M4</h1>
+      <div class="article-meta">
+        <a href="/#about" rel="author">نوشته آرش فولادی</a>
+        <span>تاریخ انتشار: <time datetime="2026-12-07">۱۶ آذر ۱۴۰۵</time></span>
+        <a href="/journal/#topic-ai">هوش مصنوعی</a>
+      </div>
+    </div>
+  </header>
+  <div class="container reading-layout note-layout">
+    <aside class="reading-sidebar"><nav aria-label="فهرست صفحه"><details class="page-contents" open><summary>در این صفحه</summary><ul><li><a href="#section-1">Juice-1 برای طراحی وب</a></li><li><a href="#section-2">MiniMax M4 فعلاً از طریق سرویس MiniMax</a></li><li><a href="#section-3">وزن‌های باز در عمل</a></li></ul></details></nav></aside>
+    <article class="prose note-copy" id="article" tabindex="-1">
+<p>در چند روز اول دسامبر، سه خبر از هوش مصنوعی توجهم را جلب کرد. یکی دربارهٔ طراحی وب بود، یکی دربارهٔ مدل تازهٔ MiniMax و سومی دربارهٔ مدلی که فایل‌هایش همین حالا قابل دانلودند.</p>
+<h2 id="section-1">Juice-1 برای طراحی وب</h2>
+<p>MagicPath مدل Juice-1 را برای طراحی رابط معرفی کرده است. با یک توضیح کوتاه می‌شود طرحی اولیه برای بررسی گرفت. برای یک سایت فارسی، همان طرح را با متن واقعی، راست‌چین و در اندازهٔ موبایل می‌سنجم. آن‌وقت معلوم می‌شود چقدر از طرح واقعاً به درد پروژه می‌خورد. <a href="https://posts.design/pietro-schirano-we-re-introducing-juice-1-the-2026-12-04">معرفی Juice-1</a></p>
+<h2 id="section-2">MiniMax M4 فعلاً از طریق سرویس MiniMax</h2>
+<p>MiniMax مدل M4 را برای کارهایی مثل کدنویسی و تحلیل متن و تصویر عرضه کرده است. همین حالا می‌شود از طریق API یا MiniMax Code امتحانش کرد. شرکت گفته بعد از ارزیابی‌های ایمنی، وزن‌های مدل را هم منتشر می‌کند. <a href="https://www.minimax.io/blog/m4">اعلام رسمی MiniMax</a></p>
+<h2 id="section-3">وزن‌های باز در عمل</h2>
+<p>در همین چند روز، وزن‌های Qwen4-35B-A3B با مجوز Apache 2.0 منتشر شد. یعنی می‌شود فایل‌های مدل را دانلود کرد و با سخت‌افزار مناسب، آن را بدون وابستگی به API سازنده اجرا کرد. قبل از دانلود، ارزش دارد نیاز سخت‌افزاری مدل و شرایط مجوزش را هم بررسی کنیم. <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">صفحهٔ مدل Qwen4</a></p>
+<p>برای دنبال کردن عرضه‌های بعدی، سه سؤال برایم کافی است. مدل به چه کاری می‌آید؟ امروز از کجا می‌شود امتحانش کرد؟ اگر بخواهم خودم اجرایش کنم، فایل‌ها و مجوزش در دسترس‌اند؟</p>
+      <nav class="article-nav" aria-label="نوشته‌های مرتبط">
+        <a href="/journal/">→ همه نوشته‌ها</a>
+      </nav>
+    </article>
+  </div>
+</main>
+<footer class="site-footer"><div class="container footer-main"><a class="footer-brand" href="/"><img src="/assets/images/icon-192.png" width="44" height="44" alt="آرش فولادی"><span>آرش فولادی</span></a><nav class="footer-social" aria-label="پیوندهای سایت">
+  <a class="telegram-social" href="https://t.me/onewith_aklilighalb" rel="me noopener noreferrer"><span class="telegram-ascii" aria-hidden="true"><pre dir="ltr" translate="no">         ..........
+      ................
+    ....................
+  ........................
+ ..........................
+ ...............####.......
+.............#######........
+.........#####..####........
+......#####...######........
+............#######.........
+ .............#####........
+ ...............###........
+  ........................
+    ....................
+      ................
+         ..........         </pre></span><span>تلگرام</span></a>
+  <a href="https://github.com/arashfooladi" rel="me noopener noreferrer">گیت‌هاب</a>
+  <a href="https://www.linkedin.com/in/arashfooladi" rel="me noopener noreferrer">لینکدین</a>
+  <a href="https://x.com/arashfooladiorg" rel="me noopener noreferrer">ایکس</a>
+  <a href="https://dev.to/arashfooladi" lang="en" dir="ltr" rel="me noopener noreferrer">Dev.to</a>
+  <a href="https://hashnode.com/@arashfooladi" lang="en" dir="ltr" rel="me noopener noreferrer">Hashnode</a>
+  <a href="https://www.instagram.com/arashfooladi_/" rel="me noopener noreferrer">اینستاگرام</a>
+  <a href="/feed.xml">خوراک RSS</a>
+</nav></div><div class="container footer-bottom"><span>طراحی وب و توسعه نرم‌افزار</span><span>© ۱۴۰۵ آرش فولادی</span></div></footer>
+<script type="module" src="/assets/js/reading.js?v=review-20261104"></script>
+</body>
+</html>

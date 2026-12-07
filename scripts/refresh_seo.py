@@ -28,11 +28,11 @@ PAGE_MODIFIED = {
     '/yarplus/': SITE_UPDATED,
     '/journal/payment-system-under-sanctions/': '2026-10-17',
     '/journal/microservices-solo-project/': '2026-10-17',
-    '/': '2026-11-28',
+    '/': '2026-12-07',
     '/list/': '2026-11-28',
-    '/projects/': SITE_UPDATED,
+    '/projects/': '2026-12-07',
     '/gamesage/': SITE_UPDATED,
-    '/journal/': SITE_UPDATED,
+    '/journal/': '2026-12-07',
     '/journal/sonnet-5-5-opus-5-5-gpt-6-1-sol/': '2026-10-02',
 }
 PROJECTS_BY_PAGE = {

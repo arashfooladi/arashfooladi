@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://arashfooladi.ir/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://arashfooladi.ir/computermelli/</loc>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://arashfooladi.ir/journal/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://arashfooladi.ir/journal/ai-pair-programmer/</loc>
@@ -35,6 +35,10 @@
   <url>
     <loc>https://arashfooladi.ir/journal/cli-tools-i-use/</loc>
     <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://arashfooladi.ir/journal/juice-1-minimax-m4-open-weights/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://arashfooladi.ir/journal/microservices-solo-project/</loc>
@@ -58,7 +62,7 @@
   </url>
   <url>
     <loc>https://arashfooladi.ir/projects/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://arashfooladi.ir/services/custom-website/</loc>
