@@ -30,16 +30,18 @@ PAGE_MODIFIED = {
     '/journal/microservices-solo-project/': '2026-10-17',
     '/': '2026-12-07',
     '/list/': '2026-11-28',
-    '/projects/': '2026-12-07',
+    '/projects/': '2026-12-13',
+    '/cactoos/': '2026-12-13',
     '/gamesage/': SITE_UPDATED,
     '/journal/': '2026-12-07',
     '/journal/sonnet-5-5-opus-5-5-gpt-6-1-sol/': '2026-10-02',
 }
 PROJECTS_BY_PAGE = {
     '/': ['gamesage', 'telegram-bot', 'gandishiraz', 'daruham', 'computermelli'],
-    '/projects/': ['gamesage', 'yarplus', 'telegram-bot', 'gandishiraz', 'daruham', 'computermelli'],
+    '/projects/': ['gamesage', 'yarplus', 'telegram-bot', 'gandishiraz', 'daruham', 'computermelli', 'cactoos'],
 }
 PROJECT_VISUALS = {
+    '/cactoos/': ('/cactoos/images/home.webp', 1440, 960),
     '/computermelli/': ('/computermelli/images/home-20261126.webp', 1440, 960),
     '/gandishiraz/': ('/gandishiraz/images/home.webp', 1440, 960),
     '/daruham/': ('/daruham/images/home.webp', 1440, 960),
