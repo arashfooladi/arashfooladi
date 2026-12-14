@@ -124,13 +124,16 @@ def main():
             check(target.is_relative_to(ROOT) and target.is_file(), f'{label}: missing local reference {ref}')
             if target in pages and url.fragment:
                 check(unquote(url.fragment) in pages[target].ids, f'{label}: missing fragment {ref}')
-        if 'noindex' in page.value('robots'):
+        if page.refreshes or 'noindex' in page.value('robots'):
             if page.refreshes:
                 canonicals = [link.get('href') for link in page.links if link.get('rel') == 'canonical']
                 destination = re.fullmatch(r'0;\s*url=(.+)', page.refreshes[0], re.I)
                 check(len(page.refreshes) == 1 and destination is not None
                       and canonicals == [destination[1]] and destination[1] in page.anchors
                       and destination[1] != page.url, f'{label}: redirect, fallback and canonical disagree')
+                if destination and destination[1].startswith('https://bamfa.ir/'):
+                    expected = '/' if page.route in ('/projects/', '/project-three/') else page.route
+                    check(destination[1] == 'https://bamfa.ir' + expected, f'{label}: incorrect Bamfa destination')
             continue
         indexable[page.url] = page
         expected_language = ('en', 'ltr') if page.route == '/list/' else ('fa', 'rtl')

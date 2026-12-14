@@ -18,37 +18,16 @@ SERVICE_PREFIX = '/services/'
 SITE_UPDATED = '2026-11-27'
 MODIFIED = '2026-10-01'
 PAGE_MODIFIED = {
-    '/telegram-bot/': SITE_UPDATED,
-    '/daruham/': SITE_UPDATED,
-    '/gandishiraz/': SITE_UPDATED,
-    '/computermelli/': SITE_UPDATED,
     '/journal/async-search-race-conditions/': SITE_UPDATED,
     '/journal/cli-tools-i-use/': SITE_UPDATED,
     '/journal/yarplus-idealist/': '2026-10-17',
-    '/yarplus/': SITE_UPDATED,
     '/journal/payment-system-under-sanctions/': '2026-10-17',
     '/journal/microservices-solo-project/': '2026-10-17',
-    '/': '2026-12-07',
+    '/': '2026-12-15',
     '/list/': '2026-11-28',
-    '/projects/': '2026-12-13',
-    '/cactoos/': '2026-12-13',
-    '/gamesage/': SITE_UPDATED,
     '/journal/': '2026-12-07',
     '/journal/sonnet-5-5-opus-5-5-gpt-6-1-sol/': '2026-10-02',
 }
-PROJECTS_BY_PAGE = {
-    '/': ['gamesage', 'telegram-bot', 'gandishiraz', 'daruham', 'computermelli'],
-    '/projects/': ['gamesage', 'yarplus', 'telegram-bot', 'gandishiraz', 'daruham', 'computermelli', 'cactoos'],
-}
-PROJECT_VISUALS = {
-    '/cactoos/': ('/cactoos/images/home.webp', 1440, 960),
-    '/computermelli/': ('/computermelli/images/home-20261126.webp', 1440, 960),
-    '/gandishiraz/': ('/gandishiraz/images/home.webp', 1440, 960),
-    '/daruham/': ('/daruham/images/home.webp', 1440, 960),
-    '/gamesage/': ('/gamesage/images/home-20261102.webp', 1440, 1050),
-    '/yarplus/': ('/yarplus/images/main.webp', 1600, 900),
-}
-
 def plain(text):
     return unescape(re.sub(r'<[^>]+>', ' ', text)).strip()
 
@@ -104,10 +83,6 @@ for path in sorted(ROOT.rglob('*.html')):
                         date_label=plain(published[2]) if published else None, modified=modified,
                         topic=topic, excerpt=excerpt, image=BASE + image_path)
 
-def project_list_for(route):
-    slugs = PROJECTS_BY_PAGE[route]
-    return {'@type':'ItemList','@id':BASE+route+('#projects-list' if route=='/' else '#list'),'name':'پروژه‌های آرش فولادی','itemListOrder':'https://schema.org/ItemListOrderAscending','numberOfItems':len(slugs),'itemListElement':[{'@type':'ListItem','position':i,'name':pages['/'+slug+'/']['headline'],'url':BASE+'/'+slug+'/'} for i,slug in enumerate(slugs,1)]}
-
 article_pages = [page for page in pages.values() if page['published']]
 articles = sorted(article_pages, key=lambda page: (page['published'], page['route']), reverse=True)
 update_listings(pages, articles)
@@ -127,7 +102,7 @@ for route,p in pages.items():
         text = meta(text,key,value)
     is_article = bool(p['published'])
     is_service = route.startswith(SERVICE_PREFIX)
-    is_collection = route in ('/projects/', '/journal/', '/list/')
+    is_collection = route in ('/journal/', '/list/')
     locale = {'fa': 'fa_IR', 'en': 'en_US'}[p['language']]
     topic = p['topic']
     for key,value in [('og:type','article' if is_article else 'website'),('og:title',p['title']),('og:description',p['description']),('og:url',url),('og:site_name','آرش فولادی'),('og:locale',locale),('og:image',p['image']),('og:image:secure_url',p['image']),('og:image:type','image/png'),('og:image:width','1200'),('og:image:height','630'),('og:image:alt',image_alt)]:
@@ -151,12 +126,11 @@ for route,p in pages.items():
         text=text.replace('</head>','  <link rel="alternate" type="application/rss+xml" title="نوشته‌های آرش فولادی" href="/feed.xml">\n</head>')
     graph=[website,person]
     page={'@type':'ProfilePage' if route=='/' else 'CollectionPage' if is_collection else 'WebPage','@id':url+'#webpage','url':url,'name':p['title'],'description':p['description'],'inLanguage':p['language'],'isPartOf':{'@id':website['@id']},'dateModified':modified,'primaryImageOfPage':{'@id':url+'#image'}}
-    visual = PROJECT_VISUALS.get(route)
-    image_url, image_width, image_height = (BASE+visual[0], visual[1], visual[2]) if visual else (p['image'], 1200, 630)
+    image_url, image_width, image_height = p['image'], 1200, 630
     graph.append({'@type':'ImageObject','@id':url+'#image','url':image_url,'contentUrl':image_url,'width':image_width,'height':image_height,'caption':image_alt if uses_journal_card else p['headline']})
     crumbs=[('Home' if p['language'] == 'en' else 'خانه',BASE+'/')]
-    if route != '/' and not is_collection and not is_service:
-        crumbs.append(('نوشته‌ها', BASE + '/journal/') if is_article else ('پروژه‌ها', BASE + '/projects/'))
+    if is_article:
+        crumbs.append(('نوشته‌ها', BASE + '/journal/'))
     if route != '/':
         crumbs.append((p['headline'], url))
     if route not in ('/', '/list/'):
@@ -169,13 +143,8 @@ for route,p in pages.items():
         ) + '</nav>'
         text = re.sub(r'<!-- BREADCRUMBS -->|<nav\b(?=[^>]*\bclass="breadcrumbs")[^>]*>.*?</nav>',
                       lambda _: visible, text, count=1, flags=re.S)
-    if route in ('/','/projects/'):
-        project_list = project_list_for(route)
-        graph.append(project_list)
-        if route=='/':
-            page['mainEntity']={'@id':person['@id']}
-            page['hasPart']=[{'@id':BASE+'/'+slug+'/#work'} for slug in PROJECTS_BY_PAGE[route]]
-        else: page['mainEntity']={'@id':project_list['@id']}
+    if route == '/':
+        page['mainEntity'] = {'@id': person['@id']}
     elif route=='/journal/':
         blog={'@type':'Blog','@id':url+'#blog','url':url,'name':'نوشته‌های آرش فولادی','description':p['description'],'inLanguage':'fa','author':{'@id':person['@id']},'blogPost':[{'@type':'BlogPosting','@id':a['url']+'#article','headline':a['headline'],'url':a['url'],'datePublished':a['published'],'author':{'@id':person['@id']}} for a in articles]}
         graph.append(blog);page['mainEntity']={'@id':blog['@id']}

@@ -1,6 +1,6 @@
 # SEO and publishing
 
-The site serves Persian RTL HTML directly from GitHub Pages. Project case studies, collaboration pages under `/services/`, and the journal have their own roles and share the existing styles.
+The site serves Persian RTL HTML directly from GitHub Pages. Project case studies are hosted on [Bamfa](https://bamfa.ir/). This site retains its journal, personal lists and service pages.
 
 ## Editing
 
@@ -10,7 +10,7 @@ The site serves Persian RTL HTML directly from GitHub Pages. Project case studie
 4. For a changed search title or description, optionally regenerate its title card with `python scripts/generate_social_images.py --route /example/`. This tool uses Chromium and Python Playwright. Run the refresh again if you create a dedicated card for a Markdown note.
 5. Run `python scripts/check_seo.py` and preview with `python -m http.server 8814 --bind 127.0.0.1`.
 
-`PROJECTS_BY_PAGE` controls the project list in structured data. Keep its entries in the visible card order. `PROJECT_VISUALS` maps each visual case study to the actual primary screenshot and its dimensions. Social previews use separate 1200 × 630 title cards.
+Former project routes contain immediate HTML redirects with a canonical URL and a visible fallback. Keep them out of the sitemap. Link directly to the corresponding Bamfa URL from articles and service pages.
 
 ## Publish a journal note
 
