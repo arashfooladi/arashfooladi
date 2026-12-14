@@ -69,7 +69,7 @@
   flex-wrap: wrap;
   gap: 8px 24px;
   margin-bottom: 0;
-  padding-block: clamp(32px, 4vw, 56px);
+  padding-block: clamp(64px, 8vw, 112px);
   border-bottom: 1px solid var(--line);
 }
 .project-link .text-link { font-size: 1rem; text-decoration-color: #b7a286; }
