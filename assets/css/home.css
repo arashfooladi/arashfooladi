@@ -68,8 +68,9 @@
   align-items: center;
   flex-wrap: wrap;
   gap: 8px 24px;
-  margin-bottom: 0;
-  padding-block: clamp(128px, max(16vw, 18svh), 224px);
+  padding-top: clamp(128px, max(16vw, 18svh), 224px);
+  padding-bottom: clamp(24px, 3vw, 44px);
+  margin-bottom: clamp(72px, max(9vw, 10svh), 128px);
   border-bottom: 1px solid var(--line);
 }
 .project-link .text-link { font-size: 1rem; text-decoration-color: #b7a286; }
