@@ -63,12 +63,21 @@
   mask-image: linear-gradient(to bottom, #000 calc(100% - clamp(96px, 16vh, 180px)), transparent);
 }
 .home .hero h1 { font-size: clamp(4.4rem,8.2vw,7.7rem); }
-.home .home-work { padding-top: 104px; }
+.home .project-link {
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-bottom: 0;
+  padding-block: clamp(32px, 4vw, 56px);
+  border-bottom: 1px solid var(--line);
+}
+.project-link .text-link { font-size: 1rem; text-decoration-color: #b7a286; }
+.project-link .text-link:hover { text-decoration-color: var(--warm); }
 @media(max-width:1100px) {
   .home .hero h1 { font-size: clamp(4rem,8.6vw,6rem); }
   .home .hero-content { width: min(100%,520px); }
 }
-@media(max-width:900px) { .home .home-work { padding-top: 75px; } }
 @media(max-width:800px) {
   .home .hero-content { width: 100%; max-width: 560px; text-shadow: 0 2px 16px #080808; }
   .home .hero h1 { font-size: clamp(3.6rem,10vw,5.5rem); color: #fff; font-weight: 650; }
@@ -79,5 +88,5 @@
   .home .latin-signature { margin: 0 auto 12px; font-size: 10px; }
   .home .hero h1 { font-size: clamp(2.8rem,12.7vw,4.4rem); line-height: 1.55; }
   .home .hero-role { margin-top: 13px; }
-  .home .home-work { padding-top: 54px; }
+  .home .project-link .text-link { font-size: .9rem; }
 }
