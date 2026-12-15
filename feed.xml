@@ -5,8 +5,16 @@
     <link>https://arashfooladi.ir/journal/</link>
     <description>دفتر یادداشت آرش فولادی درباره برنامه‌نویسی، هوش مصنوعی، فناوری و علایق شخصی، نوشته‌هایی از تجربه ساختن و یاد گرفتن.</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0330</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0330</lastBuildDate>
     <atom:link href="https://arashfooladi.ir/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ساخت فهرست پخش موسیقی با HTML و جاوااسکریپت</title>
+      <link>https://arashfooladi.ir/journal/html-audio-playlist/</link>
+      <guid isPermaLink="true">https://arashfooladi.ir/journal/html-audio-playlist/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0330</pubDate>
+      <description>پخش‌کنندهٔ آرشیو موسیقی این سایت چطور با یک عنصر audio بین قطعه‌ها جابه‌جا می‌شود؟ نمونهٔ کد، مدیریت خطای پخش و راهی برای آزمایش با اینترنت کند.</description>
+      <category>نرم‌افزار</category>
+    </item>
     <item>
       <title>مدل‌های تازهٔ هوش مصنوعی؛ از Juice-1 تا MiniMax M4</title>
       <link>https://arashfooladi.ir/journal/juice-1-minimax-m4-open-weights/</link>

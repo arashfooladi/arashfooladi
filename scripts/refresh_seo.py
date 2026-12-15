@@ -15,17 +15,31 @@ from build_journal import (
 )
 
 SERVICE_PREFIX = '/services/'
+ARCHIVE_SECTIONS = {
+    'music': 'موسیقی',
+    'games': 'بازی‌ها',
+    'pictures': 'تصاویر',
+}
+ARCHIVE_CATEGORIES = {f'/list/{slug}.html' for slug in ARCHIVE_SECTIONS}
 SITE_UPDATED = '2026-11-27'
 MODIFIED = '2026-10-01'
 PAGE_MODIFIED = {
     '/journal/async-search-race-conditions/': SITE_UPDATED,
     '/journal/cli-tools-i-use/': SITE_UPDATED,
     '/journal/yarplus-idealist/': '2026-10-17',
-    '/journal/payment-system-under-sanctions/': '2026-10-17',
-    '/journal/microservices-solo-project/': '2026-10-17',
+    '/journal/payment-system-under-sanctions/': '2026-12-15',
+    '/journal/microservices-solo-project/': '2026-12-15',
     '/': '2026-12-15',
     '/list/': '2026-12-15',
     '/list/music.html': '2026-12-15',
+    '/list/games.html': '2026-12-15',
+    '/list/pictures.html': '2026-12-15',
+    '/list/games/gylt.html': '2026-12-15',
+    '/list/pictures/firelight.html': '2026-12-15',
+    '/list/music/soothsayer.html': '2026-12-15',
+    '/list/music/a-walk.html': '2026-12-15',
+    '/list/music/colma.html': '2026-12-15',
+    '/list/music/music-has-the-right-to-children.html': '2026-12-15',
     '/list/music/half-life/': '2026-12-15',
     '/list/music/dwarf-fortress/': '2026-12-15',
     '/list/music/skyrim/': '2026-12-15',
@@ -46,11 +60,44 @@ person = {
     '@type':'Person', '@id':BASE+'/#arash-fooladi', 'name':'آرش فولادی',
     'alternateName':['Arash Fooladi','ارش فولادی'], 'url':BASE+'/',
     'image':BASE+'/assets/images/arash-fooladi-logo.jpg',
-    'description':'طراحی و ساخت فروشگاه‌های آنلاین و توسعه نرم‌افزار؛ دانشجوی علوم کامپیوتر.',
+    'description':'دانشجوی علوم کامپیوتر و توسعه‌دهندهٔ وب. نویسندهٔ یادداشت‌های برنامه‌نویسی و گردآورندهٔ آرشیو موسیقی، بازی و تصویر.',
+    'jobTitle':'توسعه‌دهندهٔ وب',
     'knowsLanguage':['fa','en'],
     'sameAs':['https://github.com/arashfooladi','https://www.linkedin.com/in/arashfooladi','https://x.com/arashfooladiorg','https://dev.to/arashfooladi','https://hashnode.com/@arashfooladi','https://www.instagram.com/arashfooladi_/','https://t.me/onewith_aklilighalb'],
 }
 website = {'@type':'WebSite','@id':BASE+'/#website','url':BASE+'/','name':'آرش فولادی','alternateName':'Arash Fooladi','inLanguage':'fa','publisher':{'@id':person['@id']}}
+
+def archive_work(text, url):
+    """Describe the subject independently from the author of the archive entry."""
+    article = re.search(r'<article data-work="(VideoGame|ImageObject|MusicRecording|MusicAlbum)">(.*?)</article>', text, re.S)
+    if not article:
+        raise ValueError(f'Missing archive work type: {url}')
+    kind, body = article.groups()
+
+    def field(name):
+        match = re.search(rf'class="{name}"[^>]*>([^<]+)<', body)
+        if not match:
+            raise ValueError(f'Missing {name} in {url}')
+        return unescape(match[1])
+
+    work = {'@type': kind, '@id': url + '#work', 'name': field('work-name'),
+            'mainEntityOfPage': {'@id': url + '#webpage'}}
+    source = re.search(r'<a class="source" href="([^"]+)"', body)
+    if source:
+        work['sameAs'] = unescape(source[1])
+    if kind in ('MusicRecording', 'MusicAlbum'):
+        artist_type = re.search(r'data-artist-type="(Person|MusicGroup)"', body)[1]
+        work['byArtist'] = {'@type': artist_type, 'name': field('artist')}
+        if kind == 'MusicRecording':
+            work['inAlbum'] = {'@type': 'MusicAlbum', 'name': field('record')}
+    elif kind == 'VideoGame':
+        work['creator'] = {'@type': 'Organization', 'name': field('studio')}
+        work['image'] = BASE + re.search(r'<img src="([^"]+)"', body)[1]
+    elif kind == 'ImageObject':
+        image = re.search(r'<img src="([^"]+)" width="(\d+)" height="(\d+)" alt="([^"]+)"', body)
+        work.update(contentUrl=BASE + image[1], width=int(image[2]), height=int(image[3]), caption=unescape(image[4]))
+    return work
+
 
 markdown_notes = render_sources()
 pages = {}
@@ -67,7 +114,7 @@ for path in sorted(ROOT.rglob('*.html')):
     route = '/' + path.relative_to(ROOT).as_posix().removesuffix('index.html')
     if url != BASE + route or route in pages:
         raise ValueError(f'Invalid or duplicate canonical in {path}: {url}')
-    headline = plain(re.search(r'<h1[^>]*>(.*?)</h1>', text, re.S)[1])
+    headline = ' '.join(plain(re.search(r'<h1[^>]*>(.*?)</h1>', text, re.S)[1]).split())
     # Homepage has a bilingual display name; use the person's primary name.
     if route == '/': headline = 'آرش فولادی'
     title = unescape(re.search(r'<title>(.*?)</title>', text)[1])
@@ -101,15 +148,16 @@ for route,p in pages.items():
     text = re.sub(r'<title>.*?</title>', lambda _: '<title>'+escape(p['title'])+'</title>', text)
     text = re.sub(r'<script type="application/ld\+json">.*?</script>', '<!-- SEO_GRAPH -->',text,flags=re.S)
     uses_journal_card = route != '/journal/' and p['image'].endswith('/social/journal.png')
-    image_alt = p['title'] if route in ('/', '/list/') else p['headline']+' — آرش فولادی'
+    image_alt = p['title'] if route == '/' or route.startswith('/list/') else p['headline']+' — آرش فولادی'
     if uses_journal_card:
         image_alt = 'نوشته‌های آرش فولادی'
     for key,value in [('description',p['description']),('author','آرش فولادی'),('robots','index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'),('twitter:card','summary_large_image'),('twitter:site','@arashfooladiorg'),('twitter:creator','@arashfooladiorg'),('twitter:title',p['title']),('twitter:description',p['description']),('twitter:image',p['image']),('twitter:image:alt',image_alt)]:
         text = meta(text,key,value)
     is_article = bool(p['published'])
     is_service = route.startswith(SERVICE_PREFIX)
-    is_collection = route in ('/journal/', '/list/', '/list/music.html')
-    is_album = route.startswith('/list/music/') and route.endswith('/')
+    is_collection = route in ('/journal/', '/list/') or route in ARCHIVE_CATEGORIES
+    is_entry = route.startswith('/list/') and not is_collection
+    is_soundtrack = is_entry and '<header class="album"' in text
     locale = {'fa': 'fa_IR', 'en': 'en_US'}[p['language']]
     topic = p['topic']
     for key,value in [('og:type','article' if is_article else 'website'),('og:title',p['title']),('og:description',p['description']),('og:url',url),('og:site_name','آرش فولادی'),('og:locale',locale),('og:image',p['image']),('og:image:secure_url',p['image']),('og:image:type','image/png'),('og:image:width','1200'),('og:image:height','630'),('og:image:alt',image_alt)]:
@@ -138,10 +186,11 @@ for route,p in pages.items():
     crumbs=[('Home' if p['language'] == 'en' else 'خانه',BASE+'/')]
     if is_article:
         crumbs.append(('نوشته‌ها', BASE + '/journal/'))
-    if route == '/list/music.html' or is_album:
+    if route in ARCHIVE_CATEGORIES or is_entry:
         crumbs.append(('آرشیو شخصی', BASE + '/list/'))
-    if is_album:
-        crumbs.append(('موسیقی بازی‌ها', BASE + '/list/music.html'))
+    if is_entry:
+        section = route.split('/')[2]
+        crumbs.append((ARCHIVE_SECTIONS[section], BASE + f'/list/{section}.html'))
     if route != '/':
         crumbs.append((p['headline'], url))
     if route not in ('/', '/list/'):
@@ -159,9 +208,17 @@ for route,p in pages.items():
     elif route=='/journal/':
         blog={'@type':'Blog','@id':url+'#blog','url':url,'name':'نوشته‌های آرش فولادی','description':p['description'],'inLanguage':'fa','author':{'@id':person['@id']},'blogPost':[{'@type':'BlogPosting','@id':a['url']+'#article','headline':a['headline'],'url':a['url'],'datePublished':a['published'],'author':{'@id':person['@id']}} for a in articles]}
         graph.append(blog);page['mainEntity']={'@id':blog['@id']}
-    elif route in ('/list/', '/list/music.html'):
+    elif route == '/list/' or route in ARCHIVE_CATEGORIES:
         page['author'] = {'@id': person['@id']}
-    elif is_album:
+        if route == '/list/pictures.html':
+            page['@type'] = 'ImageGallery'
+        if route == '/list/':
+            children = [f'/list/{slug}.html' for slug in ARCHIVE_SECTIONS]
+        else:
+            prefix = route.removesuffix('.html') + '/'
+            children = [child for child in pages if child.startswith(prefix)]
+        page['hasPart'] = [{'@id': pages[child]['url'] + '#webpage'} for child in children]
+    elif is_soundtrack:
         artists = plain(re.search(r'<span class="artist">([^<]+)</span>', text)[1]).split(' & ')
         album = {
             '@type': 'MusicAlbum', '@id': url + '#album', 'url': url,
@@ -173,6 +230,11 @@ for route,p in pages.items():
         }
         graph.append(album)
         page['mainEntity'] = {'@id': album['@id']}
+        page['author'] = {'@id': person['@id']}
+    elif is_entry:
+        work = archive_work(text, url)
+        graph.append(work)
+        page['mainEntity'] = {'@id': work['@id']}
         page['author'] = {'@id': person['@id']}
     elif is_service:
         service = {'@type': 'Service', '@id': url + '#service', 'url': url, 'name': p['headline'],

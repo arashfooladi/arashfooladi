@@ -135,7 +135,7 @@ def render_sources():
   <meta name="description" content="{description}">
   <link rel="canonical" href="{BASE}{route}">
   <link rel="stylesheet" href="/assets/css/fonts.css?v=ascii-20261015">
-  <link rel="stylesheet" href="/assets/css/site.css?v=review-20261104">
+  <link rel="stylesheet" href="/assets/css/site.css?v=archive-20261215">
   <link rel="stylesheet" href="/assets/css/journal.css?v=topics-20261127">
 </head>
 <body class="note-page">

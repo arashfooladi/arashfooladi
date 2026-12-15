@@ -170,3 +170,10 @@ html[data-motion="paused"] .telegram-ascii { animation: none; }
   .reading-sidebar { display: block; margin-bottom: 32px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
   .page-contents a { font-size: .85rem; min-height: 44px; }
 }
+
+.nav-destination { margin-inline-start: .25em; }
+@media (max-width: 500px) {
+  .nav .nav-destination { display: none; }
+  .nav { gap: 8px; }
+  .nav ul { gap: clamp(8px, 3vw, 15px); }
+}

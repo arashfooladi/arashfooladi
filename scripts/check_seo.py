@@ -31,6 +31,8 @@ class Page(HTMLParser):
         self.links = []
         self.refs = []
         self.anchors = []
+        self.in_header = False
+        self.header_links = None
         self.images_without_alt = 0
         self.refreshes = []
         self.project_links = []
@@ -56,8 +58,13 @@ class Page(HTMLParser):
                 self.refreshes.append(attrs.get('content', ''))
         if tag == 'link':
             self.links.append(attrs)
+        if tag == 'header' and 'site-header' in attrs.get('class', '').split():
+            self.in_header = True
+            self.header_links = []
         if tag == 'a' and attrs.get('href'):
             self.anchors.append(urljoin(self.url, attrs['href']))
+            if self.in_header:
+                self.header_links.append(self.anchors[-1])
         if tag == 'span' and attrs.get('class') == 'song':
             self.song_count += 1
         if tag == 'a' and 'data-stream' in attrs:
@@ -90,6 +97,8 @@ class Page(HTMLParser):
             self.json_text[-1] += text
 
     def handle_endtag(self, tag):
+        if tag == 'header':
+            self.in_header = False
         if tag == self.capture or (tag == 'script' and self.capture == 'json'):
             self.capture = None
 
@@ -130,6 +139,8 @@ def main():
             check(target.is_relative_to(ROOT) and target.is_file(), f'{label}: missing local reference {ref}')
             if target in pages and url.fragment:
                 check(unquote(url.fragment) in pages[target].ids, f'{label}: missing fragment {ref}')
+        if page.header_links is not None:
+            check(BASE + '/list/' in page.header_links, f'{label}: missing archive link in main navigation')
         if page.refreshes or 'noindex' in page.value('robots'):
             if page.refreshes:
                 canonicals = [link.get('href') for link in page.links if link.get('rel') == 'canonical']
@@ -142,7 +153,7 @@ def main():
                     check(destination[1] == 'https://bamfa.ir' + expected, f'{label}: incorrect Bamfa destination')
             continue
         indexable[page.url] = page
-        expected_language = ('en', 'ltr') if page.route == '/list/' else ('fa', 'rtl')
+        expected_language = ('fa', 'rtl')
         check((page.lang, page.direction) == expected_language, f'{label}: unexpected language or direction')
         check(len(page.h1) == 1 and bool(page.h1[0].strip()), f'{label}: expected one nonempty h1')
         check(bool(page.title.strip()), f'{label}: missing title')
@@ -182,7 +193,23 @@ def main():
             for key in ('mainEntity', 'primaryImageOfPage', 'breadcrumb'):
                 if key in entity:
                     check(entity[key]['@id'] in nodes, f'{label}: unresolved {key}')
-            if page.route.startswith('/list/music/') and page.route.endswith('/'):
+            if page.route.startswith('/list/'):
+                check(entity['author']['@id'] == author['@id'], f'{label}: missing archive editor')
+                if entity['@type'] in ('CollectionPage', 'ImageGallery'):
+                    children = entity['hasPart']
+                    check(children and all(part['@id'].removesuffix('#webpage') in page.anchors for part in children),
+                          f'{label}: collection members need visible links')
+                else:
+                    subject = nodes[entity['mainEntity']['@id']]
+                    check(subject['@type'] in ('MusicAlbum', 'MusicRecording', 'ImageObject', 'VideoGame'),
+                          f'{label}: missing specific archive subject')
+                    check(author['@id'] not in json.dumps(subject, ensure_ascii=False),
+                          f'{label}: archive editor incorrectly credited for the original work')
+                    if subject['@type'] == 'MusicRecording':
+                        check(subject['byArtist']['name'] and subject['inAlbum']['name'], f'{label}: missing music credit')
+                    if subject['@type'] == 'VideoGame':
+                        check(subject['creator']['name'], f'{label}: missing game developer')
+            if page.route.startswith('/list/music/') and page.song_count:
                 album = nodes[entity['mainEntity']['@id']]
                 check(album['@type'] == 'MusicAlbum' and album['numTracks'] == page.song_count > 0,
                       f'{label}: album metadata must match its track list')
