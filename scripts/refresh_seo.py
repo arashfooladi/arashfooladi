@@ -24,7 +24,13 @@ PAGE_MODIFIED = {
     '/journal/payment-system-under-sanctions/': '2026-10-17',
     '/journal/microservices-solo-project/': '2026-10-17',
     '/': '2026-12-15',
-    '/list/': '2026-11-28',
+    '/list/': '2026-12-15',
+    '/list/music.html': '2026-12-15',
+    '/list/music/half-life/': '2026-12-15',
+    '/list/music/dwarf-fortress/': '2026-12-15',
+    '/list/music/skyrim/': '2026-12-15',
+    '/list/music/balatro/': '2026-12-15',
+    '/list/music/risk-of-rain-2/': '2026-12-15',
     '/journal/': '2026-12-07',
     '/journal/sonnet-5-5-opus-5-5-gpt-6-1-sol/': '2026-10-02',
 }
@@ -70,7 +76,7 @@ for path in sorted(ROOT.rglob('*.html')):
     note = markdown_notes.get(route, {})
     published = re.search(r'<time datetime="([^"]+)">(.*?)</time>', text, re.S) if route.startswith('/journal/') and route != '/journal/' else None
     slug = route.strip('/').rsplit('/', 1)[-1]
-    image_slug = 'home' if route == '/' else route.strip('/').replace('/', '-')
+    image_slug = 'home' if route == '/' else route.strip('/').removesuffix('.html').replace('/', '-')
     image_path = f'/assets/images/social/{image_slug}.png'
     if route in markdown_notes and not (ROOT / image_path.lstrip('/')).is_file():
         image_path = '/assets/images/social/journal.png'
@@ -102,7 +108,8 @@ for route,p in pages.items():
         text = meta(text,key,value)
     is_article = bool(p['published'])
     is_service = route.startswith(SERVICE_PREFIX)
-    is_collection = route in ('/journal/', '/list/')
+    is_collection = route in ('/journal/', '/list/', '/list/music.html')
+    is_album = route.startswith('/list/music/') and route.endswith('/')
     locale = {'fa': 'fa_IR', 'en': 'en_US'}[p['language']]
     topic = p['topic']
     for key,value in [('og:type','article' if is_article else 'website'),('og:title',p['title']),('og:description',p['description']),('og:url',url),('og:site_name','آرش فولادی'),('og:locale',locale),('og:image',p['image']),('og:image:secure_url',p['image']),('og:image:type','image/png'),('og:image:width','1200'),('og:image:height','630'),('og:image:alt',image_alt)]:
@@ -131,6 +138,10 @@ for route,p in pages.items():
     crumbs=[('Home' if p['language'] == 'en' else 'خانه',BASE+'/')]
     if is_article:
         crumbs.append(('نوشته‌ها', BASE + '/journal/'))
+    if route == '/list/music.html' or is_album:
+        crumbs.append(('آرشیو شخصی', BASE + '/list/'))
+    if is_album:
+        crumbs.append(('موسیقی بازی‌ها', BASE + '/list/music.html'))
     if route != '/':
         crumbs.append((p['headline'], url))
     if route not in ('/', '/list/'):
@@ -148,7 +159,20 @@ for route,p in pages.items():
     elif route=='/journal/':
         blog={'@type':'Blog','@id':url+'#blog','url':url,'name':'نوشته‌های آرش فولادی','description':p['description'],'inLanguage':'fa','author':{'@id':person['@id']},'blogPost':[{'@type':'BlogPosting','@id':a['url']+'#article','headline':a['headline'],'url':a['url'],'datePublished':a['published'],'author':{'@id':person['@id']}} for a in articles]}
         graph.append(blog);page['mainEntity']={'@id':blog['@id']}
-    elif route == '/list/':
+    elif route in ('/list/', '/list/music.html'):
+        page['author'] = {'@id': person['@id']}
+    elif is_album:
+        artists = plain(re.search(r'<span class="artist">([^<]+)</span>', text)[1]).split(' & ')
+        album = {
+            '@type': 'MusicAlbum', '@id': url + '#album', 'url': url,
+            'name': unescape(re.search(r'<header class="album" data-album="([^"]+)"', text)[1]),
+            'byArtist': [{'@type': 'Person', 'name': name} for name in artists],
+            'numTracks': text.count('<span class="song">'),
+            'image': BASE + re.search(r'data-cover="([^"]+)"', text)[1],
+            'mainEntityOfPage': {'@id': page['@id']},
+        }
+        graph.append(album)
+        page['mainEntity'] = {'@id': album['@id']}
         page['author'] = {'@id': person['@id']}
     elif is_service:
         service = {'@type': 'Service', '@id': url + '#service', 'url': url, 'name': p['headline'],

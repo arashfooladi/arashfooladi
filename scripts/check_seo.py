@@ -34,6 +34,8 @@ class Page(HTMLParser):
         self.images_without_alt = 0
         self.refreshes = []
         self.project_links = []
+        self.song_count = 0
+        self.streams = []
         self.ids = []
         self.h1 = []
         self.title = ''
@@ -56,6 +58,10 @@ class Page(HTMLParser):
             self.links.append(attrs)
         if tag == 'a' and attrs.get('href'):
             self.anchors.append(urljoin(self.url, attrs['href']))
+        if tag == 'span' and attrs.get('class') == 'song':
+            self.song_count += 1
+        if tag == 'a' and 'data-stream' in attrs:
+            self.streams.append(attrs['data-stream'])
         if tag == 'img' and attrs.get('alt') is None:
             self.images_without_alt += 1
         if tag == 'a' and set(attrs.get('class', '').split()) & {'work-entry', 'site-snippet'}:
@@ -176,6 +182,15 @@ def main():
             for key in ('mainEntity', 'primaryImageOfPage', 'breadcrumb'):
                 if key in entity:
                     check(entity[key]['@id'] in nodes, f'{label}: unresolved {key}')
+            if page.route.startswith('/list/music/') and page.route.endswith('/'):
+                album = nodes[entity['mainEntity']['@id']]
+                check(album['@type'] == 'MusicAlbum' and album['numTracks'] == page.song_count > 0,
+                      f'{label}: album metadata must match its track list')
+                check(album['byArtist'] and all(artist.get('name') for artist in album['byArtist']),
+                      f'{label}: missing musician credit')
+                if page.streams:
+                    check(len(set(page.streams)) == len(page.streams) == page.song_count,
+                          f'{label}: missing or duplicate audio streams')
             if page.route.startswith('/services/') and page.route != '/services/':
                 service = nodes[entity['mainEntity']['@id']]
                 check(service['@type'] == 'Service' and service['provider']['@id'] == author['@id'],
