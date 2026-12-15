@@ -86,7 +86,8 @@ def archive_work(text, url):
         if kind == 'MusicRecording':
             work['inAlbum'] = {'@type': 'MusicAlbum', 'name': field('record')}
     elif kind == 'VideoGame':
-        work['creator'] = {'@type': 'Organization', 'name': field('studio')}
+        studio = re.search(r'data-studio="([^"]+)"', body)
+        work['creator'] = {'@type': 'Organization', 'name': unescape(studio[1]) if studio else field('studio')}
         work['image'] = BASE + re.search(r'<img src="([^"]+)"', body)[1]
     elif kind == 'ImageObject':
         image = re.search(r'<img src="([^"]+)" width="(\d+)" height="(\d+)" alt="([^"]+)"', body)
@@ -182,10 +183,10 @@ for route,p in pages.items():
     if is_article:
         crumbs.append(('نوشته‌ها', BASE + '/journal/'))
     if route in ARCHIVE_CATEGORIES or is_entry:
-        crumbs.append(('آرشیو شخصی', BASE + '/list/'))
+        crumbs.append(("Arash's List" if p['language'] == 'en' else 'آرشیو شخصی', BASE + '/list/'))
     if is_entry:
         section = route.split('/')[2]
-        crumbs.append((ARCHIVE_SECTIONS[section], BASE + f'/list/{section}.html'))
+        crumbs.append((section.title() if p['language'] == 'en' else ARCHIVE_SECTIONS[section], BASE + f'/list/{section}.html'))
     if route != '/':
         crumbs.append((p['headline'], url))
     if route not in ('/', '/list/'):
