@@ -178,3 +178,17 @@ footer { margin-top: 32px; }
   .albums small { display: block; }
   .albums small::before { content: none; }
 }
+
+#album-search {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 0 26px;
+  padding: 10px 14px;
+  background: #141310;
+  border: 1px solid #494438;
+  color: var(--list-heading);
+  font: inherit;
+  color-scheme: dark;
+}
+#album-search::placeholder { color: var(--list-muted); text-align: right; }
+.albums li[hidden] { display: none; }

@@ -64,6 +64,25 @@ def entry_copy(album):
     return ' · '.join(facts)
 
 
+def sort_key(album):
+    return album['rank'], album['year'], album['album'].casefold()
+
+
+def player(album):
+    if not album.get('playlist'):
+        return ''
+    template = (ROOT / 'list/music/half-life/index.html').read_text()
+    controls = template[template.index('<div class="player"'):template.index('<ol class="tracks"')]
+    rows = []
+    for i, (name, duration, stream) in enumerate(album['playlist'], 1):
+        rows.append(f'<li><a href="{esc(album["url"])}" data-stream="{esc(stream)}">'
+                    f'<span class="number">{i:02}</span><span class="song">{esc(name)}</span>'
+                    f'<span class="time">{esc(duration)}</span></a></li>')
+    return (f'<section><h2>فهرست ترک‌ها <span>({fa_number(len(rows))})</span></h2>'
+            + controls + '<ol class="tracks" lang="en" dir="ltr">' + chr(10).join(rows)
+            + '</ol></section><script defer src="/assets/js/music.js?v=albums"></script>')
+
+
 def build_page(album, slug):
     game = esc(album['game'])
     persian = esc(album['persian'])
@@ -71,7 +90,7 @@ def build_page(album, slug):
     kind = KINDS.get(album['kind'], 'آلبوم')
     year = fa_number(album['year']) if album['year'] else 'نامشخص'
     tracks = fa_number(album['tracks'])
-    cover = f"/list/images/music/top-{album['rank']}.webp"
+    cover = album.get("cover") or f"/list/images/music/top-{album['rank']}.webp"
     canonical = f'https://arashfooladi.ir/list/music/{slug}/'
     page_title = f'{album["album"]} ({year}، {tracks} ترک) — {album["persian"]} | آرش فولادی'
     description = (
@@ -92,6 +111,11 @@ def build_page(album, slug):
             f'این گیم‌ریپ فقط برای نسخهٔ 3DS بازی <bdi lang="en" dir="ltr">{game}</bdi> است؛ '
             'فهرست آن، موسیقی نسخهٔ اصلی PES 2013 را پوشش نمی‌دهد.'
         )
+    if album.get('playlist'):
+        note = esc(album.get('note') or f"موسیقی بازی {album['persian']}، نسخهٔ {year} با {tracks} ترک.") if album['rank'] != 5 else note
+        title_credit = f'{title} · <span class="artist">{esc(album["composer"])}</span> · {album["year"]}'
+    else:
+        title_credit = f'{title} · {year} · {tracks} tracks'
     return f'''<!doctype html>
 <html lang="fa" dir="rtl">
 <head>
@@ -117,11 +141,12 @@ def build_page(album, slug):
   <div>
     <a class="back" href="/list/music.html">بازگشت به آرشیو موسیقی</a>
     <h1>موسیقی بازی {persian}</h1>
-    <p class="credit" lang="en" dir="ltr">{title} · {year} · {tracks} tracks</p>
+    <p class="credit" lang="en" dir="ltr">{title_credit}</p>
     <p class="note">{note}</p>
     <p class="sources"><a href="{esc(album['url'])}" target="_blank" rel="noopener noreferrer">فهرست ترک‌ها و پخش در KHInsider</a></p>
   </div>
 </header>
+{player(album)}
 <footer><a href="/list/music.html">بازگشت به آرشیو موسیقی</a></footer>
 </main>
 </body>
@@ -131,7 +156,7 @@ def build_page(album, slug):
 
 def main():
     albums = json.loads(DATA.read_text(encoding='utf-8'))['albums']
-    albums.sort(key=lambda album: (album['rank'], album['year'], album['album'].casefold()))
+    albums.sort(key=sort_key)
     used = set()
     cards = []
     for entry in EXISTING:
@@ -142,7 +167,7 @@ def main():
     expected_pages = set()
     for album in albums:
         slug = album_slug(album, used)
-        cover = f"/list/images/music/top-{album['rank']}.webp"
+        cover = album.get("cover") or f"/list/images/music/top-{album['rank']}.webp"
         if not (ROOT / cover.lstrip('/')).is_file():
             raise FileNotFoundError(f'Missing local cover: {cover}')
         route = f'/list/music/{slug}/'

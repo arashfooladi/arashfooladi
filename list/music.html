@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://arashfooladi.ir/list/music.html">
 <link rel="stylesheet" href="/assets/css/fonts.css">
 <link rel="stylesheet" href="/assets/css/list.css?v=20261128">
-<link rel="stylesheet" href="/assets/css/music.css?v=20261215">
+<link rel="stylesheet" href="/assets/css/music.css?v=search1">
   <meta name="author" content="آرش فولادی">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="twitter:card" content="summary_large_image">
@@ -390,8 +390,11 @@
 </nav>
 <header class="heading">
   <h1>موسیقی بازی‌ها</h1>
-  <span>۸۲ آلبوم</span>
+  <span aria-live="polite">۸۲ آلبوم</span>
 </header>
+<input hidden type="search" dir="auto" id="album-search" aria-label="جست‌وجوی بازی یا آلبوم" placeholder="جست‌وجوی بازی یا آلبوم">
+<p hidden id="no-albums">آلبومی پیدا نشد.</p>
+<script defer src="/assets/js/music-search.js"></script>
 <ul class="albums">
   <li><a href="/list/music/half-life/"><img src="/list/images/music/half-life.webp" alt="تصویر بازی هف‌لایف" width="600" height="600">
     <strong dir="ltr" lang="en">Half-Life</strong>
