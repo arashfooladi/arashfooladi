@@ -21,8 +21,6 @@ article .meta[lang="en"] { font-size: 1rem; }
 .list-home > p { font-size: .9rem; color: var(--list-muted); }
 .list-home > a { display: block; }
 .list-home nav { margin-bottom: 24px; }
-.highlights { border-top: 1px solid #2a2824; padding-top: 21px; text-align: start; font-size: .95rem; }
-.highlights p { margin-bottom: 6px; }
 .pictures-gallery .gallery-series { margin-top: 40px; }
 .gallery-series h2 { font-size: 1.1rem; }
 .related a { padding-block: 4px; }

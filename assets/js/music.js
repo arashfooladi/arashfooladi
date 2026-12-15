@@ -69,7 +69,7 @@
   }
 
   function failed() {
-    status.textContent = 'پخش این قطعه ممکن نشد. دوباره امتحان کنید یا آلبوم را در KHInsider باز کنید.';
+    status.textContent = 'پخش این ترک ممکن نشد. دوباره امتحان کنید یا آلبوم را در KHInsider باز کنید.';
     updateButtons();
   }
 

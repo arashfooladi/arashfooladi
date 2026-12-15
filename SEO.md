@@ -14,9 +14,8 @@ Former project routes contain immediate HTML redirects with a canonical URL and 
 
 ## Personal archive
 
-The archive lives at `/list/`. Each category links to its entries in plain HTML. The music page includes the game soundtracks and the other listening notes. Keep existing public URLs when editing an entry.
+The archive lives at `/list/`. Each category links to its entries in plain HTML. The music page lists game soundtracks. Keep existing public URLs when editing an entry.
 
-- For a track or album note, follow `list/music/a-walk.html` or `list/music/colma.html`. The visible work name, recording, artist and source supply the structured data.
 - For a game or image, follow `list/games/gylt.html` or `list/pictures/firelight.html`. The game studio receives the game credit. Images with unknown authorship have no creator field.
 - For a soundtrack, follow `list/music/balatro/index.html`. Keep the credits, cover, source link and track list together. The player reads the external stream addresses from the links and leaves the source accessible if scripting is disabled.
 - Link new entries from the corresponding category, add a modification date, generate the share preview and run the checks above. The archive pages identify Arash as the writer of the entries. Original artists are credited separately.

@@ -25,7 +25,7 @@ h1 { font-size: clamp(1.6rem, 3.2vw, 2.2rem); line-height: 1.45; }
 h2 { font-size: 1.23rem; margin-bottom: 12px; }
 section { margin-top: clamp(32px, 5vw, 54px); }
 ul li, ol li { margin: 0; }
-.albums { display: grid; grid-template-columns: repeat(5, 1fr); gap: clamp(14px, 2vw, 24px); }
+.albums { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(14px, 2vw, 24px); }
 .albums a { display: block; padding: 0; text-align: center; text-decoration: none; }
 .albums img { aspect-ratio: 1; background: #171612; }
 .albums strong {
@@ -95,8 +95,8 @@ button { font: inherit; background: none; border: 0; padding: 0; color: inherit;
 .status:empty { display: none; }
 
 .tracks { list-style: none; margin: 0; padding: 0; }
-.tracks li, .other li { border-bottom: 1px solid var(--line); }
-.tracks :is(button, a), .other li {
+.tracks li { border-bottom: 1px solid var(--line); }
+.tracks :is(button, a) {
   box-sizing: border-box;
   width: 100%;
   display: grid;
@@ -108,10 +108,8 @@ button { font: inherit; background: none; border: 0; padding: 0; color: inherit;
   font: 1.06rem/1.45 var(--serif);
   text-decoration: none;
 }
-.mix button, .mix a { grid-template-columns: 2em 1fr 23% auto; }
 .tracks button:is(:hover, :focus-visible), .tracks a:hover { background-color: #141310; }
 .number, .time { font: .78rem var(--mono); color: var(--list-muted); }
-.game, .other span { font-size: .9rem; color: var(--list-muted); }
 .tracks [aria-current] :is(.song, .number) { color: var(--accent); }
 .tracks button:is(:hover, :focus-visible, [aria-current]) .number { color: transparent; position: relative; }
 .tracks button:is(:hover, :focus-visible, [aria-current]) .number::before {
@@ -124,8 +122,6 @@ button { font: inherit; background: none; border: 0; padding: 0; color: inherit;
   border-left: 10px solid var(--accent);
 }
 .tracks button.playing .number::before { width: 4px; height: 12px; border: solid var(--accent); border-width: 0 3px; }
-.other { border-top: 1px solid var(--line); }
-.other li { grid-template-columns: 1fr auto; }
 footer { margin-top: 32px; }
 
 @media (max-width: 780px) {
@@ -143,9 +139,7 @@ footer { margin-top: 32px; }
 }
 
 @media (max-width: 660px) {
-  .albums { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 20px 14px; }
-  .albums li { grid-column: span 2; }
-  .albums li:nth-child(4) { grid-column: 2 / span 2; }
+  .albums { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; }
   .albums strong { font-size: .95rem; margin-top: 8px; }
   .albums span { font-size: .72rem; }
   .heading { margin-bottom: 18px; }
@@ -166,10 +160,6 @@ footer { margin-top: 32px; }
   .player .provider { grid-column: 2; grid-row: 2; justify-self: end; padding: 6px 0 6px 8px; }
   .player .status { margin: 0; }
   .tracks :is(button, a) { grid-template-columns: 1.4em 1fr auto; padding: 12px 6px; gap: 2px 8px; font-size: 1rem; }
-  .mix :is(.number, .time) { grid-row: span 2; }
-  .game { grid-column: 2; grid-row: 2; font-size: .8rem; }
-  .other li { padding: 12px 6px; font-size: 1rem; }
-  .other span { font-size: .8rem; }
 }
 
 @media (max-width: 440px) {
