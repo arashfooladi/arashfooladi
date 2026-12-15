@@ -12,11 +12,16 @@ def run(api):
     doc = api.BeautifulSoup('<table id="songlist">' + ''.join(
         f'<tr><td><a href="{i}.mp3">Track {i}</a></td><td><a href="{i}.mp3">1:00</a></td></tr>'
         for i in [1, 2]) + '</table>', 'html.parser')
-    def detail(url, html):
-        return f'<audio src="https://nu.vgmtreasurechest.com/{url[-5:]}"></audio>'
-    with patch.object(api, 'fetch', detail), patch.object(api, 'verify') as check:
+    fixture = "eval(function(p,a,c,k,e,d){return p}('var tracks=[{\"track\":1,\"name\":\"Track 1\",\"length\":\"1:00\",\"file\":\"nu.vgmtreasurechest.com/example/1.mp3\"},{\"track\":2,\"name\":\"Track 2\",\"length\":\"1:00\",\"file\":\"nu.vgmtreasurechest.com/example/2.mp3\"}],trackCount=tracks.length;',62,1,''.split('|'),0,{}))"
+    assert len(api.unpacked_tracks(fixture)) == 2
+    api.close_browser()
+    with patch.object(api, 'unpacked_tracks', return_value=[
+            dict(name=f'Track {i}', length='1:00', file=f'nu.vgmtreasurechest.com/example/{i}.mp3')
+            for i in [1, 2]]):
         album['playlist'] = api.tracks(doc, album, None)
-        assert check.call_count == 2
+    assert album['playlist'] == [
+        ['Track 1', '1:00', 'https://nu.vgmtreasurechest.com/example/1.mp3'],
+        ['Track 2', '1:00', 'https://nu.vgmtreasurechest.com/example/2.mp3']]
     album['cover'] = '/list/images/music/half-life.webp'
     api.artwork((build.ROOT / album['cover'][1:]).read_bytes())
     try:
