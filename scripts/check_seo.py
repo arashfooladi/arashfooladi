@@ -153,7 +153,7 @@ def main():
                     check(destination[1] == 'https://bamfa.ir' + expected, f'{label}: incorrect Bamfa destination')
             continue
         indexable[page.url] = page
-        expected_language = ('en', 'ltr') if page.route.startswith('/list/games') else ('fa', 'rtl')
+        expected_language = ('fa', 'rtl')
         check((page.lang, page.direction) == expected_language, f'{label}: unexpected language or direction')
         check(len(page.h1) == 1 and bool(page.h1[0].strip()), f'{label}: expected one nonempty h1')
         check(bool(page.title.strip()), f'{label}: missing title')

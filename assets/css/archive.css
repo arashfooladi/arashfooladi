@@ -28,3 +28,8 @@ article .meta[lang="en"] { font-size: 1rem; }
   nav[lang="en"] { gap: 11px; font-size: .9rem; }
   nav .home { flex-basis: auto; font-size: 1rem; }
 }
+
+.games-archive { width: min(640px, calc(100% - 40px)); }
+.games-archive ul { margin-top: 24px; }
+.games-archive li { border-bottom: 1px solid #2a2824; }
+.games-archive li a { display: block; padding-block: 12px; font-size: 1.1rem; }
