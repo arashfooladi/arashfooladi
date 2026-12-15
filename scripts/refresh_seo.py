@@ -15,6 +15,7 @@ from build_journal import (
 )
 
 SERVICE_PREFIX = '/services/'
+SONGS_ROUTE = '/list/songs.html'
 ARCHIVE_SECTIONS = {
     'music': 'موسیقی',
     'games': 'بازی‌ها',
@@ -32,6 +33,7 @@ PAGE_MODIFIED = {
     '/': '2026-12-15',
     '/list/': '2026-12-15',
     '/list/music.html': '2026-12-15',
+    SONGS_ROUTE: '2026-12-15',
     '/list/games.html': '2026-12-15',
     '/list/pictures.html': '2026-12-15',
     '/list/games/gylt.html': '2026-12-15',
@@ -151,7 +153,7 @@ for route,p in pages.items():
         text = meta(text,key,value)
     is_article = bool(p['published'])
     is_service = route.startswith(SERVICE_PREFIX)
-    is_collection = route in ('/journal/', '/list/') or route in ARCHIVE_CATEGORIES
+    is_collection = route in ('/journal/', '/list/', SONGS_ROUTE) or route in ARCHIVE_CATEGORIES
     is_entry = route.startswith('/list/') and not is_collection
     is_soundtrack = is_entry and '<header class="album"' in text
     locale = {'fa': 'fa_IR', 'en': 'en_US'}[p['language']]
@@ -182,9 +184,11 @@ for route,p in pages.items():
     crumbs=[('Home' if p['language'] == 'en' else 'خانه',BASE+'/')]
     if is_article:
         crumbs.append(('نوشته‌ها', BASE + '/journal/'))
-    if route in ARCHIVE_CATEGORIES or is_entry:
+    if route in ARCHIVE_CATEGORIES or route == SONGS_ROUTE or is_entry:
         crumbs.append(("Arash's List" if p['language'] == 'en' else 'آرشیو شخصی', BASE + '/list/'))
-    if is_entry:
+    if route == SONGS_ROUTE:
+        crumbs.append(('موسیقی', BASE + '/list/music.html'))
+    elif is_entry:
         section = route.split('/')[2]
         crumbs.append((section.title() if p['language'] == 'en' else ARCHIVE_SECTIONS[section], BASE + f'/list/{section}.html'))
     if route != '/':
@@ -204,16 +208,38 @@ for route,p in pages.items():
     elif route=='/journal/':
         blog={'@type':'Blog','@id':url+'#blog','url':url,'name':'نوشته‌های آرش فولادی','description':p['description'],'inLanguage':'fa','author':{'@id':person['@id']},'blogPost':[{'@type':'BlogPosting','@id':a['url']+'#article','headline':a['headline'],'url':a['url'],'datePublished':a['published'],'author':{'@id':person['@id']}} for a in articles]}
         graph.append(blog);page['mainEntity']={'@id':blog['@id']}
-    elif route == '/list/' or route in ARCHIVE_CATEGORIES:
+    elif route == '/list/' or route in ARCHIVE_CATEGORIES or route == SONGS_ROUTE:
         page['author'] = {'@id': person['@id']}
         if route == '/list/pictures.html':
             page['@type'] = 'ImageGallery'
         if route == '/list/':
-            children = [f'/list/{slug}.html' for slug in ARCHIVE_SECTIONS]
+            children = [f'/list/{slug}.html' for slug in ARCHIVE_SECTIONS] + [SONGS_ROUTE]
+        elif route == SONGS_ROUTE:
+            albums = []
+            album_pattern = re.compile(
+                r'<a class="work-entry" href="([^"]+)"[^>]*data-album-title="([^"]+)"'
+                r'[^>]*data-tracks="(\d+)"[^>]*data-kind="([^"]*)"[^>]*data-year="(\d+)"', re.S)
+            for href, name, tracks, kind, year in album_pattern.findall(text):
+                href, name, kind = unescape(href), unescape(name), unescape(kind)
+                albums.append({'@type': 'MusicAlbum', '@id': href, 'url': href, 'name': name,
+                               'numTracks': int(tracks)})
+            if not albums:
+                raise ValueError(f'Missing KHInsider album entries: {route}')
+            graph.extend(albums)
+            page['hasPart'] = [{'@id': album['@id']} for album in albums]
+            graph.append({
+                '@type': 'ItemList', '@id': url + '#albums', 'name': 'آلبوم‌های موسیقی متن بازی‌ها',
+                'numberOfItems': len(albums),
+                'itemListElement': [
+                    {'@type': 'ListItem', 'position': i, 'url': album['url'], 'name': album['name']}
+                    for i, album in enumerate(albums, 1)
+                ],
+            })
         else:
             prefix = route.removesuffix('.html') + '/'
             children = [child for child in pages if child.startswith(prefix)]
-        page['hasPart'] = [{'@id': pages[child]['url'] + '#webpage'} for child in children]
+        if route != SONGS_ROUTE:
+            page['hasPart'] = [{'@id': pages[child]['url'] + '#webpage'} for child in children]
     elif is_soundtrack:
         artists = plain(re.search(r'<span class="artist">([^<]+)</span>', text)[1]).split(' & ')
         album = {
