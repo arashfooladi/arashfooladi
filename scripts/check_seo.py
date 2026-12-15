@@ -37,6 +37,7 @@ class Page(HTMLParser):
         self.refreshes = []
         self.project_links = []
         self.song_count = 0
+        self.album_track_count = 0
         self.streams = []
         self.ids = []
         self.h1 = []
@@ -67,6 +68,8 @@ class Page(HTMLParser):
                 self.header_links.append(self.anchors[-1])
         if tag == 'span' and attrs.get('class') == 'song':
             self.song_count += 1
+        if tag == 'header' and 'album' in attrs.get('class', '').split():
+            self.album_track_count = int(attrs.get('data-track-count', '0'))
         if tag == 'a' and 'data-stream' in attrs:
             self.streams.append(attrs['data-stream'])
         if tag == 'img' and attrs.get('alt') is None:
@@ -209,12 +212,16 @@ def main():
                         check(subject['byArtist']['name'] and subject['inAlbum']['name'], f'{label}: missing music credit')
                     if subject['@type'] == 'VideoGame':
                         check(subject['creator']['name'], f'{label}: missing game developer')
-            if page.route.startswith('/list/music/') and page.song_count:
+            if page.route.startswith('/list/music/'):
                 album = nodes[entity['mainEntity']['@id']]
-                check(album['@type'] == 'MusicAlbum' and album['numTracks'] == page.song_count > 0,
-                      f'{label}: album metadata must match its track list')
-                check(album['byArtist'] and all(artist.get('name') for artist in album['byArtist']),
-                      f'{label}: missing musician credit')
+                check(album['@type'] == 'MusicAlbum', f'{label}: missing MusicAlbum structured data')
+                expected_tracks = page.song_count or page.album_track_count
+                if expected_tracks:
+                    check(album['numTracks'] == expected_tracks,
+                          f'{label}: album metadata must match its declared track count')
+                if page.song_count:
+                    check(album['byArtist'] and all(artist.get('name') for artist in album['byArtist']),
+                          f'{label}: missing musician credit')
                 if page.streams:
                     check(len(set(page.streams)) == len(page.streams) == page.song_count,
                           f'{label}: missing or duplicate audio streams')

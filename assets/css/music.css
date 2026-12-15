@@ -20,8 +20,6 @@ nav a:not([aria-current]) { text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 .heading { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 24px; }
 .heading span, h2 span, .hint { color: var(--list-muted); font-weight: normal; font-size: .9rem; }
-.songs-more { margin: -7px 0 24px; color: var(--list-muted); font: .9rem/1.8 Vazirmatn, sans-serif; }
-.songs-more a { margin-inline-start: 4px; white-space: nowrap; }
 h1, h2 { color: #eee8db; margin: 0; font-weight: 600; }
 h1 { font-size: clamp(1.6rem, 3.2vw, 2.2rem); line-height: 1.45; }
 h2 { font-size: 1.23rem; margin-bottom: 12px; }
@@ -120,59 +118,18 @@ button { font: inherit; background: none; border: 0; padding: 0; color: inherit;
   top: 50%;
   left: 3px;
   transform: translateY(-50%);
-  border: 6px solid transparent;
-  border-left: 10px solid var(--accent);
+  width: 10px;
+  height: 12px;
+  background: var(--accent);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
 }
-.tracks button.playing .number::before { width: 4px; height: 12px; border: solid var(--accent); border-width: 0 3px; }
+.tracks button.playing .number::before {
+  width: 9px;
+  height: 12px;
+  background: linear-gradient(to right, var(--accent) 0 3px, transparent 3px 6px, var(--accent) 6px 9px);
+  clip-path: none;
+}
 footer { margin-top: 32px; }
-
-.songs-archive { width: min(940px, 91%); }
-.songs-intro { margin: -7px 0 26px; max-width: 70ch; color: var(--list-muted); font: .95rem/1.9 Vazirmatn, sans-serif; }
-.ost-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-.ost-game { margin: 0; border-bottom: 1px solid var(--line); }
-.ost-game details > summary {
-  display: grid;
-  grid-template-columns: 2.8rem minmax(0, 1fr) 28px;
-  align-items: center;
-  gap: 12px;
-  min-height: 76px;
-  padding: 10px 8px;
-  cursor: pointer;
-  list-style: none;
-}
-.ost-game summary::-webkit-details-marker { display: none; }
-.ost-rank { color: var(--list-muted); font: .78rem var(--mono); text-align: center; }
-.ost-game-copy { min-width: 0; }
-.ost-game-copy strong, .ost-game-copy > span { display: block; }
-.ost-game-copy strong { color: var(--list-heading); font: normal 1.08rem/1.45 var(--serif); text-align: left; }
-.ost-game-copy > span { color: var(--list-muted); font: .85rem/1.6 Vazirmatn, sans-serif; }
-.ost-expand { width: 26px; height: 26px; border: 1px solid #494438; border-radius: 50%; position: relative; }
-.ost-expand::before, .ost-expand::after { content: ""; position: absolute; width: 10px; height: 1px; top: 12px; left: 7px; background: var(--list-link); }
-.ost-expand::after { transform: rotate(90deg); }
-.ost-game details[open] .ost-expand::after { display: none; }
-.ost-game summary:hover .ost-game-copy strong,
-.ost-game summary:focus-visible .ost-game-copy strong { color: var(--accent); }
-.ost-partial { margin: 0 12px 10px 0; color: var(--list-muted); font: .84rem/1.8 Vazirmatn, sans-serif; }
-.ost-albums { margin: 0 54px 12px 8px; padding: 0; border-top: 1px solid var(--line); list-style: none; }
-.ost-album { margin: 0; border-bottom: 1px solid var(--line); }
-.ost-album:last-child { border-bottom: 0; }
-.ost-album a {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  padding: 13px 4px;
-  text-decoration: none;
-}
-.ost-album-copy { min-width: 0; }
-.ost-album-title, .ost-album-meta { display: block; }
-.ost-album-title { color: var(--list-heading); font: normal 1rem/1.5 var(--serif); text-align: left; }
-.ost-album-meta { margin-top: 3px; color: var(--list-muted); font: .8rem/1.6 Vazirmatn, sans-serif; }
-.ost-album-action { flex: 0 0 auto; color: var(--list-link); font: .88rem/1.5 Vazirmatn, sans-serif; }
-.ost-album a:hover .ost-album-title,
-.ost-album a:focus-visible .ost-album-title,
-.ost-album a:hover .ost-album-action,
-.ost-album a:focus-visible .ost-album-action { color: #fff4dd; text-decoration: underline; text-underline-offset: 3px; }
 
 @media (max-width: 780px) {
   :root { scroll-padding-top: 166px; }
@@ -210,15 +167,6 @@ footer { margin-top: 32px; }
   .player .provider { grid-column: 2; grid-row: 2; justify-self: end; padding: 6px 0 6px 8px; }
   .player .status { margin: 0; }
   .tracks :is(button, a) { grid-template-columns: 1.4em 1fr auto; padding: 12px 6px; gap: 2px 8px; font-size: 1rem; }
-  .songs-archive { width: min(940px, 91%); }
-  .ost-game details > summary { grid-template-columns: 2rem minmax(0, 1fr) 26px; min-height: 70px; gap: 8px; padding-inline: 2px; }
-  .ost-game-copy strong { font-size: .98rem; }
-  .ost-game-copy > span { font-size: .78rem; }
-  .ost-albums { margin-inline: 30px 0; }
-  .ost-album a { align-items: start; gap: 10px; padding: 11px 2px; }
-  .ost-album-title { font-size: .94rem; }
-  .ost-album-meta { font-size: .75rem; }
-  .ost-album-action { font-size: .78rem; white-space: nowrap; }
 }
 
 @media (max-width: 440px) {
