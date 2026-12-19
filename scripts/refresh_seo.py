@@ -30,16 +30,16 @@ PAGE_MODIFIED = {
     '/journal/payment-system-under-sanctions/': '2026-12-15',
     '/journal/microservices-solo-project/': '2026-12-15',
     '/': '2026-12-15',
-    '/list/': '2026-12-15',
-    '/list/music.html': '2026-12-15',
+    '/list/': '2026-12-19',
+    '/list/music.html': '2026-12-19',
     '/list/games.html': '2026-12-15',
     '/list/pictures.html': '2026-12-15',
     '/list/games/gylt.html': '2026-12-15',
     '/list/pictures/firelight.html': '2026-12-15',
-    '/list/music/half-life/': '2026-12-15',
-    '/list/music/dwarf-fortress/': '2026-12-15',
-    '/list/music/balatro/': '2026-12-15',
-    '/list/music/risk-of-rain-2/': '2026-12-15',
+    '/list/music/half-life/': '2026-12-19',
+    '/list/music/dwarf-fortress/': '2026-12-19',
+    '/list/music/balatro/': '2026-12-19',
+    '/list/music/risk-of-rain-2/': '2026-12-19',
     '/journal/': '2026-12-07',
     '/journal/sonnet-5-5-opus-5-5-gpt-6-1-sol/': '2026-10-02',
 }
@@ -124,7 +124,7 @@ for path in sorted(ROOT.rglob('*.html')):
     if route in markdown_notes and not (ROOT / image_path.lstrip('/')).is_file():
         image_path = '/assets/images/social/journal.png'
     default_modified = (SITE_UPDATED if route.startswith(SERVICE_PREFIX)
-                        else '2026-12-15' if route.startswith('/list/music/') else MODIFIED)
+                        else '2026-12-19' if route.startswith('/list/music/') else MODIFIED)
     modified = note.get('modified', note.get('date')) or PAGE_MODIFIED.get(route, default_modified)
     topic = note.get('category', LEGACY_TOPICS.get(slug))
     excerpt = description if note else LEGACY_EXCERPTS.get(slug, '')

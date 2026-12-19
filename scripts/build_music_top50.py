@@ -78,7 +78,7 @@ def player(album):
         rows.append(f'<li><a href="{esc(album["url"])}" data-stream="{esc(stream)}">'
                     f'<span class="number">{i:02}</span><span class="song">{esc(name)}</span>'
                     f'<span class="time">{esc(duration)}</span></a></li>')
-    return (f'<section><h2>فهرست ترک‌ها <span>({fa_number(len(rows))})</span></h2>'
+    return (f'<section><h2>پخش آنلاین ترک‌ها <span>({fa_number(len(rows))})</span></h2>'
             + controls + '<ol class="tracks" lang="en" dir="ltr">' + chr(10).join(rows)
             + '</ol></section><script defer src="/assets/js/music.js?v=albums"></script>')
 
@@ -92,15 +92,19 @@ def build_page(album, slug):
     tracks = fa_number(album['tracks'])
     cover = album.get("cover") or f"/list/images/music/top-{album['rank']}.webp"
     canonical = f'https://arashfooladi.ir/list/music/{slug}/'
-    page_title = f'{album["album"]} ({year}، {tracks} ترک) — {album["persian"]} | آرش فولادی'
+    action = 'پخش و دانلود' if album.get('playlist') else 'دانلود'
+    page_title = f'{album["album"]} | {action} آلبوم {album["persian"]} ({tracks} ترک)'
+    if len(page_title) > 85:
+        page_title = f'{album["album"]} | {action} آلبوم'
+    playback = 'پخش آنلاین و لینک دانلود' if album.get('playlist') else 'لینک دانلود'
     description = (
         f'آلبوم «{album["album"]}» از موسیقی بازی {album["persian"]}؛ '
-        f'نسخهٔ {year} با {tracks} ترک. فهرست ترک‌ها و پخش در KHInsider.'
+        f'نسخهٔ {year} با {tracks} ترک. {playback} ترک‌ها از KHInsider.'
     )
     if album['rank'] == 5:
         description = (
             f'نسخهٔ 3DS بازی PES 2013 در KHInsider؛ گیم‌ریپ {year} با {tracks} ترک. '
-            'این مجموعه مربوط به نسخهٔ اصلی کنسولی یا PC بازی نیست.'
+            f'{playback} ترک‌های نسخهٔ 3DS.'
         )
     note = (
         f'نسخهٔ {year} از {kind} «<bdi lang="en" dir="ltr">{title}</bdi>» '
@@ -126,7 +130,7 @@ def build_page(album, slug):
 <link rel="canonical" href="{canonical}">
 <link rel="stylesheet" href="/assets/css/fonts.css">
 <link rel="stylesheet" href="/assets/css/list.css?v=20261128">
-<link rel="stylesheet" href="/assets/css/music.css?v=20261215">
+<link rel="stylesheet" href="/assets/css/music.css?v=20261219">
 </head>
 <body>
 <main>
@@ -143,7 +147,7 @@ def build_page(album, slug):
     <h1>موسیقی بازی {persian}</h1>
     <p class="credit" lang="en" dir="ltr">{title_credit}</p>
     <p class="note">{note}</p>
-    <p class="sources"><a href="{esc(album['url'])}" target="_blank" rel="noopener noreferrer">فهرست ترک‌ها و پخش در KHInsider</a></p>
+    <p class="sources"><a href="{esc(album['url'])}" target="_blank" rel="noopener noreferrer">دانلود ترک‌ها از <bdi lang="en">KHInsider</bdi></a></p>
   </div>
 </header>
 {player(album)}
@@ -180,15 +184,15 @@ def main():
         page.write_text(build_page(album, slug), encoding='utf-8')
 
     index = INDEX.read_text(encoding='utf-8')
-    index = re.sub(r'<title>.*?</title>', '<title>موسیقی بازی‌ها | آرشیو شخصی آرش فولادی</title>', index, count=1)
+    index = re.sub(r'<title>.*?</title>', '<title>پخش آنلاین و دانلود موسیقی متن بازی‌ها | آرش فولادی</title>', index, count=1)
     index = re.sub(
         r'<meta name="description" content="[^"]*">',
-        f'<meta name="description" content="آرشیو {fa_number(len(EXISTING) + len(albums))} آلبوم موسیقی بازی‌ها؛ شامل هف‌لایف، دورف فورترس، بالاترو، ریسک آو رین ۲ و نسخه‌های موجود در KHInsider.">',
+        f'<meta name="description" content="آرشیو {fa_number(len(EXISTING) + len(albums))} آلبوم موسیقی متن بازی‌ها، از هف‌لایف تا ماینکرفت. نام بازی را به فارسی یا انگلیسی جست‌وجو کنید و به پخش آنلاین و لینک دانلود ترک‌ها دسترسی داشته باشید.">',
         index, count=1,
     )
     index = re.sub(
-        r'(<header class="heading">\s*<h1>.*?</h1>\s*)<span>.*?</span>(\s*</header>)',
-        rf'\g<1><span>{fa_number(len(EXISTING) + len(albums))} آلبوم</span>\g<2>',
+        r'(<header class="heading">\s*<h1>.*?</h1>\s*)<span aria-live="polite">.*?</span>(\s*</header>)',
+        rf'\g<1><span aria-live="polite">{fa_number(len(EXISTING) + len(albums))} آلبوم</span>\g<2>',
         index, count=1, flags=re.S,
     )
     grid = '<ul class="albums">\n' + '\n'.join(cards) + '\n</ul>'

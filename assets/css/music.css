@@ -45,7 +45,11 @@ ul li, ol li { margin: 0; }
 .album .credit { text-align: right; font: 1.1rem/1.45 var(--serif); color: var(--list-link); }
 .album .note { line-height: 1.95; margin: 14px 0 10px; }
 .note bdi { font: 1.07rem var(--serif); color: var(--list-heading); }
-.sources { direction: ltr; text-align: right; font-family: var(--serif); }
+.sources { direction: rtl; text-align: right; }
+.heading { gap: 12px; }
+.heading span { white-space: nowrap; }
+.music-intro { line-height: 1.9; margin-bottom: 4px; }
+.music-intro + .hint { margin: 0 0 20px; text-align: right; }
 iframe { display: block; width: 100%; border: 0; border-radius: 12px; background: #161513; }
 details { margin-top: 20px; }
 summary { color: var(--list-link); cursor: pointer; padding: 8px 0; }
