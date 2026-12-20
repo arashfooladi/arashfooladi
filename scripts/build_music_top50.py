@@ -1,37 +1,23 @@
-"""Add verified KHInsider editions to the existing music album archive."""
-
+"""Build the static personal soundtrack library. Run refresh_seo.py after this."""
 from html import escape
-import json
 from pathlib import Path
+from string import Template
+import json
 import re
+
+from music_editorial import EXTERNAL, NOTES, PICKS
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'scripts/data/khinsider-ost-albums.json'
+LIBRARY = DATA.with_name('music-library.json')
+ORIGINALS = DATA.with_name('music-originals.json')
 INDEX = ROOT / 'list/music.html'
+TEMPLATES = ROOT / 'scripts/templates'
+PLAYER = (TEMPLATES / 'music-player.html.in').read_text()
 DIGITS = str.maketrans('0123456789', '۰۱۲۳۴۵۶۷۸۹')
-KINDS = {
-    'Soundtrack': 'موسیقی متن',
-    'Gamerip': 'گیم‌ریپ',
-    'Compilation': 'گردآوری',
-}
-EXISTING = [
-    {
-        'url': '/list/music/half-life/', 'image': '/list/images/music/half-life.webp',
-        'title': 'Half-Life', 'game': 'هف‌لایف', 'tracks': 27,
-    },
-    {
-        'url': '/list/music/dwarf-fortress/', 'image': '/list/images/music/dwarf-fortress.webp',
-        'title': 'Dwarf Fortress', 'game': 'دورف فورترس', 'tracks': 18,
-    },
-    {
-        'url': '/list/music/balatro/', 'image': '/list/images/music/balatro.webp',
-        'title': 'Balatro', 'game': 'بالاترو', 'tracks': 5,
-    },
-    {
-        'url': '/list/music/risk-of-rain-2/', 'image': '/list/images/music/risk-of-rain-2.webp',
-        'title': 'Risk of Rain 2', 'game': 'ریسک آو رین ۲', 'tracks': 24,
-    },
-]
+KINDS = {'Soundtrack': 'موسیقی متن', 'Gamerip': 'گیم‌ریپ', 'Compilation': 'مجموعه'}
+BASE = 'https://arashfooladi.ir'
+INDEX_URL = '/list/music.html'
 
 
 def fa_number(value):
@@ -43,173 +29,248 @@ def esc(value):
 
 
 def album_slug(album, used):
-    title = re.sub(r'[^a-z0-9]+', '-', album['album'].casefold()).strip('-') or 'album'
-    slug = f"ost-{album['rank']:02d}-{title}"
-    base = slug
-    suffix = 2
-    while slug in used:
-        slug = f'{base}-{suffix}'
-        suffix += 1
+    # Existing album URLs must survive spelling corrections and reordering.
+    slug = album.get('slug') or Path(album.get('cover', '')).stem
+    if not slug or slug.startswith('top-'):
+        title = re.sub(r'[^a-z0-9]+', '-', album['album'].casefold()).strip('-') or 'album'
+        base = slug = f"ost-{album['rank']:02d}-{title}"
+        suffix = 2
+        while slug in used:
+            slug = f'{base}-{suffix}'
+            suffix += 1
+    if slug in used or not re.fullmatch('[a-z0-9-]+', slug):
+        raise ValueError(f'Invalid or duplicate slug: {slug}')
     used.add(slug)
     return slug
-
-
-def entry_copy(album):
-    facts = []
-    if album['year']:
-        facts.append(fa_number(album['year']))
-    facts.append(f"{fa_number(album['tracks'])} ترک")
-    if album['rank'] == 5:
-        facts.insert(0, 'نسخهٔ 3DS')
-    return ' · '.join(facts)
 
 
 def sort_key(album):
     return album['rank'], album['year'], album['album'].casefold()
 
 
-def player(album):
-    if not album.get('playlist'):
-        return ''
-    template = (ROOT / 'list/music/half-life/index.html').read_text()
-    controls = template[template.index('<div class="player"'):template.index('<ol class="tracks"')]
-    rows = []
-    for i, (name, duration, stream) in enumerate(album['playlist'], 1):
-        rows.append(f'<li><a href="{esc(album["url"])}" data-stream="{esc(stream)}">'
-                    f'<span class="number">{i:02}</span><span class="song">{esc(name)}</span>'
-                    f'<span class="time">{esc(duration)}</span></a></li>')
-    return (f'<section><h2>پخش آنلاین ترک‌ها <span>({fa_number(len(rows))})</span></h2>'
-            + controls + '<ol class="tracks" lang="en" dir="ltr">' + chr(10).join(rows)
-            + '</ol></section><script defer src="/assets/js/music.js?v=albums"></script>')
+def load_catalog():
+    used = set()
+    albums = {}
+    for a in json.loads(ORIGINALS.read_text()) + json.loads(DATA.read_text())['albums']:
+        slug = album_slug(a, used)
+        cover = ROOT / a['cover'].lstrip('/')
+        if not cover.is_file() or not cover.resolve().is_relative_to(ROOT / 'list/images/music'):
+            raise ValueError(f'Invalid cover: {cover}')
+        if not a.get('playlist') or len(a['playlist']) != a['tracks']:
+            raise ValueError(f'Incomplete track list for {slug}')
+        albums[slug] = a
+    library = json.loads(LIBRARY.read_text())
+    assigned = set()
+    for category, shelf in library.items():
+        if not re.fullmatch('[a-z][a-z0-9-]*', category) or not shelf['games']:
+            raise ValueError(f'Invalid category: {category}')
+        for game in shelf['games']:
+            if not game['albums'] or len(set(game['albums'].values())) != len(game['albums']):
+                raise ValueError(f'Missing or ambiguous editions for {game["name"]}')
+            for slug in game['albums']:
+                if slug not in albums or slug in assigned:
+                    raise ValueError(f'Unknown or repeated edition: {slug}')
+                assigned.add(slug)
+    if used != assigned:
+        raise ValueError(f'Assign these albums in {LIBRARY.name}: {sorted(used-assigned)}')
+    existing = {p.parent.name for p in (ROOT/'list/music').glob('*/index.html')}
+    if existing - used:
+        raise ValueError(f'Unlisted album URLs, refusing to remove them: {sorted(existing-used)}')
+    return albums, library
 
 
-def build_page(album, slug):
-    game = esc(album['game'])
-    persian = esc(album['persian'])
-    title = esc(album['album'])
-    kind = KINDS.get(album['kind'], 'آلبوم')
-    year = fa_number(album['year']) if album['year'] else 'نامشخص'
-    tracks = fa_number(album['tracks'])
-    cover = album.get("cover") or f"/list/images/music/top-{album['rank']}.webp"
-    canonical = f'https://arashfooladi.ir/list/music/{slug}/'
-    action = 'پخش و دانلود' if album.get('playlist') else 'دانلود'
-    page_title = f'{album["album"]} | {action} آلبوم {album["persian"]} ({tracks} ترک)'
-    if len(page_title) > 85:
-        page_title = f'{album["album"]} | {action} آلبوم'
-    playback = 'پخش آنلاین و لینک دانلود' if album.get('playlist') else 'لینک دانلود'
-    description = (
-        f'آلبوم «{album["album"]}» از موسیقی بازی {album["persian"]}؛ '
-        f'نسخهٔ {year} با {tracks} ترک. {playback} ترک‌ها از KHInsider.'
-    )
-    if album['rank'] == 5:
-        description = (
-            f'نسخهٔ 3DS بازی PES 2013 در KHInsider؛ گیم‌ریپ {year} با {tracks} ترک. '
-            f'{playback} ترک‌های نسخهٔ 3DS.'
-        )
-    note = (
-        f'نسخهٔ {year} از {kind} «<bdi lang="en" dir="ltr">{title}</bdi>» '
-        f'برای <bdi lang="en" dir="ltr">{game}</bdi>؛ {tracks} ترک.'
-    )
-    if album['rank'] == 5:
-        note = (
-            f'این گیم‌ریپ فقط برای نسخهٔ 3DS بازی <bdi lang="en" dir="ltr">{game}</bdi> است؛ '
-            'فهرست آن، موسیقی نسخهٔ اصلی PES 2013 را پوشش نمی‌دهد.'
-        )
-    if album.get('playlist'):
-        note = esc(album.get('note') or f"موسیقی بازی {album['persian']}، نسخهٔ {year} با {tracks} ترک.") if album['rank'] != 5 else note
-        title_credit = f'{title} · <span class="artist">{esc(album["composer"])}</span> · {album["year"]}'
-    else:
-        title_credit = f'{title} · {year} · {tracks} tracks'
+def route(slug):
+    return f'/list/music/{slug}/'
+
+
+def document(url, title, description, body):
+    current = 'page' if url == INDEX_URL else 'location'
     return f'''<!doctype html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(page_title)}</title>
+<title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
-<link rel="canonical" href="{canonical}">
+<link rel="canonical" href="{BASE}{url}">
 <link rel="stylesheet" href="/assets/css/fonts.css">
 <link rel="stylesheet" href="/assets/css/list.css?v=20261128">
-<link rel="stylesheet" href="/assets/css/music.css?v=20261219">
+<link rel="stylesheet" href="/assets/css/music.css?v=20261220">
 </head>
 <body>
 <main>
 <nav lang="en" dir="ltr" aria-label="List categories">
-  <a class="home" href="/list/">Arash's List</a>
-  <a href="/list/music.html" aria-current="location">music</a>
+  <a class="home" href="/list/">Arash’s List</a>
+  <a href="/list/music.html" aria-current="{current}">music</a>
   <a href="/list/games.html">games</a>
   <a href="/list/pictures.html">pictures</a>
 </nav>
-<header class="album" data-album="{title}" data-cover="{cover}" data-track-count="{album['tracks']}">
-  <img src="{cover}" alt="تصویر بازی {persian}" width="600" height="600">
-  <div>
-    <a class="back" href="/list/music.html">بازگشت به آرشیو موسیقی</a>
-    <h1>موسیقی بازی {persian}</h1>
-    <p class="credit" lang="en" dir="ltr">{title_credit}</p>
-    <p class="note">{note}</p>
-    <p class="sources"><a href="{esc(album['url'])}" target="_blank" rel="noopener noreferrer">دانلود ترک‌ها از <bdi lang="en">KHInsider</bdi></a></p>
-  </div>
-</header>
-{player(album)}
-<footer><a href="/list/music.html">بازگشت به آرشیو موسیقی</a></footer>
+{body.strip()}
 </main>
 </body>
 </html>
 '''
 
 
+def pick(slug, name, albums):
+    extra = ''
+    if slug in EXTERNAL:
+        aliases, href = EXTERNAL[slug]
+        extra = f' data-aliases="{esc(aliases)}"'
+        image, caption = f'/list/images/music/{slug}.jpg', 'KHInsider ↗'
+    else:
+        album = albums[slug]
+        image, href = album['cover'], route(slug)
+        caption = 'Volume Alpha' if slug == 'ost-04-minecraft-volume-alpha' else f'{album["tracks"]} tracks'
+    return (f'<li><a href="{esc(href)}"{extra}><img src="{esc(image)}" alt="" width="600" height="600">'
+            f'<strong>{esc(name)}</strong><small>{esc(caption)}</small></a></li>')
+
+
+def game_card(game, albums):
+    editions = game['albums']
+    cover = albums[next(iter(editions))]['cover']
+    name = esc(game['name'])
+    rows = []
+    for slug, edition in editions.items():
+        a = albums[slug]
+        search = esc(' '.join([a['album'], a['composer'], str(a['year']), KINDS.get(a['kind'], '')]))
+        rows.append(f'<a data-search="{search}" href="{route(slug)}" aria-label="{name} · {esc(edition)}">'
+                    f'<bdi lang="en">{esc(edition)}</bdi>'
+                    f'<small>{fa_number(a["year"])} · {fa_number(a["tracks"])} ترک</small></a>')
+    aliases = esc(' '.join(game.get('aliases', [])))
+    return f'''<li data-aliases="{aliases}">
+  <img src="{esc(cover)}" loading="lazy" alt="" width="600" height="600">
+  <div><h3><bdi lang="en">{name}</bdi> <span>{esc(game['fa'])}</span></h3>
+  {"".join(rows)}</div>
+</li>'''
+
+
+def category_block(key, shelf, albums):
+    games = shelf['games']
+    count = sum(len(g['albums']) for g in games)
+    samples = ''.join(f'<img src="{esc(albums[next(iter(g["albums"]))]["cover"])}" '
+                      'loading="lazy" alt="" width="44" height="44">' for g in games[:3])
+    cards = '\n'.join(game_card(g, albums) for g in games)
+    return f'''<details class="category" id="{key}">
+<summary><span>{esc(shelf['label'])}</span><small>{fa_number(count)} آلبوم</small>
+  <span class="sleeves" dir="ltr" aria-hidden="true">{samples}</span>
+</summary>
+<ul class="albums">{cards}</ul>
+</details>'''
+
+
+def build_index(albums, library):
+    total = fa_number(len(albums))
+    title = 'پخش آنلاین و دانلود موسیقی متن بازی‌ها | آرش فولادی'
+    description = (f'آرشیو شخصی آرش فولادی با {total} آلبوم موسیقی بازی‌ها، از دورف فورترس تا ماینکرفت. '
+                   'جست‌وجوی آهنگ و آهنگساز، پخش آنلاین و لینک دانلود ترک‌ها از KHInsider.')
+    body = Template((TEMPLATES / 'music-index.html.in').read_text()).substitute(
+        total=total, picks='\n'.join(pick(slug, name, albums) for slug, name in PICKS),
+        categories='\n'.join(category_block(k, s, albums) for k, s in library.items()))
+    return document(INDEX_URL, title, description, body)
+
+
+def track_list(album):
+    rows = []
+    for i, (name, duration, stream) in enumerate(album['playlist'], 1):
+        rows.append(f'<li id="track-{i}"><a href="{esc(album["url"])}" data-stream="{esc(stream)}">'
+                    f'<span class="number">{i:02}</span><span class="song">{esc(name)}</span>'
+                    f'<span class="time">{esc(duration)}</span></a></li>')
+    count = fa_number(len(rows))
+    tracks = '\n'.join(rows)
+    return f'''<section class="tracklist">
+<div class="heading"><h2>پخش آنلاین ترک‌ها <span id="track-count" aria-live="polite">({count})</span></h2>
+<input hidden type="search" id="track-search" dir="auto" aria-label="جست‌وجوی نام یا شمارهٔ ترک" placeholder="نام یا شمارهٔ ترک"></div>
+{PLAYER}<p id="no-tracks" hidden>ترکی با این نام یا شماره پیدا نشد.</p>
+<ol class="tracks" lang="en" dir="ltr">
+{tracks}
+</ol>
+</section>
+<script defer src="/assets/js/music.js?v=20261220"></script>'''
+
+
+def listening_note(a, slug):
+    if slug in NOTES or a.get('note'):
+        return esc(NOTES.get(slug) or a['note'])
+    first, last = a['playlist'][0][0], a['playlist'][-1][0]
+    if len(a['playlist']) < 2 or re.fullmatch(r'Track\s*\d+', first, re.I):
+        return 'برای رفتن به یک قطعه، شمارهٔ آن را در کادر جست‌وجوی ترک‌ها وارد کنید.'
+    return (f'این مجموعه با <a href="#track-1"><bdi>{esc(first)}</bdi></a> شروع می‌شود و با '
+            f'<a href="#track-{a["tracks"]}"><bdi>{esc(last)}</bdi></a> تمام می‌شود.')
+
+
+def duration_seconds(duration):
+    seconds = 0
+    for field in duration.split(':'):
+        seconds = seconds * 60 + int(field)
+    return seconds
+
+
+def build_page(album, slug, game=None, category=None, library=None):
+    name, fa = album['album'], album['persian']
+    edition = game['albums'][slug] if game else name
+    count, year = fa_number(album['tracks']), fa_number(album['year'])
+    cover = esc(album['cover'])
+    # Distinguish editions without losing the bilingual game name or changing URLs.
+    label = name if len(name) <= 48 or not game else f'{game["name"]} · {edition}'
+    if game and len(game['albums']) > 1 and name == game['name'] and edition != name:
+        label += ' · ' + edition
+    title = f'{label} | پخش و دانلود موسیقی {fa}'
+    if album.get('apple'):
+        title = f'پخش و دانلود آلبوم موسیقی {fa} ({name}) | آرش فولادی'
+    desc = album.get('description') or (
+        f'پخش آنلاین {count} ترک از آلبوم {name} برای بازی {fa}، نسخهٔ {year}. '
+        'فهرست آهنگ‌ها، زمان هر قطعه و لینک دانلود از KHInsider.')
+    if slug == 'ost-05-pro-evolution-soccer-2013-3d':
+        desc = f'پخش آنلاین و دانلود موسیقی PES 2013 نسخهٔ نینتندو 3DS از KHInsider. این گیم‌ریپ {count} ترک دارد و با نسخهٔ کامپیوتر متفاوت است.'
+    back = f'<a class="back" href="{INDEX_URL}">موسیقی بازی‌ها</a>'
+    if category:
+        back += f' / <a class="back" href="{INDEX_URL}#{category}">{esc(library[category]["label"])}</a>'
+    source = f'<a href="{esc(album["url"])}" target="_blank" rel="noopener noreferrer">دانلود ترک‌ها از <bdi lang="en">KHInsider</bdi></a>'
+    if album.get('apple'):
+        source += f' · <a href="{esc(album["apple"])}" lang="en" dir="ltr">Apple Music</a>'
+    more = ''
+    if game and len(game['albums']) > 1:
+        links = [f'<a href="{route(other)}"><bdi lang="en">{esc(other_name)}</bdi></a>'
+                 for other, other_name in game['albums'].items() if other != slug]
+        more = '<p class="related">از همین مجموعه: ' + ' · '.join(links) + '</p>'
+    edition_label = f' <bdi lang="en">{esc(edition)}</bdi>' if more else ''
+    track_label = KINDS.get(album['kind'], 'آلبوم')
+    seconds = sum(duration_seconds(d) for _, d, _ in album['playlist'])
+    length = f'{seconds // 3600}:{seconds // 60 % 60:02}:{seconds % 60:02}'
+    body = f'''<header class="album" data-album="{esc(name)}" data-cover="{cover}" data-track-count="{album['tracks']}">
+  <img src="{cover}" alt="جلد آلبوم {esc(name)}" width="600" height="600">
+  <div>
+    <div class="trail">{back}</div>
+    <h1>موسیقی بازی {esc(fa)}{edition_label}</h1>
+    <p class="credit" lang="en" dir="ltr">{esc(name)} · <span class="artist">{esc(album["composer"])}</span> · {album["year"]}</p>
+    <p class="facts">{track_label} · {count} ترک · <bdi dir="ltr">{length}</bdi></p>
+    <p class="note">{listening_note(album, slug)}</p>
+    <p class="sources">{source}</p>
+    {more}
+  </div>
+</header>
+{track_list(album)}
+<footer><a href="{INDEX_URL}">همهٔ آلبوم‌های موسیقی بازی‌ها</a></footer>'''
+    return document(route(slug), title, desc, body)
+
+
 def main():
-    albums = json.loads(DATA.read_text(encoding='utf-8'))['albums']
-    albums.sort(key=sort_key)
-    used = set()
-    cards = []
-    for entry in EXISTING:
-        cards.append(f'''  <li><a href="{entry['url']}"><img src="{entry['image']}" alt="تصویر بازی {esc(entry['game'])}" width="600" height="600">
-    <strong dir="ltr" lang="en">{esc(entry['title'])}</strong>
-    <span>{esc(entry['game'])}<small>{fa_number(entry['tracks'])} ترک</small></span></a></li>''')
-
-    expected_pages = set()
-    for album in albums:
-        slug = album_slug(album, used)
-        cover = album.get("cover") or f"/list/images/music/top-{album['rank']}.webp"
-        if not (ROOT / cover.lstrip('/')).is_file():
-            raise FileNotFoundError(f'Missing local cover: {cover}')
-        route = f'/list/music/{slug}/'
-        expected_pages.add(route)
-        cards.append(f'''  <li><a href="{route}"><img src="{cover}" alt="تصویر بازی {esc(album['persian'])}" width="600" height="600" loading="lazy" decoding="async">
-    <strong dir="ltr" lang="en">{esc(album['album'])}</strong>
-    <span>{esc(album['persian'])}<small>{entry_copy(album)}</small></span></a></li>''')
-        page = ROOT / 'list/music' / slug / 'index.html'
-        page.parent.mkdir(parents=True, exist_ok=True)
-        page.write_text(build_page(album, slug), encoding='utf-8')
-
-    index = INDEX.read_text(encoding='utf-8')
-    index = re.sub(r'<title>.*?</title>', '<title>پخش آنلاین و دانلود موسیقی متن بازی‌ها | آرش فولادی</title>', index, count=1)
-    index = re.sub(
-        r'<meta name="description" content="[^"]*">',
-        f'<meta name="description" content="آرشیو {fa_number(len(EXISTING) + len(albums))} آلبوم موسیقی متن بازی‌ها، از هف‌لایف تا ماینکرفت. نام بازی را به فارسی یا انگلیسی جست‌وجو کنید و به پخش آنلاین و لینک دانلود ترک‌ها دسترسی داشته باشید.">',
-        index, count=1,
-    )
-    index = re.sub(
-        r'(<header class="heading">\s*<h1>.*?</h1>\s*)<span aria-live="polite">.*?</span>(\s*</header>)',
-        rf'\g<1><span aria-live="polite">{fa_number(len(EXISTING) + len(albums))} آلبوم</span>\g<2>',
-        index, count=1, flags=re.S,
-    )
-    grid = '<ul class="albums">\n' + '\n'.join(cards) + '\n</ul>'
-    index, count = re.subn(r'<ul class="albums">.*?</ul>', lambda _: grid, index, count=1, flags=re.S)
-    if count != 1:
-        raise ValueError('Could not locate the existing music album grid')
-    INDEX.write_text(index, encoding='utf-8')
-
-    for page in (ROOT / 'list/music').glob('ost-*/index.html'):
-        route = '/list/music/' + page.parent.name + '/'
-        if route not in expected_pages:
-            page.unlink()
-            try:
-                page.parent.rmdir()
-            except OSError:
-                pass
-    print(f'Added {len(albums)} KHInsider editions to {INDEX.relative_to(ROOT)}; total album cards: {len(EXISTING) + len(albums)}.')
+    albums, library = load_catalog()
+    pages = {INDEX: build_index(albums, library)}
+    search = {}
+    for category, shelf in library.items():
+        for game in shelf['games']:
+            for slug in game['albums']:
+                album = albums[slug]
+                path = ROOT / 'list/music' / slug / 'index.html'
+                pages[path] = build_page(album, slug, game, category, library)
+                search[slug] = [row[0] for row in album['playlist']]
+    pages[ROOT / 'assets/data/music-tracks.json'] = json.dumps(search, ensure_ascii=False, separators=(',', ':')) + '\n'
+    for path, content in pages.items():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(content)
+    print(f'Built {len(library)} categories, {len(albums)} albums and {sum(map(len, search.values()))} tracks.')
 
 
 if __name__ == '__main__':

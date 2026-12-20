@@ -43,10 +43,20 @@ def run(api):
             page.goto(f'http://127.0.0.1:{server.server_port}/list/music.html')
             field = page.locator('#album-search')
             cards = page.locator('.albums li:visible')
-            total = cards.count()
-            for query, n in [('half life', 1), ('هف لایف', 1), ('risk of rain ۲', 1), ('zzzxxxx', 0), ('', total)]:
+            total = page.locator('.albums li').count()
+            assert cards.count() == 0
+            page.locator('#indie summary').click()
+            before = cards.count()
+            assert 0 < before < total
+            for query, n in [('half life', 1), ('هف لایف', 1), ('risk of rain ۲', 1), ('zzzxxxx', 0), ('', before)]:
                 field.fill(query)
                 assert cards.count() == n, query
+            field.fill('Sweden')
+            page.locator('#track-results a').first.click()
+            page.wait_for_selector('.player:visible')
+            assert page.locator('.now strong').inner_text() == 'Sweden'
+            page.fill('#track-search', '۱۳')
+            assert page.locator('.tracks li:visible .song').inner_text() == 'Wet Hands'
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
             page.set_content(build.build_page(album, 'example'), wait_until='networkidle')
             assert page.locator('.player:visible').count() == 1

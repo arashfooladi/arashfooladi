@@ -3,6 +3,30 @@
   const audio = panel.querySelector('audio');
   const album = document.querySelector('.album');
   const links = [...document.querySelectorAll('[data-stream]')];
+  const field = document.querySelector('#track-search');
+  const count = document.querySelector('#track-count');
+  const empty = document.querySelector('#no-tracks');
+  const normalize = value => value.normalize('NFKD').toLowerCase()
+    .replace(/[يى]/g, 'ی').replace(/ك/g, 'ک')
+    .replace(/[۰-۹٠-٩]/g, digit => digit.charCodeAt(0) % 16)
+    .replace(/[^\p{L}\p{N}]+/gu, '');
+  const rows = links.map(link => ({
+    row: link.parentElement, name: normalize(link.querySelector('.song').textContent)
+  }));
+  function filter() {
+    const q = normalize(field.value);
+    const number = /^\d+$/.test(q) ? Number(q) : null;
+    let visible = 0;
+    rows.forEach(({row, name}, i) => {
+      row.hidden = number === null ? !name.includes(q) : number !== i + 1 && name !== q;
+      if (!row.hidden) visible++;
+    });
+    count.textContent = '(' + visible.toLocaleString('fa-IR') + ')';
+    empty.hidden = visible !== 0;
+  }
+  field.hidden = false;
+  field.addEventListener('input', filter);
+  window.addEventListener('pageshow', filter);
   if (!audio.canPlayType('audio/mpeg') || !links.length) return;
 
   const toggle = panel.querySelector('.toggle');
@@ -121,6 +145,24 @@
     if (index < tracks.length - 1) play(index + 1);
     else updateButtons();
   });
+  // A shared fragment should select the track without starting audio on load.
+  function followTrack() {
+    const match = /^#track-(\d+)$/.exec(location.hash);
+    const i = match ? Number(match[1]) - 1 : -1;
+    if (!tracks[i]) return;
+    field.value = '';
+    filter();
+    if (index !== i) {
+      ++request;
+      audio.pause();
+      audio.removeAttribute('src');
+      audio.load();
+      select(i);
+    }
+    rows[i].row.scrollIntoView({block: 'center'});
+  }
   select(0);
   panel.hidden = false;
+  followTrack();
+  window.addEventListener('hashchange', followTrack);
 })();

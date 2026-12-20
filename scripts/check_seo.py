@@ -220,8 +220,16 @@ def main():
                     check(album['numTracks'] == expected_tracks,
                           f'{label}: album metadata must match its declared track count')
                 if page.song_count:
-                    check(album['byArtist'] and all(artist.get('name') for artist in album['byArtist']),
+                    check(album.get('creditText') and all(artist.get('name') for artist in album.get('byArtist', [])),
                           f'{label}: missing musician credit')
+                    check(album.get('duration') and album.get('description') == entity['description'],
+                          f'{label}: missing album duration or stale description')
+                    check(all(f'track-{i}' in page.ids for i in range(1, page.song_count + 1)),
+                          f'{label}: broken track anchors')
+                    if 'track' in album:
+                        check(len(album['track']) == page.song_count and all(
+                            t['url'] == f'{page.url}#track-{i}' and t['name'] and t['duration']
+                            for i, t in enumerate(album['track'], 1)), f'{label}: invalid linked track list')
                 if page.streams:
                     check(len(set(page.streams)) == len(page.streams) == page.song_count,
                           f'{label}: missing or duplicate audio streams')

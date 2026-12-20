@@ -1,0 +1,32 @@
+<header class="library-heading">
+  <div>
+    <h1>موسیقی متن بازی‌ها</h1>
+    <p>بعضی بازی‌ها را سال‌هاست تمام کرده‌ام، ولی هنوز به موسیقی‌شان گوش می‌دهم.</p>
+  </div>
+  <label class="searchbox" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.75"/><path d="m15 15 6 6"/></svg>
+    <input type="search" dir="auto" id="album-search" aria-label="جست‌وجوی بازی، آلبوم، آهنگساز یا ترک" placeholder="بازی، آلبوم، آهنگساز یا ترک">
+  </label>
+</header>
+<section class="picks" dir="ltr" lang="en" aria-labelledby="picks-title">
+  <h2 id="picks-title"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M15 2 20 12 30 11 22 19 25 29 15 22 5 28 9 17 1 10 12 12Z"/></svg>Arash’s Pick</h2>
+  <ul>$picks</ul>
+</section>
+<section class="collection" aria-labelledby="browse">
+  <div class="heading">
+    <h2 id="browse">دسته‌بندی‌ها</h2>
+    <span id="result-count" aria-live="polite">$total آلبوم</span>
+  </div>
+  <p hidden id="no-albums">چیزی با این نام پیدا نکردم.</p>
+  $categories
+  <div id="track-results" hidden>
+    <h3>ترک‌ها</h3>
+    <ul dir="ltr" lang="en"></ul>
+    <button type="button" hidden>نمایش بیشتر</button>
+  </div>
+</section>
+<footer class="music-footer">
+  <p>برای پخش آنلاین، یک آلبوم را باز کنید. لینک دانلود ترک‌ها در صفحهٔ هر آلبوم به <bdi lang="en">KHInsider</bdi> می‌رود.</p>
+  <a href="/list/">آرشیو شخصی</a>
+</footer>
+<script defer src="/assets/js/music-search.js?v=20261220"></script>

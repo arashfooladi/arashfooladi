@@ -31,18 +31,49 @@ PAGE_MODIFIED = {
     '/journal/microservices-solo-project/': '2026-12-15',
     '/': '2026-12-15',
     '/list/': '2026-12-19',
-    '/list/music.html': '2026-12-19',
+    '/list/music.html': '2026-12-20',
     '/list/games.html': '2026-12-15',
     '/list/pictures.html': '2026-12-15',
     '/list/games/gylt.html': '2026-12-15',
     '/list/pictures/firelight.html': '2026-12-15',
-    '/list/music/half-life/': '2026-12-19',
-    '/list/music/dwarf-fortress/': '2026-12-19',
-    '/list/music/balatro/': '2026-12-19',
-    '/list/music/risk-of-rain-2/': '2026-12-19',
+    '/list/music/half-life/': '2026-12-20',
+    '/list/music/dwarf-fortress/': '2026-12-20',
+    '/list/music/balatro/': '2026-12-20',
+    '/list/music/risk-of-rain-2/': '2026-12-20',
     '/journal/': '2026-12-07',
     '/journal/sonnet-5-5-opus-5-5-gpt-6-1-sol/': '2026-10-02',
 }
+def soundtrack_credits(credit):
+    # Preserve ensemble / compilation credits without inventing a person named "Various".
+    names = re.split(r', | & | \+ | / ', credit)
+    result = []
+    for name in names:
+        name = name.removesuffix(' et al.').strip()
+        if name.lower() in ('various', 'music kits', 'etc.', ''):
+            continue
+        kind = {'Percival': 'MusicGroup', 'Supercell': 'Organization'}.get(name, 'Person')
+        result.append({'@type': kind, 'name': name})
+    return result
+
+
+def recording_data(text, url):
+    rows = re.findall(r'<li id="(track-\d+)">.*?<span class="song">([^<]+)</span><span class="time">([\d:]+)</span>', text)
+    tracks = []
+    total = 0
+    for anchor, name, duration in rows:
+        seconds = 0
+        for field in duration.split(':'):
+            seconds = seconds * 60 + int(field)
+        total += seconds
+        tracks.append({'@type': 'MusicRecording', 'name': unescape(name),
+                       'url': f'{url}#{anchor}', 'duration': f'PT{seconds}S'})
+    result = {'duration': f'PT{total}S'} if rows else {}
+    # Avoid a second copy of very large track lists and anonymous numbered files.
+    if 0 < len(tracks) <= 100 and not any(re.fullmatch(r'Track *\d+', t['name'], re.I) for t in tracks):
+        result['track'] = tracks
+    return result
+
+
 def plain(text):
     return unescape(re.sub(r'<[^>]+>', ' ', text)).strip()
 
@@ -124,7 +155,7 @@ for path in sorted(ROOT.rglob('*.html')):
     if route in markdown_notes and not (ROOT / image_path.lstrip('/')).is_file():
         image_path = '/assets/images/social/journal.png'
     default_modified = (SITE_UPDATED if route.startswith(SERVICE_PREFIX)
-                        else '2026-12-19' if route.startswith('/list/music/') else MODIFIED)
+                        else '2026-12-20' if route.startswith('/list/music/') else MODIFIED)
     modified = note.get('modified', note.get('date')) or PAGE_MODIFIED.get(route, default_modified)
     topic = note.get('category', LEGACY_TOPICS.get(slug))
     excerpt = description if note else LEGACY_EXCERPTS.get(slug, '')
@@ -229,8 +260,12 @@ for route,p in pages.items():
             'mainEntityOfPage': {'@id': page['@id']},
         }
         if artists:
-            album['byArtist'] = [{'@type': 'Person', 'name': name}
-                                 for name in plain(artists[1]).split(' & ')]
+            album['creditText'] = plain(artists[1])
+            credits = soundtrack_credits(album['creditText'])
+            if credits:
+                album['byArtist'] = credits
+        album['description'] = p['description']
+        album.update(recording_data(text, url))
         graph.append(album)
         page['mainEntity'] = {'@id': album['@id']}
         page['author'] = {'@id': person['@id']}

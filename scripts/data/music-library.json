@@ -1,0 +1,483 @@
+{
+  "indie": {
+    "label": "بازی‌های مستقل",
+    "games": [
+      {
+        "name": "Hollow Knight",
+        "fa": "هالو نایت",
+        "aliases": [
+          "هالو نایت سیلک سانگ"
+        ],
+        "albums": {
+          "ost-29-hollow-knight": "Hollow Knight",
+          "ost-29-hollow-knight-silksong": "Silksong"
+        }
+      },
+      {
+        "name": "Hades",
+        "fa": "هیدیز",
+        "aliases": [
+          "هادس"
+        ],
+        "albums": {
+          "ost-50-hades-original-soundtrack": "Hades",
+          "ost-50-hades-ii-original-soundtrack": "Hades II"
+        }
+      },
+      {
+        "name": "Balatro",
+        "fa": "بالاترو",
+        "aliases": [],
+        "albums": {
+          "balatro": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Cuphead",
+        "fa": "کاپ‌هد",
+        "aliases": [
+          "کاپ هد"
+        ],
+        "albums": {
+          "ost-35-cuphead-original-soundtrack": "Original Soundtrack",
+          "ost-35-cuphead-the-delicious-last-course-original-soundtrack": "The Delicious Last Course"
+        }
+      },
+      {
+        "name": "Risk of Rain 2",
+        "fa": "ریسک آو رین ۲",
+        "aliases": [
+          "ror2"
+        ],
+        "albums": {
+          "risk-of-rain-2": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Stardew Valley",
+        "fa": "استاردو ولی",
+        "aliases": [
+          "استاردیو ولی"
+        ],
+        "albums": {
+          "ost-30-stardew-valley": "2020 Edition",
+          "ost-30-stardew-valley-original-soundtrack": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Terraria",
+        "fa": "تراریا",
+        "aliases": [],
+        "albums": {
+          "ost-31-terraria-soundtrack": "Soundtrack",
+          "ost-31-terraria-soundtrack-volume-4": "Volume 4"
+        }
+      },
+      {
+        "name": "Geometry Dash",
+        "fa": "جئومتری دش",
+        "aliases": [
+          "جیومتری دش"
+        ],
+        "albums": {
+          "ost-21-geometry-dash-soundtrack-all-volumes": "All Volumes",
+          "ost-21-geometry-dash": "Soundtrack",
+          "ost-21-geometry-dash-2": "Gamerip"
+        }
+      }
+    ]
+  },
+  "strategy": {
+    "label": "استراتژی و ساخت‌وساز",
+    "games": [
+      {
+        "name": "Dwarf Fortress",
+        "fa": "دورف فورترس",
+        "aliases": [
+          "دورف فورترس"
+        ],
+        "albums": {
+          "dwarf-fortress": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Minecraft",
+        "fa": "ماینکرفت",
+        "aliases": [
+          "ماین کرافت",
+          "ماینکرفت"
+        ],
+        "albums": {
+          "ost-04-minecraft-volume-alpha": "Volume Alpha",
+          "ost-04-minecraft-soundtrack-volume-alpha-and-beta-complete-edition": "Volume Alpha & Beta"
+        }
+      },
+      {
+        "name": "Stronghold Crusader",
+        "fa": "قلعه خشم",
+        "aliases": [
+          "جنگ های صلیبی",
+          "قلعه"
+        ],
+        "albums": {
+          "ost-08-stronghold-crusader": "Crusader",
+          "ost-08-stronghold-crusader-hd": "Crusader HD",
+          "ost-08-stronghold-crusader-definitive-edition": "Definitive Edition"
+        }
+      },
+      {
+        "name": "Age of Empires II",
+        "fa": "عصر امپراطوری‌ها ۲",
+        "aliases": [
+          "aoe2",
+          "عصر امپراتوری ها"
+        ],
+        "albums": {
+          "ost-09-age-of-empires-ii": "Age of Empires II",
+          "ost-09-age-of-empires-ii-the-age-of-kings": "The Age of Kings",
+          "ost-09-age-of-empires-ii-definitive-edition-soundtrack-volume-1": "Definitive Edition · Vol. 1"
+        }
+      },
+      {
+        "name": "Warcraft III",
+        "fa": "وارکرفت ۳",
+        "aliases": [
+          "وارکرافت"
+        ],
+        "albums": {
+          "ost-10-warcraft-iii-reign-of-chaos-soundtrack": "Reign of Chaos · Soundtrack",
+          "ost-10-warcraft-iii-reign-of-chaos": "Reign of Chaos · Gamerip",
+          "ost-10-warcraft-iii-the-frozen-throne-soundtrack-ep": "The Frozen Throne EP"
+        }
+      },
+      {
+        "name": "Clash of Clans",
+        "fa": "کلش آو کلنز",
+        "aliases": [
+          "coc"
+        ],
+        "albums": {
+          "ost-16-clash-of-clans-soundtrack": "Gamerip"
+        }
+      },
+      {
+        "name": "Clash Royale",
+        "fa": "کلش رویال",
+        "aliases": [],
+        "albums": {
+          "ost-17-clash-royale": "Gamerip"
+        }
+      },
+      {
+        "name": "Plants vs. Zombies",
+        "fa": "گیاهان در برابر زامبی‌ها",
+        "aliases": [
+          "pvz"
+        ],
+        "albums": {
+          "ost-22-plants-vs-zombies-original-soundtrack": "Original Soundtrack"
+        }
+      }
+    ]
+  },
+  "adventure": {
+    "label": "اکشن و ماجراجویی",
+    "games": [
+      {
+        "name": "Prince of Persia",
+        "fa": "شاهزاده پارسی",
+        "aliases": [
+          "شاهزاده ایرانی"
+        ],
+        "albums": {
+          "ost-12-prince-of-persia-warrior-within-original-soundtrack": "Warrior Within",
+          "ost-12-prince-of-persia-the-sands-of-time-original-sound-track": "The Sands of Time"
+        }
+      },
+      {
+        "name": "Assassin’s Creed II",
+        "fa": "اساسین کرید ۲",
+        "aliases": [
+          "ac2"
+        ],
+        "albums": {
+          "ost-14-assassin-s-creed-ii-original-game-soundtrack": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Assassin’s Creed IV",
+        "fa": "اساسین کرید ۴ بلک فلگ",
+        "aliases": [
+          "ac4"
+        ],
+        "albums": {
+          "ost-47-assassin-s-creed-iv-black-flag-game-soundtrack-the-complete-edition": "Black Flag · Complete Edition",
+          "ost-47-assassin-s-creed-iv-black-flag-game-soundtrack-sea-shanty-edition": "Sea Shanties",
+          "ost-47-assassin-s-creed-iv-black-flag-game-soundtrack-sea-shanty-edition-vol-2": "Sea Shanties · Vol. 2"
+        }
+      },
+      {
+        "name": "God of War",
+        "fa": "گاد آو وار",
+        "aliases": [
+          "gow",
+          "خدای جنگ"
+        ],
+        "albums": {
+          "ost-32-god-of-war-playstation-soundtrack": "PlayStation Soundtrack",
+          "ost-32-god-of-war": "Gamerip"
+        }
+      },
+      {
+        "name": "The Last of Us",
+        "fa": "لست آو آس",
+        "aliases": [
+          "tlou"
+        ],
+        "albums": {
+          "ost-33-the-last-of-us-soundtrack": "Soundtrack",
+          "ost-33-the-last-of-us-original-soundtrack-4xlp": "Original Soundtrack · 4xLP",
+          "ost-33-the-last-of-us-part-ii": "Part II"
+        }
+      },
+      {
+        "name": "Detroit: Become Human",
+        "fa": "دیترویت بیکام هیومن",
+        "aliases": [],
+        "albums": {
+          "ost-48-detroit-become-human-original-soundtrack": "Soundtrack · 19 tracks",
+          "ost-48-detroit-become-human-original-video-game-soundtrack": "Soundtrack · 86 tracks"
+        }
+      },
+      {
+        "name": "Silent Hill 2",
+        "fa": "سایلنت هیل ۲",
+        "aliases": [],
+        "albums": {
+          "ost-46-silent-hill-2-original-soundtrack": "Original Soundtrack · 2001",
+          "ost-46-silent-hill-2-original-soundtrack-2024": "Original Soundtrack · 2024"
+        }
+      },
+      {
+        "name": "Five Nights at Freddy’s",
+        "fa": "پنج شب با فردی",
+        "aliases": [
+          "fnaf"
+        ],
+        "albums": {
+          "ost-36-five-nights-at-freddy-s": "Five Nights at Freddy’s",
+          "ost-36-five-nights-at-freddy-s-2": "Five Nights at Freddy’s 2",
+          "ost-36-five-nights-at-freddy-s-fnaf-security-breach-ruin-dlc": "Security Breach · Ruin"
+        }
+      }
+    ]
+  },
+  "worlds": {
+    "label": "جهان‌باز و نقش‌آفرینی",
+    "games": [
+      {
+        "name": "Red Dead Redemption 2",
+        "fa": "رد دد ریدمپشن ۲",
+        "aliases": [
+          "rdr2",
+          "رد دد"
+        ],
+        "albums": {
+          "ost-25-the-music-of-red-dead-redemption-ii-original-soundtrack": "Original Soundtrack",
+          "ost-25-red-dead-redemption-2-complete-soundtrack": "Complete Soundtrack"
+        }
+      },
+      {
+        "name": "The Witcher 3",
+        "fa": "ویچر ۳",
+        "aliases": [
+          "ویچر"
+        ],
+        "albums": {
+          "ost-24-the-witcher-3-wild-hunt": "Wild Hunt · 2015",
+          "ost-24-the-witcher-3-wild-hunt-soundtrack": "Wild Hunt · 2017"
+        }
+      },
+      {
+        "name": "Cyberpunk 2077",
+        "fa": "سایبرپانک ۲۰۷۷",
+        "aliases": [],
+        "albums": {
+          "ost-26-cyberpunk-2077-original-score-ep": "Original Score EP",
+          "ost-26-cyberpunk-2077-complete-radio-collection": "Complete Radio Collection",
+          "ost-26-cyberpunk-2077": "Gamerip"
+        }
+      },
+      {
+        "name": "Elden Ring",
+        "fa": "الدن رینگ",
+        "aliases": [],
+        "albums": {
+          "ost-27-elden-ring-digital-soundtrack": "Digital Soundtrack",
+          "ost-27-elden-ring": "Gamerip"
+        }
+      },
+      {
+        "name": "Dark Souls III",
+        "fa": "دارک سولز ۳",
+        "aliases": [],
+        "albums": {
+          "ost-34-dark-souls-iii-official-soundtrack": "Official Soundtrack",
+          "ost-34-dark-souls-iii": "Gamerip"
+        }
+      },
+      {
+        "name": "Genshin Impact",
+        "fa": "گنشین ایمپکت",
+        "aliases": [],
+        "albums": {
+          "ost-37-genshin-impact": "Gamerip",
+          "ost-37-genshin-impact-city-of-winds-and-idylls": "City of Winds and Idylls"
+        }
+      }
+    ]
+  },
+  "multiplayer": {
+    "label": "تیراندازی و چندنفره",
+    "games": [
+      {
+        "name": "Half-Life",
+        "fa": "هف‌لایف",
+        "aliases": [
+          "هالف لایف",
+          "hl1"
+        ],
+        "albums": {
+          "half-life": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Counter-Strike: Global Offensive",
+        "fa": "کانتر استریک",
+        "aliases": [
+          "csgo",
+          "کانتر استرایک"
+        ],
+        "albums": {
+          "ost-06-counter-strike-global-offensive-soundtrack": "Global Offensive · Soundtrack",
+          "ost-06-counter-strike-global-offensive": "Global Offensive · Gamerip"
+        }
+      },
+      {
+        "name": "Call of Duty: Modern Warfare 2",
+        "fa": "کالاف دیوتی مدرن وارفر ۲",
+        "aliases": [
+          "cod mw2",
+          "کال آف دیوتی"
+        ],
+        "albums": {
+          "ost-11-call-of-duty-modern-warfare-2-original-score": "Original Score",
+          "ost-11-call-of-duty-modern-warfare-2": "Gamerip"
+        }
+      },
+      {
+        "name": "Fortnite",
+        "fa": "فورتنایت",
+        "aliases": [
+          "فورت نایت"
+        ],
+        "albums": {
+          "ost-41-fortnite": "Gamerip",
+          "ost-41-fortnite-music-archive": "Music Archive",
+          "ost-41-best-of-fortnite-volume-1-limited-edition": "Best of Fortnite · Vol. 1"
+        }
+      },
+      {
+        "name": "PUBG Mobile",
+        "fa": "پابجی موبایل",
+        "aliases": [],
+        "albums": {
+          "ost-19-pubg-mobile-original-game-soundtrack": "Original Soundtrack",
+          "ost-19-pubg-mobile": "Gamerip"
+        }
+      },
+      {
+        "name": "Free Fire",
+        "fa": "فری فایر",
+        "aliases": [],
+        "albums": {
+          "ost-20-free-fire": "Soundtrack"
+        }
+      },
+      {
+        "name": "Among Us",
+        "fa": "امنگ آس",
+        "aliases": [
+          "امانگ آس"
+        ],
+        "albums": {
+          "ost-23-among-us": "Gamerip"
+        }
+      },
+      {
+        "name": "Roblox",
+        "fa": "رابلاکس",
+        "aliases": [],
+        "albums": {
+          "ost-40-roblox": "Gamerip",
+          "ost-40-roblox-copyright-replacement-music": "Copyright Replacement Music"
+        }
+      }
+    ]
+  },
+  "arcade": {
+    "label": "ورزشی و آرکید",
+    "games": [
+      {
+        "name": "Need for Speed: Most Wanted",
+        "fa": "نید فور اسپید موست وانتد",
+        "aliases": [
+          "nfs",
+          "موست وانتد"
+        ],
+        "albums": {
+          "ost-07-need-for-speed-most-wanted": "Most Wanted"
+        }
+      },
+      {
+        "name": "PES 2013",
+        "fa": "پس ۲۰۱۳",
+        "aliases": [
+          "Pro Evolution Soccer 2013",
+          "پی اس ۲۰۱۳"
+        ],
+        "albums": {
+          "ost-05-pro-evolution-soccer-2013-3d": "3DS"
+        }
+      },
+      {
+        "name": "Angry Birds",
+        "fa": "پرندگان خشمگین",
+        "aliases": [
+          "انگری بردز"
+        ],
+        "albums": {
+          "ost-42-angry-birds-original-game-soundtrack-extended-edition": "Extended Edition",
+          "ost-42-angry-birds": "Angry Birds"
+        }
+      },
+      {
+        "name": "Subway Surfers",
+        "fa": "ساب‌وی سرفرز",
+        "aliases": [],
+        "albums": {
+          "ost-43-subway-surfers": "Subway Surfers",
+          "ost-43-subway-surfers-2023-world-tour-official-soundtrack": "World Tour 2023"
+        }
+      },
+      {
+        "name": "Brawl Stars",
+        "fa": "براول استارز",
+        "aliases": [],
+        "albums": {
+          "ost-18-brawl-stars": "Gamerip"
+        }
+      }
+    ]
+  }
+}

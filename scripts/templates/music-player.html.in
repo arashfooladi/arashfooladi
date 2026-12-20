@@ -1,0 +1,19 @@
+<div class="player" dir="ltr" role="group" aria-label="پخش‌کنندهٔ موسیقی" hidden>
+  <audio preload="none"></audio>
+  <div class="now" lang="en" aria-live="polite" aria-atomic="true">
+    <img alt="" width="48" height="48">
+    <div><strong></strong><span></span></div>
+  </div>
+  <div class="transport">
+    <button type="button" class="previous" aria-label="ترک قبلی"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h2v14H5zM19 5v14L8 12z"/></svg></button>
+    <button type="button" class="toggle" aria-label="پخش"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="play" d="M6 4v16l14-8z"/><path class="pause" d="M5 4h5v16H5zM14 4h5v16h-5z"/></svg></button>
+    <button type="button" class="next" aria-label="ترک بعدی"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 5h2v14h-2zM5 5v14l11-7z"/></svg></button>
+  </div>
+  <div class="timeline">
+    <span class="elapsed">0:00</span>
+    <input type="range" min="0" max="1" value="0" step="1" aria-label="زمان پخش" disabled>
+    <span class="duration"></span>
+  </div>
+  <a class="provider" lang="en" target="_blank" rel="noopener">KHInsider</a>
+  <p class="status" role="status" dir="rtl"></p>
+</div>
