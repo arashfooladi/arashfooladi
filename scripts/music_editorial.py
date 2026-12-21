@@ -8,10 +8,7 @@ PICKS = [
     ('half-life-2', 'Half-Life 2'),
     ('gris', 'GRIS'),
 ]
-EXTERNAL = {
-    'half-life-2': ('هف لایف ۲ هالف لایف ۲ HL2 Kelly Bailey', 'https://downloads.khinsider.com/game-soundtracks/album/half-life-2-official-soundtrack'),
-    'gris': ('گریس گریز Berlinist', 'https://downloads.khinsider.com/game-soundtracks/album/gris-original-soundtrack'),
-}
+EXTERNAL = {}
 
 NOTES = {
     'ost-04-minecraft-volume-alpha':
@@ -29,9 +26,9 @@ NOTES = {
     'ost-26-cyberpunk-2077-complete-radio-collection':
         'اینجا آهنگ‌های رادیوهای نایت‌سیتی را با نام قطعه پیدا می‌کنید. برای موسیقی بی‌کلام بازی، از نسخهٔ کوتاه Original Score EP شروع کنید.',
     'ost-25-the-music-of-red-dead-redemption-ii-original-soundtrack':
-        'آلبوم با Unshaken شروع می‌شود و Moonlight و That’s the Way It Is را هم دارد. برای موسیقی مراحل بازی، مجموعهٔ کامل را از پایین صفحه باز کنید.',
+        'آلبوم با Unshaken شروع می‌شود و Moonlight و That’s the Way It Is را هم دارد. برای موسیقی مراحل بازی، در فهرست آلبوم‌ها دنبال Complete Soundtrack بگردید.',
     'ost-25-red-dead-redemption-2-complete-soundtrack':
         'فهرست از Opening و فصل اول در کولتر شروع می‌شود. برای رفتن به فصل‌های مختلف، واژهٔ Chapter را بین ترک‌ها جست‌وجو کنید.',
     'ost-47-assassin-s-creed-iv-black-flag-game-soundtrack-the-complete-edition':
-        'این آلبوم با تم اصلی بلک فلگ شروع می‌شود. آوازهای دسته‌جمعی ملوان‌ها را در دو آلبوم Sea Shanties پایین صفحه گذاشته‌ام.',
+        'این آلبوم با تم اصلی بلک فلگ شروع می‌شود. برای شنیدن آوازهای دسته‌جمعی ملوان‌ها، Sea Shanties را در فهرست آلبوم‌ها جست‌وجو کنید.',
 }

@@ -42,15 +42,25 @@ def run(api):
             page = browser.new_page(viewport=dict(width=width, height=800))
             page.goto(f'http://127.0.0.1:{server.server_port}/list/music.html')
             field = page.locator('#album-search')
-            cards = page.locator('.albums li:visible')
-            total = page.locator('.albums li').count()
-            assert cards.count() == 0
-            page.locator('#indie summary').click()
-            before = cards.count()
-            assert 0 < before < total
-            for query, n in [('half life', 1), ('هف لایف', 1), ('risk of rain ۲', 1), ('zzzxxxx', 0), ('', before)]:
+            rows = page.locator('.albums li:visible')
+            total = len(build.load_catalog()[0])
+            assert rows.count() == total
+            assert len(set(page.locator('.albums a').evaluate_all('links => links.map(a => a.href)'))) == total
+            assert page.locator('.picks').count() == 0
+            page.locator('.picks-link').click()
+            assert page.url.endswith(build.PICKS_URL)
+            assert page.locator('.picks li').count() == len(build.PICKS)
+            page.locator('nav a[href="/list/music.html"]').click()
+            page.locator('[data-letter="M"]').click()
+            assert 0 < rows.count() < total
+            assert all(name.startswith('M') for name in rows.locator('.release').all_text_contents())
+            page.select_option('#category', 'indie')
+            assert 0 < rows.count() < total
+            page.select_option('#category', '')
+            for query, n in [('half life', 2), ('هف لایف', 2), ('risk of rain ۲', 1),
+                             ('Minecraft', 2), ('ماینکرفت', 2), ('zzzxxxx', 0), ('', total)]:
                 field.fill(query)
-                assert cards.count() == n, query
+                assert rows.count() == n, query
             field.fill('Sweden')
             page.locator('#track-results a').first.click()
             page.wait_for_selector('.player:visible')

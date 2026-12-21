@@ -212,7 +212,7 @@ def main():
                         check(subject['byArtist']['name'] and subject['inAlbum']['name'], f'{label}: missing music credit')
                     if subject['@type'] == 'VideoGame':
                         check(subject['creator']['name'], f'{label}: missing game developer')
-            if page.route.startswith('/list/music/'):
+            if page.route.startswith('/list/music/') and page.route.endswith('/'):
                 album = nodes[entity['mainEntity']['@id']]
                 check(album['@type'] == 'MusicAlbum', f'{label}: missing MusicAlbum structured data')
                 expected_tracks = page.song_count or page.album_track_count

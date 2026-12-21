@@ -9,24 +9,18 @@
     .replace(/[يى]/g, 'ی').replace(/ك/g, 'ک')
     .replace(/[۰-۹٠-٩]/g, digit => digit.charCodeAt(0) % 16)
     .replace(/[^\p{L}\p{N}]+/gu, '');
-  const picks = document.querySelector('.picks');
-  const offsite = [...picks.querySelectorAll('a[href^="https://"]')].map(a => ({
-    item: a.parentElement, key: normalize(a.textContent + ' ' + a.dataset.aliases)
-  }));
+  const category = document.querySelector('#category');
+  const letters = document.querySelector('.letters');
   const albums = new Map();
-  const categories = [...document.querySelectorAll('.category')].map(section => {
-    const games = [...section.querySelectorAll('.albums li')].map(li => {
-      const name = li.querySelector('h3');
-      const game = name.querySelector('bdi').textContent;
-      const editions = [...li.querySelectorAll('a')].map(a => {
-        albums.set(a.pathname.split('/').at(-2), {a, game});
-        return {a, key: normalize(a.dataset.search + ' ' + a.textContent)};
-      });
-      return {li, key: normalize(name.textContent + ' ' + li.dataset.aliases), editions};
+  for (const row of document.querySelectorAll('.albums li')) {
+    const a = row.querySelector('a');
+    const album = row.querySelector('.release').textContent;
+    albums.set(a.pathname.split('/').at(-2), {
+      row, album, path: a.pathname, key: normalize(row.dataset.search + ' ' + a.textContent)
     });
-    return {section, games, number: section.querySelector('summary small')};
-  });
-  let trackIndex, fetching, matches = [], shown = 0, beforeSearch;
+  }
+  let letter = '';
+  let trackIndex, fetching, matches = [], shown = 0;
   const number = n => n.toLocaleString('fa-IR');
 
   function showMore() {
@@ -47,41 +41,18 @@
   function filter() {
     const q = normalize(field.value);
     let total = 0;
-    if (q && !beforeSearch) beforeSearch = new Set(categories.filter(c => c.section.open));
-    for (const category of categories) {
-      const {section, games, number: counter} = category;
-      let n = 0;
-      const wholeSection = normalize(section.querySelector('summary span').textContent).includes(q);
-      for (const {li, key, editions} of games) {
-        const wholeGame = wholeSection || key.includes(q);
-        let visible = 0;
-        for (const {a, key} of editions) {
-          a.hidden = !wholeGame && !key.includes(q);
-          if (!a.hidden) visible++;
-        }
-        li.hidden = !visible;
-        n += visible;
-      }
-      section.hidden = !n;
-      counter.textContent = number(n) + ' آلبوم';
-      if (q) section.open = !!n;
-      else if (beforeSearch) section.open = beforeSearch.has(category);
-      total += n;
+    for (const {row, key, album} of albums.values()) {
+      row.hidden = !key.includes(q) || !album.toUpperCase().startsWith(letter)
+        || !!category.value && category.value !== row.dataset.category;
+      if (!row.hidden) total++;
     }
-    if (!q) {
-      beforeSearch = null;
-      if (trackIndex === null) trackIndex = undefined;
-    }
-    const showExternal = q && offsite.some(({key}) => key.includes(q));
-    picks.hidden = !!q && !showExternal;
-    for (const li of picks.querySelectorAll('li')) {
-      li.hidden = !!showExternal && !offsite.some(({item, key}) => item === li && key.includes(q));
-    }
-    matches = q.length >= 2 && trackIndex ? trackIndex.filter(t => t.key.includes(q)) : [];
+    if (!q && trackIndex === null) trackIndex = undefined;
+    matches = q.length >= 2 && trackIndex ? trackIndex.filter(t =>
+      t.key.includes(q) && (!category.value || t.category === category.value)) : [];
     const pending = q.length >= 2 && trackIndex === undefined && !fetching;
     if (pending) {
       // Keep the track catalogue off the initial page load.
-      fetching = fetch('/assets/data/music-tracks.json?v=20261220')
+      fetching = fetch('/assets/data/music-tracks.json?v=20261221')
         .then(response => {
           if (!response.ok) throw new Error(response.status);
           return response.json();
@@ -91,10 +62,9 @@
           for (const [slug, titles] of Object.entries(data)) {
             const entry = albums.get(slug);
             if (!entry) continue;
-            const {a, game} = entry;
-            const album = game + ' · ' + a.querySelector('bdi').textContent;
+            const {path, album, row} = entry;
             titles.forEach((title, i) => trackIndex.push({
-              title, key: normalize(title), url: a.pathname + '#track-' + (i + 1), album
+              title, key: normalize(title), url: path + '#track-' + (i + 1), album, category: row.dataset.category
             }));
           }
         })
@@ -107,25 +77,43 @@
     results.hidden = !matches.length;
     if (matches.length) showMore();
     count.textContent = number(total) + ' آلبوم' + (matches.length ? ' · ' + number(matches.length) + ' ترک' : '');
-    empty.hidden = !!(total || matches.length || showExternal);
+    empty.hidden = !!(total || matches.length);
     empty.textContent = fetching ? 'در حال جست‌وجوی ترک‌ها…' :
       trackIndex === null ? 'آلبومی پیدا نشد. جست‌وجوی ترک‌ها در دسترس نیست.' : 'چیزی با این نام پیدا نکردم.';
   }
 
-  function openCategory() {
-    const section = document.getElementById(location.hash.slice(1));
-    if (!section?.classList.contains('category')) return;
-    field.value = '';
-    filter();
-    section.open = true;
-    section.scrollIntoView();
+  function chooseLetter(value) {
+    letter = value;
+    for (const button of letters.querySelectorAll('button')) {
+      button.setAttribute('aria-pressed', String(button.dataset.letter === value));
+    }
   }
-  field.parentElement.hidden = false;
-  field.addEventListener('input', filter);
-  more.addEventListener('click', showMore);
-  window.addEventListener('hashchange', openCategory);
-  window.addEventListener('pageshow', event => {
+
+  // Keep existing links such as music.html#indie usable.
+  function readCategory() {
+    category.value = location.hash.slice(1);
+    if (category.selectedIndex < 0) category.value = '';
     filter();
-    if (!event.persisted) openCategory();
+  }
+
+  document.querySelector('.tools').hidden = letters.hidden = false;
+  field.addEventListener('input', () => {
+    chooseLetter('');
+    filter();
   });
+  category.addEventListener('change', () => {
+    history.replaceState(null, '', location.pathname + location.search + (category.value ? '#' + category.value : ''));
+    chooseLetter('');
+    filter();
+  });
+  letters.addEventListener('click', event => {
+    const button = event.target.closest('button');
+    if (!button) return;
+    field.value = '';
+    chooseLetter(button.dataset.letter);
+    filter();
+  });
+  more.addEventListener('click', showMore);
+  window.addEventListener('hashchange', readCategory);
+  window.addEventListener('pageshow', readCategory);
 })();

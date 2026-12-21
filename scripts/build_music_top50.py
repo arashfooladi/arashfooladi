@@ -18,6 +18,7 @@ DIGITS = str.maketrans('0123456789', '۰۱۲۳۴۵۶۷۸۹')
 KINDS = {'Soundtrack': 'موسیقی متن', 'Gamerip': 'گیم‌ریپ', 'Compilation': 'مجموعه'}
 BASE = 'https://arashfooladi.ir'
 INDEX_URL = '/list/music.html'
+PICKS_URL = '/list/music/picks.html'
 
 
 def fa_number(value):
@@ -95,10 +96,10 @@ def document(url, title, description, body):
 <link rel="canonical" href="{BASE}{url}">
 <link rel="stylesheet" href="/assets/css/fonts.css">
 <link rel="stylesheet" href="/assets/css/list.css?v=20261128">
-<link rel="stylesheet" href="/assets/css/music.css?v=20261220">
+<link rel="stylesheet" href="/assets/css/music.css?v=20261221">
 </head>
 <body>
-<main>
+<main id="top">
 <nav lang="en" dir="ltr" aria-label="List categories">
   <a class="home" href="/list/">Arash’s List</a>
   <a href="/list/music.html" aria-current="{current}">music</a>
@@ -112,51 +113,30 @@ def document(url, title, description, body):
 '''
 
 
-def pick(slug, name, albums):
-    extra = ''
-    if slug in EXTERNAL:
-        aliases, href = EXTERNAL[slug]
-        extra = f' data-aliases="{esc(aliases)}"'
-        image, caption = f'/list/images/music/{slug}.jpg', 'KHInsider ↗'
-    else:
-        album = albums[slug]
-        image, href = album['cover'], route(slug)
-        caption = 'Volume Alpha' if slug == 'ost-04-minecraft-volume-alpha' else f'{album["tracks"]} tracks'
-    return (f'<li><a href="{esc(href)}"{extra}><img src="{esc(image)}" alt="" width="600" height="600">'
-            f'<strong>{esc(name)}</strong><small>{esc(caption)}</small></a></li>')
+def release_name(game, slug):
+    """Keep the game visible even when a release is listed by edition only."""
+    name, edition = game['name'], game['albums'][slug]
+    if name.endswith(' ' + edition):
+        return name
+    if edition.startswith(name):
+        return edition
+    if ': ' in name and edition.startswith(name.split(': ')[1]):
+        return name.split(': ')[0] + ': ' + edition
+    if ' ' in name and edition.startswith(name.split()[-1] + ' '):
+        return name.rsplit(' ', 1)[0] + ' ' + edition
+    return f'{name} — {edition}'
 
 
-def game_card(game, albums):
-    editions = game['albums']
-    cover = albums[next(iter(editions))]['cover']
-    name = esc(game['name'])
-    rows = []
-    for slug, edition in editions.items():
-        a = albums[slug]
-        search = esc(' '.join([a['album'], a['composer'], str(a['year']), KINDS.get(a['kind'], '')]))
-        rows.append(f'<a data-search="{search}" href="{route(slug)}" aria-label="{name} · {esc(edition)}">'
-                    f'<bdi lang="en">{esc(edition)}</bdi>'
-                    f'<small>{fa_number(a["year"])} · {fa_number(a["tracks"])} ترک</small></a>')
-    aliases = esc(' '.join(game.get('aliases', [])))
-    return f'''<li data-aliases="{aliases}">
-  <img src="{esc(cover)}" loading="lazy" alt="" width="600" height="600">
-  <div><h3><bdi lang="en">{name}</bdi> <span>{esc(game['fa'])}</span></h3>
-  {"".join(rows)}</div>
+def album_row(slug, album, game, category, label):
+    name = release_name(game, slug)
+    search = ' '.join([game['fa'], album['persian'], *game.get('aliases', []),
+                       album['album'], album['composer'], album['kind'], label,
+                       KINDS.get(album['kind'], '')])
+    return f'''<li data-search="{esc(search)}" data-category="{category}">
+  <a href="{route(slug)}"><img src="{esc(album['cover'])}" loading="lazy" alt="" width="44" height="44">
+    <span class="release">{esc(name)}</span>
+    <span>{album['year']}</span><span>{album['tracks']}</span></a>
 </li>'''
-
-
-def category_block(key, shelf, albums):
-    games = shelf['games']
-    count = sum(len(g['albums']) for g in games)
-    samples = ''.join(f'<img src="{esc(albums[next(iter(g["albums"]))]["cover"])}" '
-                      'loading="lazy" alt="" width="44" height="44">' for g in games[:3])
-    cards = '\n'.join(game_card(g, albums) for g in games)
-    return f'''<details class="category" id="{key}">
-<summary><span>{esc(shelf['label'])}</span><small>{fa_number(count)} آلبوم</small>
-  <span class="sleeves" dir="ltr" aria-hidden="true">{samples}</span>
-</summary>
-<ul class="albums">{cards}</ul>
-</details>'''
 
 
 def build_index(albums, library):
@@ -164,10 +144,44 @@ def build_index(albums, library):
     title = 'پخش آنلاین و دانلود موسیقی متن بازی‌ها | آرش فولادی'
     description = (f'آرشیو شخصی آرش فولادی با {total} آلبوم موسیقی بازی‌ها، از دورف فورترس تا ماینکرفت. '
                    'جست‌وجوی آهنگ و آهنگساز، پخش آنلاین و لینک دانلود ترک‌ها از KHInsider.')
+    rows = []
+    categories = []
+    for key, shelf in library.items():
+        categories.append(f'<option value="{key}">{esc(shelf["label"])}</option>')
+        for game in shelf['games']:
+            for slug in game['albums']:
+                rows.append((release_name(game, slug).casefold(),
+                             album_row(slug, albums[slug], game, key, shelf['label'])))
+    initials = sorted({name[0].upper() for name, _ in rows})
+    letters = [f'<button type="button" data-letter="{esc(c)}" aria-pressed="false">{esc(c)}</button>'
+               for c in initials]
     body = Template((TEMPLATES / 'music-index.html.in').read_text()).substitute(
-        total=total, picks='\n'.join(pick(slug, name, albums) for slug, name in PICKS),
-        categories='\n'.join(category_block(k, s, albums) for k, s in library.items()))
+        total=total, picks_url=PICKS_URL, categories='\n'.join(categories),
+        letters='\n'.join(letters), rows='\n'.join(row for _, row in sorted(rows)))
     return document(INDEX_URL, title, description, body)
+
+
+def build_picks(albums):
+    items = []
+    for slug, name in PICKS:
+        if slug in EXTERNAL:
+            _, href = EXTERNAL[slug]
+            cover, credit, info = f'/list/images/music/{slug}.jpg', 'KHInsider ↗', ''
+        else:
+            album = albums[slug]
+            href, cover, credit = route(slug), album['cover'], album['composer']
+            name = album['album']
+            info = f'{album["year"]} · {album["tracks"]} tracks'
+        items.append(f'''<li><a href="{esc(href)}"><img src="{esc(cover)}" alt="" width="112" height="112">
+  <span><strong>{esc(name)}</strong>{esc(credit)}<small>{info}</small></span></a></li>''')
+    body = f'''<header class="picks-heading">
+  <h1 dir="ltr" lang="en"><span aria-hidden="true">★</span> Arash’s Picks</h1>
+  <p>بعضی بازی‌ها را سال‌هاست تمام کرده‌ام، ولی هنوز به موسیقی‌شان گوش می‌دهم.</p>
+</header>
+<ol class="picks" dir="ltr" lang="en">{"".join(items)}</ol>
+<footer><a href="{INDEX_URL}">همهٔ آلبوم‌ها</a></footer>'''
+    return document(PICKS_URL, 'Arash’s Picks | موسیقی‌های محبوب آرش فولادی',
+                    'موسیقی بازی‌هایی که هنوز گوش می‌دهم، از دورف فورترس تا گریس. هر آلبوم را برای پخش و دیدن فهرست قطعه‌ها باز کنید.', body)
 
 
 def track_list(album):
@@ -189,16 +203,6 @@ def track_list(album):
 <script defer src="/assets/js/music.js?v=20261220"></script>'''
 
 
-def listening_note(a, slug):
-    if slug in NOTES or a.get('note'):
-        return esc(NOTES.get(slug) or a['note'])
-    first, last = a['playlist'][0][0], a['playlist'][-1][0]
-    if len(a['playlist']) < 2 or re.fullmatch(r'Track\s*\d+', first, re.I):
-        return 'برای رفتن به یک قطعه، شمارهٔ آن را در کادر جست‌وجوی ترک‌ها وارد کنید.'
-    return (f'این مجموعه با <a href="#track-1"><bdi>{esc(first)}</bdi></a> شروع می‌شود و با '
-            f'<a href="#track-{a["tracks"]}"><bdi>{esc(last)}</bdi></a> تمام می‌شود.')
-
-
 def duration_seconds(duration):
     seconds = 0
     for field in duration.split(':'):
@@ -206,7 +210,7 @@ def duration_seconds(duration):
     return seconds
 
 
-def build_page(album, slug, game=None, category=None, library=None):
+def build_page(album, slug, game=None):
     name, fa = album['album'], album['persian']
     edition = game['albums'][slug] if game else name
     count, year = fa_number(album['tracks']), fa_number(album['year'])
@@ -224,17 +228,12 @@ def build_page(album, slug, game=None, category=None, library=None):
     if slug == 'ost-05-pro-evolution-soccer-2013-3d':
         desc = f'پخش آنلاین و دانلود موسیقی PES 2013 نسخهٔ نینتندو 3DS از KHInsider. این گیم‌ریپ {count} ترک دارد و با نسخهٔ کامپیوتر متفاوت است.'
     back = f'<a class="back" href="{INDEX_URL}">موسیقی بازی‌ها</a>'
-    if category:
-        back += f' / <a class="back" href="{INDEX_URL}#{category}">{esc(library[category]["label"])}</a>'
     source = f'<a href="{esc(album["url"])}" target="_blank" rel="noopener noreferrer">دانلود ترک‌ها از <bdi lang="en">KHInsider</bdi></a>'
     if album.get('apple'):
         source += f' · <a href="{esc(album["apple"])}" lang="en" dir="ltr">Apple Music</a>'
-    more = ''
-    if game and len(game['albums']) > 1:
-        links = [f'<a href="{route(other)}"><bdi lang="en">{esc(other_name)}</bdi></a>'
-                 for other, other_name in game['albums'].items() if other != slug]
-        more = '<p class="related">از همین مجموعه: ' + ' · '.join(links) + '</p>'
-    edition_label = f' <bdi lang="en">{esc(edition)}</bdi>' if more else ''
+    note = NOTES.get(slug) or album.get('note')
+    note_markup = f'<p class="note">{esc(note)}</p>' if note else ''
+    release = release_name(game, slug) if game else name
     track_label = KINDS.get(album['kind'], 'آلبوم')
     seconds = sum(duration_seconds(d) for _, d, _ in album['playlist'])
     length = f'{seconds // 3600}:{seconds // 60 % 60:02}:{seconds % 60:02}'
@@ -242,12 +241,11 @@ def build_page(album, slug, game=None, category=None, library=None):
   <img src="{cover}" alt="جلد آلبوم {esc(name)}" width="600" height="600">
   <div>
     <div class="trail">{back}</div>
-    <h1>موسیقی بازی {esc(fa)}{edition_label}</h1>
-    <p class="credit" lang="en" dir="ltr">{esc(name)} · <span class="artist">{esc(album["composer"])}</span> · {album["year"]}</p>
-    <p class="facts">{track_label} · {count} ترک · <bdi dir="ltr">{length}</bdi></p>
-    <p class="note">{listening_note(album, slug)}</p>
+    <h1 dir="ltr" lang="en">{esc(release)}</h1>
+    <p class="credit" lang="en" dir="ltr"><span class="artist">{esc(album["composer"])}</span> · {album["year"]}</p>
+    <p class="facts">{esc(fa)} · {track_label} · {count} ترک · <bdi dir="ltr">{length}</bdi></p>
+    {note_markup}
     <p class="sources">{source}</p>
-    {more}
   </div>
 </header>
 {track_list(album)}
@@ -257,14 +255,15 @@ def build_page(album, slug, game=None, category=None, library=None):
 
 def main():
     albums, library = load_catalog()
-    pages = {INDEX: build_index(albums, library)}
+    pages = {INDEX: build_index(albums, library),
+             ROOT / PICKS_URL.lstrip('/'): build_picks(albums)}
     search = {}
-    for category, shelf in library.items():
+    for shelf in library.values():
         for game in shelf['games']:
             for slug in game['albums']:
                 album = albums[slug]
                 path = ROOT / 'list/music' / slug / 'index.html'
-                pages[path] = build_page(album, slug, game, category, library)
+                pages[path] = build_page(album, slug, game)
                 search[slug] = [row[0] for row in album['playlist']]
     pages[ROOT / 'assets/data/music-tracks.json'] = json.dumps(search, ensure_ascii=False, separators=(',', ':')) + '\n'
     for path, content in pages.items():

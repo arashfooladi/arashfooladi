@@ -14,6 +14,8 @@ from build_journal import (
     BASE, ROOT, LEGACY_EXCERPTS, LEGACY_TOPICS, TOPICS, render_sources, topic_link, update_listings,
 )
 
+from build_music_top50 import PICKS_URL
+
 SERVICE_PREFIX = '/services/'
 ARCHIVE_SECTIONS = {
     'music': 'موسیقی',
@@ -31,15 +33,15 @@ PAGE_MODIFIED = {
     '/journal/microservices-solo-project/': '2026-12-15',
     '/': '2026-12-15',
     '/list/': '2026-12-19',
-    '/list/music.html': '2026-12-20',
+    '/list/music.html': '2026-12-21',
     '/list/games.html': '2026-12-15',
     '/list/pictures.html': '2026-12-15',
     '/list/games/gylt.html': '2026-12-15',
     '/list/pictures/firelight.html': '2026-12-15',
-    '/list/music/half-life/': '2026-12-20',
-    '/list/music/dwarf-fortress/': '2026-12-20',
-    '/list/music/balatro/': '2026-12-20',
-    '/list/music/risk-of-rain-2/': '2026-12-20',
+    '/list/music/half-life/': '2026-12-21',
+    '/list/music/dwarf-fortress/': '2026-12-21',
+    '/list/music/balatro/': '2026-12-21',
+    '/list/music/risk-of-rain-2/': '2026-12-21',
     '/journal/': '2026-12-07',
     '/journal/sonnet-5-5-opus-5-5-gpt-6-1-sol/': '2026-10-02',
 }
@@ -155,7 +157,7 @@ for path in sorted(ROOT.rglob('*.html')):
     if route in markdown_notes and not (ROOT / image_path.lstrip('/')).is_file():
         image_path = '/assets/images/social/journal.png'
     default_modified = (SITE_UPDATED if route.startswith(SERVICE_PREFIX)
-                        else '2026-12-20' if route.startswith('/list/music/') else MODIFIED)
+                        else '2026-12-21' if route.startswith('/list/music/') else MODIFIED)
     modified = note.get('modified', note.get('date')) or PAGE_MODIFIED.get(route, default_modified)
     topic = note.get('category', LEGACY_TOPICS.get(slug))
     excerpt = description if note else LEGACY_EXCERPTS.get(slug, '')
@@ -183,7 +185,7 @@ for route,p in pages.items():
         text = meta(text,key,value)
     is_article = bool(p['published'])
     is_service = route.startswith(SERVICE_PREFIX)
-    is_collection = route in ('/journal/', '/list/') or route in ARCHIVE_CATEGORIES
+    is_collection = route in ('/journal/', '/list/') or route in ARCHIVE_CATEGORIES or route == PICKS_URL
     is_entry = route.startswith('/list/') and not is_collection
     is_soundtrack = is_entry and '<header class="album"' in text
     locale = {'fa': 'fa_IR', 'en': 'en_US'}[p['language']]
@@ -214,9 +216,9 @@ for route,p in pages.items():
     crumbs=[('Home' if p['language'] == 'en' else 'خانه',BASE+'/')]
     if is_article:
         crumbs.append(('نوشته‌ها', BASE + '/journal/'))
-    if route in ARCHIVE_CATEGORIES or is_entry:
+    if route in ARCHIVE_CATEGORIES or is_entry or route == PICKS_URL:
         crumbs.append(("Arash's List" if p['language'] == 'en' else 'آرشیو شخصی', BASE + '/list/'))
-    if is_entry:
+    if is_entry or route == PICKS_URL:
         section = route.split('/')[2]
         crumbs.append((section.title() if p['language'] == 'en' else ARCHIVE_SECTIONS[section], BASE + f'/list/{section}.html'))
     if route != '/':
@@ -236,11 +238,13 @@ for route,p in pages.items():
     elif route=='/journal/':
         blog={'@type':'Blog','@id':url+'#blog','url':url,'name':'نوشته‌های آرش فولادی','description':p['description'],'inLanguage':'fa','author':{'@id':person['@id']},'blogPost':[{'@type':'BlogPosting','@id':a['url']+'#article','headline':a['headline'],'url':a['url'],'datePublished':a['published'],'author':{'@id':person['@id']}} for a in articles]}
         graph.append(blog);page['mainEntity']={'@id':blog['@id']}
-    elif route == '/list/' or route in ARCHIVE_CATEGORIES:
+    elif route == '/list/' or route in ARCHIVE_CATEGORIES or route == PICKS_URL:
         page['author'] = {'@id': person['@id']}
         if route == '/list/pictures.html':
             page['@type'] = 'ImageGallery'
-        if route == '/list/':
+        if route == PICKS_URL:
+            children = re.findall(r'<li><a href="(/list/music/[^"]+/)"', text)
+        elif route == '/list/':
             children = [f'/list/{slug}.html' for slug in ARCHIVE_SECTIONS]
         else:
             prefix = route.removesuffix('.html') + '/'

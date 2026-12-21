@@ -84,6 +84,17 @@
           "ost-21-geometry-dash": "Soundtrack",
           "ost-21-geometry-dash-2": "Gamerip"
         }
+      },
+      {
+        "name": "GRIS",
+        "fa": "گریس",
+        "aliases": [
+          "گریز",
+          "Berlinist"
+        ],
+        "albums": {
+          "gris": "Original Soundtrack"
+        }
       }
     ]
   },
@@ -421,6 +432,19 @@
         "albums": {
           "ost-40-roblox": "Gamerip",
           "ost-40-roblox-copyright-replacement-music": "Copyright Replacement Music"
+        }
+      },
+      {
+        "name": "Half-Life 2",
+        "fa": "هف‌لایف ۲",
+        "aliases": [
+          "هف لایف ۲",
+          "هالف لایف ۲",
+          "HL2",
+          "Kelly Bailey"
+        ],
+        "albums": {
+          "half-life-2": "Official Soundtrack"
         }
       }
     ]
