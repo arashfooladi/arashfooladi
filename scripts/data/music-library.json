@@ -95,6 +95,62 @@
         "albums": {
           "gris": "Original Soundtrack"
         }
+      },
+      {
+        "name": "Ori and the Blind Forest",
+        "fa": "اوری و جنگل کور",
+        "aliases": [
+          "Ori 1",
+          "اوری",
+          "Ori OST"
+        ],
+        "albums": {
+          "ost-51-ori-and-the-blind-forest": "Ori and the Blind Forest"
+        }
+      },
+      {
+        "name": "Ori and the Will of the Wisps",
+        "fa": "اوری و اراده ویسپس",
+        "aliases": [
+          "Ori 2",
+          "اوری ۲"
+        ],
+        "albums": {
+          "ost-52-ori-and-the-will-of-the-wisps": "Ori and the Will of the Wisps"
+        }
+      },
+      {
+        "name": "Transistor",
+        "fa": "ترانزیستور",
+        "aliases": [
+          "Supergiant",
+          "ترانزیستور بازی"
+        ],
+        "albums": {
+          "ost-53-transistor-original-soundtrack": "TRANSISTOR ORIGINAL SOUNDTRACK"
+        }
+      },
+      {
+        "name": "Bastion",
+        "fa": "باستین",
+        "aliases": [
+          "Supergiant",
+          "باستیون"
+        ],
+        "albums": {
+          "ost-54-bastion-original-soundtrack": "Bastion Original Soundtrack"
+        }
+      },
+      {
+        "name": "Pyre",
+        "fa": "پایر",
+        "aliases": [
+          "Supergiant",
+          "پایر بازی"
+        ],
+        "albums": {
+          "ost-55-pyre-original-soundtrack": "Pyre: Original Soundtrack"
+        }
       }
     ]
   },
