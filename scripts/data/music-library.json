@@ -1554,6 +1554,61 @@
         "albums": {
           "half-life-2": "Official Soundtrack"
         }
+      },
+      {
+        "name": "Portal 2",
+        "fa": "پورتال ۲",
+        "aliases": [
+          "Portal 2",
+          "پورتال ۲"
+        ],
+        "albums": {
+          "ost-151-portal-2-soundtrack-songs-to-test-by-collector-s-edition": "Songs To Test By"
+        }
+      },
+      {
+        "name": "Half-Life 2: Episode One",
+        "fa": "هف‌لایف ۲: قسمت اول",
+        "aliases": [
+          "HL2 Episode One",
+          "هف لایف ۲ اپیزود ۱"
+        ],
+        "albums": {
+          "ost-152-half-life-2-episode-one-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Left 4 Dead",
+        "fa": "لفت فور دد",
+        "aliases": [
+          "L4D",
+          "لفت ۴ دد"
+        ],
+        "albums": {
+          "ost-153-left-4-dead": "Soundtrack"
+        }
+      },
+      {
+        "name": "Counter-Strike 2",
+        "fa": "کانتر استریک ۲",
+        "aliases": [
+          "CS2",
+          "کانتر ۲"
+        ],
+        "albums": {
+          "ost-154-counter-strike-2": "Soundtrack"
+        }
+      },
+      {
+        "name": "Overwatch",
+        "fa": "اورواچ",
+        "aliases": [
+          "Overwatch 1",
+          "اورواچ"
+        ],
+        "albums": {
+          "ost-155-overwatch-soundtrack": "Soundtrack"
+        }
       }
     ]
   },

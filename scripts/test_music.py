@@ -57,7 +57,7 @@ def run(api):
             page.select_option('#category', 'indie')
             assert 0 < rows.count() < total
             page.select_option('#category', '')
-            for query, n in [('half life', 2), ('هف لایف', 2), ('risk of rain ۲', 1),
+            for query, n in [('half life', 3), ('هف لایف', 3), ('risk of rain ۲', 1),
                              ('Minecraft', 2), ('ماینکرفت', 2), ('zzzxxxx', 0), ('', total)]:
                 field.fill(query)
                 assert rows.count() == n, query
