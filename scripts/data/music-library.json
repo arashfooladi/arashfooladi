@@ -944,6 +944,61 @@
         "albums": {
           "ost-110-god-of-war-ragnar-k-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Uncharted 2: Among Thieves",
+        "fa": "آنچارتد ۲",
+        "aliases": [
+          "Uncharted 2",
+          "آنچارتید ۲"
+        ],
+        "albums": {
+          "ost-111-uncharted-2-among-thieves-original-soundtrack-from-the-video-game": "from the Video Game"
+        }
+      },
+      {
+        "name": "Uncharted 4: A Thief’s End",
+        "fa": "آنچارتد ۴: پایان یک دزد",
+        "aliases": [
+          "Uncharted 4",
+          "آنچارتید ۴"
+        ],
+        "albums": {
+          "ost-112-uncharted-4-a-thief-s-end-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Metal Gear Solid 2: Sons of Liberty",
+        "fa": "متال گیر سالید ۲",
+        "aliases": [
+          "MGS2",
+          "متال گیر ۲"
+        ],
+        "albums": {
+          "ost-113-metal-gear-solid-2-sons-of-liberty-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Metal Gear Solid 3: Snake Eater",
+        "fa": "متال گیر سالید ۳",
+        "aliases": [
+          "MGS3",
+          "Snake Eater"
+        ],
+        "albums": {
+          "ost-114-metal-gear-solid-3-snake-eater-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Metal Gear Solid 4: Guns of the Patriots",
+        "fa": "متال گیر سالید ۴",
+        "aliases": [
+          "MGS4",
+          "Guns of the Patriots"
+        ],
+        "albums": {
+          "ost-115-metal-gear-solid-4-guns-of-the-patriots-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
