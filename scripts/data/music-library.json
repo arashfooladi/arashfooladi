@@ -1398,6 +1398,61 @@
         "albums": {
           "ost-145-dead-space-2-collector-s-edition-original-soundtrack": "Collector's Edition"
         }
+      },
+      {
+        "name": "Bloodborne",
+        "fa": "بلادبورن",
+        "aliases": [
+          "Bloodborne",
+          "بلاد بورن"
+        ],
+        "albums": {
+          "ost-146-bloodborne-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Dark Souls II",
+        "fa": "دارک سولز ۲",
+        "aliases": [
+          "Dark Souls 2",
+          "دارک سولز ۲"
+        ],
+        "albums": {
+          "ost-147-dark-souls-ii-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Sekiro: Shadows Die Twice",
+        "fa": "سکیرو: سایه‌ها دو بار می‌میرند",
+        "aliases": [
+          "Sekiro",
+          "سکیرو"
+        ],
+        "albums": {
+          "ost-148-sekiro-shadows-die-twice-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Ghost of Tsushima",
+        "fa": "گوست آو تسوشیما",
+        "aliases": [
+          "Ghost of Tsushima",
+          "گوست آو سوشیما"
+        ],
+        "albums": {
+          "ost-149-ghost-of-tsushima": "Soundtrack"
+        }
+      },
+      {
+        "name": "Horizon Zero Dawn",
+        "fa": "هورایزن زیرو داون",
+        "aliases": [
+          "Horizon Zero Dawn",
+          "هورایزن"
+        ],
+        "albums": {
+          "ost-150-horizon-zero-dawn-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
