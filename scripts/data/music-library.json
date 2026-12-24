@@ -261,6 +261,61 @@
         "albums": {
           "ost-65-ftl-original-soundtrack": "FTL Original Soundtrack"
         }
+      },
+      {
+        "name": "Into the Breach",
+        "fa": "اینتر د بریچ",
+        "aliases": [
+          "Into the Breach",
+          "این تو د بریچ"
+        ],
+        "albums": {
+          "ost-66-into-the-breach-soundtrack": "Into the Breach Soundtrack"
+        }
+      },
+      {
+        "name": "Subnautica",
+        "fa": "ساب‌ناتیکا",
+        "aliases": [
+          "سابناتیکا",
+          "Subnautica OST"
+        ],
+        "albums": {
+          "ost-67-subnautica-original-game-soundtrack": "Subnautica Original Game Soundtrack"
+        }
+      },
+      {
+        "name": "Subnautica: Below Zero",
+        "fa": "ساب‌ناتیکا: زیر صفر",
+        "aliases": [
+          "Below Zero",
+          "سابناتیکا زیرو"
+        ],
+        "albums": {
+          "ost-68-subnautica-below-zero-original-soundtrack": "Subnautica Below Zero Original Soundtrack"
+        }
+      },
+      {
+        "name": "Outer Wilds",
+        "fa": "اوتر وایلدز",
+        "aliases": [
+          "اوتر وایلدز",
+          "Outer Wilds OST"
+        ],
+        "albums": {
+          "ost-69-outer-wilds": "Outer Wilds"
+        }
+      },
+      {
+        "name": "Outer Wilds: Echoes of the Eye",
+        "fa": "اوتر وایلدز: پژواک چشم",
+        "aliases": [
+          "Echoes of the Eye",
+          "The Lost Reels"
+        ],
+        "albums": {
+          "ost-70-outer-wilds-echoes-of-the-eye-the-lost-reels-deluxe-original-game-soundtrack": "Outer Wilds: Echoes of the Eye (The Lost Reels) [Deluxe Original Game Soundtrack]"
+        }
       }
     ]
   },
