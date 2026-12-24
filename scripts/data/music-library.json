@@ -1665,6 +1665,63 @@
         "albums": {
           "ost-160-call-of-duty-4-modern-warfare-soundtrack-sampler": "Sampler"
         }
+      },
+      {
+        "name": "Call of Duty: Black Ops Cold War",
+        "fa": "کال آف دیوتی: بلک اپس جنگ سرد",
+        "aliases": [
+          "COD Cold War",
+          "Black Ops Cold War",
+          "کالاف بلک اپس"
+        ],
+        "albums": {
+          "ost-161-call-of-duty-black-ops-cold-war-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Medal of Honor: Allied Assault",
+        "fa": "مدال افتخار: هجوم متفقین",
+        "aliases": [
+          "MOHAA",
+          "Medal of Honor Allied Assault",
+          "مدال افتخار"
+        ],
+        "albums": {
+          "ost-162-medal-of-honor-allied-assault-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "DOOM Eternal",
+        "fa": "دوم اترنال",
+        "aliases": [
+          "DOOM Eternal",
+          "دوم اترنال"
+        ],
+        "albums": {
+          "ost-163-doom-eternal-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "DOOM (2016)",
+        "fa": "دوم ۲۰۱۶",
+        "aliases": [
+          "DOOM 2016",
+          "دوم ۲۰۱۶"
+        ],
+        "albums": {
+          "ost-164-doom-original-game-soundtrack": "DOOM"
+        }
+      },
+      {
+        "name": "Quake",
+        "fa": "کوییک",
+        "aliases": [
+          "Quake 1",
+          "کوییک ۱"
+        ],
+        "albums": {
+          "ost-165-quake-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
