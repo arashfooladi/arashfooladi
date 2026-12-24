@@ -884,6 +884,66 @@
         "albums": {
           "ost-105-assassin-s-creed-unity-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Assassin’s Creed Origins",
+        "fa": "اساسین کرید اوریجینز",
+        "aliases": [
+          "AC Origins",
+          "ACO",
+          "اساسین کرید اوریجینز"
+        ],
+        "albums": {
+          "ost-106-assassin-s-creed-origins-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Assassin’s Creed Odyssey",
+        "fa": "اساسین کرید اودیسه",
+        "aliases": [
+          "AC Odyssey",
+          "ACOD",
+          "اساسین کرید اودیسه"
+        ],
+        "albums": {
+          "ost-107-assassin-s-creed-odyssey-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Assassin’s Creed Valhalla",
+        "fa": "اساسین کرید والهالا",
+        "aliases": [
+          "AC Valhalla",
+          "ACV",
+          "اساسین کرید والهالا"
+        ],
+        "albums": {
+          "ost-108-assassin-s-creed-valhalla-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "God of War III",
+        "fa": "گاد آو وار ۳",
+        "aliases": [
+          "GoW 3",
+          "God of War 3",
+          "خدای جنگ ۳"
+        ],
+        "albums": {
+          "ost-109-god-of-war-iii-original-soundtrack-from-the-video-game": "FROM THE VIDEO GAME"
+        }
+      },
+      {
+        "name": "God of War Ragnarök",
+        "fa": "گاد آو وار رگناروک",
+        "aliases": [
+          "GoW Ragnarok",
+          "رگناروک",
+          "خدای جنگ رگناروک"
+        ],
+        "albums": {
+          "ost-110-god-of-war-ragnar-k-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
