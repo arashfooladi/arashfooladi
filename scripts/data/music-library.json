@@ -512,6 +512,62 @@
         "albums": {
           "ost-80-diablo-iii-collector-s-edition-soundtrack": "Collector's Edition"
         }
+      },
+      {
+        "name": "Diablo IV",
+        "fa": "دیابلو ۴",
+        "aliases": [
+          "دیابلو ۴",
+          "Diablo 4"
+        ],
+        "albums": {
+          "ost-81-diablo-iv-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Age of Empires III",
+        "fa": "عصر امپراتوری‌ها ۳",
+        "aliases": [
+          "aoe3",
+          "عصر امپراطوری ها ۳"
+        ],
+        "albums": {
+          "ost-82-age-of-empires-iii-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Age of Mythology",
+        "fa": "عصر اساطیر",
+        "aliases": [
+          "aom",
+          "عصر اسطوره‌ها"
+        ],
+        "albums": {
+          "ost-83-age-of-mythology-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Europa Universalis IV",
+        "fa": "اروپا یونیورسالیس ۴",
+        "aliases": [
+          "EU4",
+          "اروپا یونیورسالیس"
+        ],
+        "albums": {
+          "ost-84-europa-universalis-iv": "Soundtrack"
+        }
+      },
+      {
+        "name": "Command & Conquer: Red Alert 2",
+        "fa": "فرمان و تسخیر: هشدار سرخ ۲",
+        "aliases": [
+          "Red Alert 2",
+          "RA2",
+          "هشدار سرخ ۲"
+        ],
+        "albums": {
+          "ost-85-command-conquer-red-alert-2-the-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
