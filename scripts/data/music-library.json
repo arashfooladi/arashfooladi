@@ -623,6 +623,61 @@
         "albums": {
           "ost-90-xcom-enemy-unknown-special-edition-soundtrack": "Special Edition"
         }
+      },
+      {
+        "name": "XCOM 2",
+        "fa": "ایکس‌کام ۲",
+        "aliases": [
+          "XCOM 2",
+          "ایکس کام ۲"
+        ],
+        "albums": {
+          "ost-91-xcom-2-original-soundtrack-from-the-video-game": "from the Video Game"
+        }
+      },
+      {
+        "name": "XCOM 2: War of the Chosen",
+        "fa": "ایکس‌کام ۲: جنگ برگزیدگان",
+        "aliases": [
+          "WOTC",
+          "War of the Chosen"
+        ],
+        "albums": {
+          "ost-92-xcom-2-war-of-the-chosen-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Anno 1800",
+        "fa": "انو ۱۸۰۰",
+        "aliases": [
+          "Anno 1800",
+          "آنیو ۱۸۰۰"
+        ],
+        "albums": {
+          "ost-93-anno-1800-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Factorio",
+        "fa": "فاکتوریو",
+        "aliases": [
+          "فاکتوریو",
+          "Factorio OST"
+        ],
+        "albums": {
+          "ost-94-factorio-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "RimWorld",
+        "fa": "ریم‌ورلد",
+        "aliases": [
+          "ریم ورلد",
+          "RimWorld OST"
+        ],
+        "albums": {
+          "ost-95-rimworld-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
