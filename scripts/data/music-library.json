@@ -300,21 +300,14 @@
         "fa": "اوتر وایلدز",
         "aliases": [
           "اوتر وایلدز",
-          "Outer Wilds OST"
-        ],
-        "albums": {
-          "ost-69-outer-wilds": "Outer Wilds"
-        }
-      },
-      {
-        "name": "Outer Wilds: Echoes of the Eye",
-        "fa": "اوتر وایلدز: پژواک چشم",
-        "aliases": [
+          "Outer Wilds OST",
           "Echoes of the Eye",
-          "The Lost Reels"
+          "The Lost Reels",
+          "اوتر وایلدز اکوز آو د آی"
         ],
         "albums": {
-          "ost-70-outer-wilds-echoes-of-the-eye-the-lost-reels-deluxe-original-game-soundtrack": "Outer Wilds: Echoes of the Eye (The Lost Reels) [Deluxe Original Game Soundtrack]"
+          "ost-69-outer-wilds": "Outer Wilds",
+          "ost-70-outer-wilds-echoes-of-the-eye-the-lost-reels-deluxe-original-game-soundtrack": "Echoes of the Eye"
         }
       }
     ]
