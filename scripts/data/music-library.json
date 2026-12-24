@@ -1177,6 +1177,62 @@
           "ost-37-genshin-impact": "Gamerip",
           "ost-37-genshin-impact-city-of-winds-and-idylls": "City of Winds and Idylls"
         }
+      },
+      {
+        "name": "Mass Effect 2",
+        "fa": "مس افکت ۲",
+        "aliases": [
+          "ME2",
+          "مس افکت ۲"
+        ],
+        "albums": {
+          "ost-126-mass-effect-2-original-videogame-score": "Videogame Score"
+        }
+      },
+      {
+        "name": "Dragon Age: Origins",
+        "fa": "دراگون ایج: اوریجینز",
+        "aliases": [
+          "DAO",
+          "Dragon Age Origins"
+        ],
+        "albums": {
+          "ost-127-dragon-age-origins-original-videogame-score": "Videogame Score"
+        }
+      },
+      {
+        "name": "Fallout 3",
+        "fa": "فال‌اوت ۳",
+        "aliases": [
+          "Fallout 3",
+          "فال اوت ۳"
+        ],
+        "albums": {
+          "ost-128-fallout-3-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Fallout: New Vegas",
+        "fa": "فال‌اوت: نیو وگاس",
+        "aliases": [
+          "FNV",
+          "New Vegas",
+          "نیو وگاس"
+        ],
+        "albums": {
+          "ost-129-fallout-new-vegas-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Fallout 4",
+        "fa": "فال‌اوت ۴",
+        "aliases": [
+          "Fallout 4",
+          "فال اوت ۴"
+        ],
+        "albums": {
+          "ost-130-fallout-4-deluxe-vinyl-soundtrack": "Deluxe Vinyl"
+        }
       }
     ]
   },
