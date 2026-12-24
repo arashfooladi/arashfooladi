@@ -1343,6 +1343,61 @@
         "albums": {
           "ost-140-mafia-iii-expanded-game-score": "Expanded Game Score"
         }
+      },
+      {
+        "name": "Hitman: Blood Money",
+        "fa": "هیتمن: پول خون",
+        "aliases": [
+          "Hitman Blood Money",
+          "هیتمن بلاد مانی"
+        ],
+        "albums": {
+          "ost-141-hitman-blood-money-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Tom Clancy’s Splinter Cell: Chaos Theory",
+        "fa": "اسپلینتر سل: نظریه آشوب",
+        "aliases": [
+          "Splinter Cell Chaos Theory",
+          "اسپلینتر سل"
+        ],
+        "albums": {
+          "ost-142-chaos-theory-amon-tobin": "CHAOS THEORY / AMON TOBIN"
+        }
+      },
+      {
+        "name": "L.A. Noire",
+        "fa": "ال‌ای نوآر",
+        "aliases": [
+          "LA Noire",
+          "ال ای نوآر"
+        ],
+        "albums": {
+          "ost-143-l-a-noire-official-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Dead Space (2023)",
+        "fa": "دد اسپیس ۲۰۲۳",
+        "aliases": [
+          "Dead Space Remake",
+          "دد اسپیس"
+        ],
+        "albums": {
+          "ost-144-dead-space-original-soundtrack": "Dead Space"
+        }
+      },
+      {
+        "name": "Dead Space 2",
+        "fa": "دد اسپیس ۲",
+        "aliases": [
+          "Dead Space 2",
+          "دد اسپیس ۲"
+        ],
+        "albums": {
+          "ost-145-dead-space-2-collector-s-edition-original-soundtrack": "Collector's Edition"
+        }
       }
     ]
   },
