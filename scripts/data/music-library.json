@@ -1056,6 +1056,62 @@
         "albums": {
           "ost-120-bioshock-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "BioShock Infinite",
+        "fa": "بایوشاک اینفینیت",
+        "aliases": [
+          "BioShock Infinite",
+          "بایوشاک ۳"
+        ],
+        "albums": {
+          "ost-121-bioshock-infinite-score": "Score"
+        }
+      },
+      {
+        "name": "Dishonored",
+        "fa": "دیشونورد",
+        "aliases": [
+          "Dishonored 1",
+          "دیشانورد"
+        ],
+        "albums": {
+          "ost-122-dishonored-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Deus Ex: Human Revolution",
+        "fa": "دئوس اکس: انقلاب انسانی",
+        "aliases": [
+          "Deus Ex HR",
+          "دئوس اکس"
+        ],
+        "albums": {
+          "ost-123-deus-ex-human-revolution-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Metro: Last Light",
+        "fa": "مترو: آخرین نور",
+        "aliases": [
+          "Metro Last Light",
+          "مترو ۲"
+        ],
+        "albums": {
+          "ost-124-metro-last-light-official-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "S.T.A.L.K.E.R.: Call of Pripyat",
+        "fa": "استالکر: ندای پریپیات",
+        "aliases": [
+          "STALKER Call of Pripyat",
+          "ندای پریپیات",
+          "S.T.A.L.K.E.R."
+        ],
+        "albums": {
+          "ost-125-s-t-a-l-k-e-r-call-of-pripyat-ost": "Soundtrack"
+        }
       }
     ]
   },
