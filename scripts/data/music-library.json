@@ -1233,6 +1233,61 @@
         "albums": {
           "ost-130-fallout-4-deluxe-vinyl-soundtrack": "Deluxe Vinyl"
         }
+      },
+      {
+        "name": "Far Cry 3",
+        "fa": "فار کرای ۳",
+        "aliases": [
+          "Far Cry 3",
+          "فارکرای ۳"
+        ],
+        "albums": {
+          "ost-131-far-cry-3-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Far Cry 4",
+        "fa": "فار کرای ۴",
+        "aliases": [
+          "Far Cry 4",
+          "فارکرای ۴"
+        ],
+        "albums": {
+          "ost-132-far-cry-4-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Far Cry 5",
+        "fa": "فار کرای ۵",
+        "aliases": [
+          "Far Cry 5",
+          "فارکرای ۵"
+        ],
+        "albums": {
+          "ost-133-far-cry-5-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Crysis",
+        "fa": "کرایسیس",
+        "aliases": [
+          "Crysis 1",
+          "کرایسیس ۱"
+        ],
+        "albums": {
+          "ost-134-crysis-special-edition-soundtrack": "Special Edition"
+        }
+      },
+      {
+        "name": "Crysis 2",
+        "fa": "کرایسیس ۲",
+        "aliases": [
+          "Crysis 2",
+          "کرایسیس ۲"
+        ],
+        "albums": {
+          "ost-135-crysis-2-original-videogame-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
