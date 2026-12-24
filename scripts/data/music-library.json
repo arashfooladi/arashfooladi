@@ -151,6 +151,61 @@
         "albums": {
           "ost-55-pyre-original-soundtrack": "Pyre: Original Soundtrack"
         }
+      },
+      {
+        "name": "Dead Cells",
+        "fa": "دد سلز",
+        "aliases": [
+          "دد سلز",
+          "Dead Cells OST"
+        ],
+        "albums": {
+          "ost-56-dead-cells-official-soundtrack": "Dead Cells - Official Soundtrack"
+        }
+      },
+      {
+        "name": "Slay the Spire",
+        "fa": "اسلی د اسپایِر",
+        "aliases": [
+          "اسلی د اسپایر",
+          "Slay the Spire OST"
+        ],
+        "albums": {
+          "ost-57-slay-the-spire-original-soundtrack": "Slay the Spire (Original Soundtrack)"
+        }
+      },
+      {
+        "name": "Enter the Gungeon",
+        "fa": "انتر د گانجن",
+        "aliases": [
+          "گانجن",
+          "Enter the Gungeon OST"
+        ],
+        "albums": {
+          "ost-58-enter-the-gungeon-o-s-t": "ENTER THE GUNGEON O.S.T."
+        }
+      },
+      {
+        "name": "The Binding of Isaac",
+        "fa": "بایندینگ آو آیزاک",
+        "aliases": [
+          "آیزاک",
+          "Binding of Isaac OST"
+        ],
+        "albums": {
+          "ost-59-the-binding-of-isaac": "The Binding of Isaac"
+        }
+      },
+      {
+        "name": "The Binding of Isaac: Rebirth",
+        "fa": "بایندینگ آو آیزاک ریبرث",
+        "aliases": [
+          "آیزاک ریبرث",
+          "Isaac Rebirth"
+        ],
+        "albums": {
+          "ost-60-the-binding-of-isaac-rebirth-ost": "The Binding Of Isaac: Rebirth OST"
+        }
       }
     ]
   },
