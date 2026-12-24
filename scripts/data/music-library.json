@@ -1288,6 +1288,61 @@
         "albums": {
           "ost-135-crysis-2-original-videogame-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Watch Dogs",
+        "fa": "واچ داگز",
+        "aliases": [
+          "Watch Dogs 1",
+          "واچ داگ"
+        ],
+        "albums": {
+          "ost-136-watch-dogs-original-game-soundtrack-extended-edition": "Extended Edition"
+        }
+      },
+      {
+        "name": "Watch Dogs 2",
+        "fa": "واچ داگز ۲",
+        "aliases": [
+          "Watch Dogs 2",
+          "واچ داگ ۲"
+        ],
+        "albums": {
+          "ost-137-ded-sec-watch-dogs-2-ost": "DED SEC WATCH DOGS 2"
+        }
+      },
+      {
+        "name": "Max Payne 3",
+        "fa": "مکس پین ۳",
+        "aliases": [
+          "Max Payne 3",
+          "مکس پین ۳"
+        ],
+        "albums": {
+          "ost-138-max-payne-3-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Mafia II",
+        "fa": "مفیا ۲",
+        "aliases": [
+          "Mafia 2",
+          "مفیا ۲"
+        ],
+        "albums": {
+          "ost-139-mafia-ii-official-orchestral-score": "Orchestral Score"
+        }
+      },
+      {
+        "name": "Mafia III",
+        "fa": "مفیا ۳",
+        "aliases": [
+          "Mafia 3",
+          "مفیا ۳"
+        ],
+        "albums": {
+          "ost-140-mafia-iii-expanded-game-score": "Expanded Game Score"
+        }
       }
     ]
   },
