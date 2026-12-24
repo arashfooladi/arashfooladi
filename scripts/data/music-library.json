@@ -1609,6 +1609,62 @@
         "albums": {
           "ost-155-overwatch-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Overwatch 2",
+        "fa": "اورواچ ۲",
+        "aliases": [
+          "Overwatch 2",
+          "اورواچ ۲"
+        ],
+        "albums": {
+          "ost-156-overwatch-2-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Apex Legends",
+        "fa": "اپکس لجندز",
+        "aliases": [
+          "Apex",
+          "اپکس"
+        ],
+        "albums": {
+          "ost-157-apex-legends-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Battlefield 3",
+        "fa": "بتلفیلد ۳",
+        "aliases": [
+          "BF3",
+          "بتلفیلد ۳"
+        ],
+        "albums": {
+          "ost-158-battlefield-3-original-videogame-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Battlefield 1",
+        "fa": "بتلفیلد ۱",
+        "aliases": [
+          "BF1",
+          "بتلفیلد ۱"
+        ],
+        "albums": {
+          "ost-159-battlefield-1-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Call of Duty 4: Modern Warfare",
+        "fa": "کال آف دیوتی ۴: مدرن وارفر",
+        "aliases": [
+          "COD4",
+          "COD MW",
+          "کالاف دیوتی ۴"
+        ],
+        "albums": {
+          "ost-160-call-of-duty-4-modern-warfare-soundtrack-sampler": "Sampler"
+        }
       }
     ]
   },
