@@ -825,6 +825,65 @@
           "ost-36-five-nights-at-freddy-s-2": "Five Nights at Freddy’s 2",
           "ost-36-five-nights-at-freddy-s-fnaf-security-breach-ruin-dlc": "Security Breach · Ruin"
         }
+      },
+      {
+        "name": "Prince of Persia (2008)",
+        "fa": "شاهزاده پارسی ۲۰۰۸",
+        "aliases": [
+          "Prince of Persia 2008",
+          "شاهزاده ایرانی ۲۰۰۸"
+        ],
+        "albums": {
+          "ost-101-prince-of-persia-original-soundtrack": "Prince of Persia"
+        }
+      },
+      {
+        "name": "Assassin’s Creed: Brotherhood",
+        "fa": "اساسین کرید برادرهود",
+        "aliases": [
+          "AC Brotherhood",
+          "ACB",
+          "اساسین کرید برادرهود"
+        ],
+        "albums": {
+          "ost-102-assassin-s-creed-brotherhood-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Assassin’s Creed: Revelations",
+        "fa": "اساسین کرید ریولیشنز",
+        "aliases": [
+          "AC Revelations",
+          "ACR",
+          "اساسین کرید ریولیشنز"
+        ],
+        "albums": {
+          "ost-103-assassin-s-creed-revelations-original-game-soundtrack-the-complete-recordings": "The Complete Recordings"
+        }
+      },
+      {
+        "name": "Assassin’s Creed III",
+        "fa": "اساسین کرید ۳",
+        "aliases": [
+          "AC3",
+          "AC III",
+          "اساسین کرید ۳"
+        ],
+        "albums": {
+          "ost-104-assassin-s-creed-iii-the-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Assassin’s Creed Unity",
+        "fa": "اساسین کرید یونیتی",
+        "aliases": [
+          "AC Unity",
+          "ACU",
+          "اساسین کرید یونیتی"
+        ],
+        "albums": {
+          "ost-105-assassin-s-creed-unity-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
