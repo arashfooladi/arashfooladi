@@ -678,6 +678,61 @@
         "albums": {
           "ost-95-rimworld-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Project Zomboid",
+        "fa": "پروژه زامبویید",
+        "aliases": [
+          "Project Zomboid",
+          "زامبویید"
+        ],
+        "albums": {
+          "ost-96-project-zomboid": "Soundtrack"
+        }
+      },
+      {
+        "name": "Valheim",
+        "fa": "والهایم",
+        "aliases": [
+          "والهایم",
+          "Valheim OST"
+        ],
+        "albums": {
+          "ost-97-valheim-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Stellaris",
+        "fa": "استلاریس",
+        "aliases": [
+          "استلاریس",
+          "Stellaris OST"
+        ],
+        "albums": {
+          "ost-98-stellaris-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Crusader Kings III",
+        "fa": "کروسیڈر کینگز ۳",
+        "aliases": [
+          "CK3",
+          "Crusader Kings 3"
+        ],
+        "albums": {
+          "ost-99-crusader-kings-iii-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Stronghold Crusader II",
+        "fa": "قلعه خشم ۲",
+        "aliases": [
+          "Stronghold Crusader 2",
+          "قلعه ۲"
+        ],
+        "albums": {
+          "ost-100-stronghold-crusader-ii": "Soundtrack"
+        }
       }
     ]
   },
