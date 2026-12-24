@@ -999,6 +999,63 @@
         "albums": {
           "ost-115-metal-gear-solid-4-guns-of-the-patriots-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Metal Gear Solid V: The Phantom Pain",
+        "fa": "متال گیر سالید ۵",
+        "aliases": [
+          "MGSV",
+          "Metal Gear Solid 5",
+          "متال گیر ۵"
+        ],
+        "albums": {
+          "ost-116-metal-gear-solid-v-original-soundtrack": "METAL GEAR SOLID V"
+        }
+      },
+      {
+        "name": "Metal Gear Rising: Revengeance",
+        "fa": "متال گیر رایزینگ",
+        "aliases": [
+          "MGR",
+          "Metal Gear Rising",
+          "متال گیر رایزینگ"
+        ],
+        "albums": {
+          "ost-117-metal-gear-rising-revengeance-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Silent Hill 3",
+        "fa": "سایلنت هیل ۳",
+        "aliases": [
+          "Silent Hill 3",
+          "سایلنت هیل ۳"
+        ],
+        "albums": {
+          "ost-118-silent-hill-3-original-soundtrack-limited-edition": "Limited Edition"
+        }
+      },
+      {
+        "name": "Silent Hill 4: The Room",
+        "fa": "سایلنت هیل ۴",
+        "aliases": [
+          "Silent Hill 4",
+          "سایلنت هیل ۴"
+        ],
+        "albums": {
+          "ost-119-silent-hill-4-the-room-original-soundtracks": "SOUNDTRACKS"
+        }
+      },
+      {
+        "name": "BioShock",
+        "fa": "بایوشاک",
+        "aliases": [
+          "BioShock 1",
+          "بایو شاک"
+        ],
+        "albums": {
+          "ost-120-bioshock-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
