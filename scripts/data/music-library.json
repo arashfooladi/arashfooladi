@@ -309,6 +309,61 @@
           "ost-69-outer-wilds": "Outer Wilds",
           "ost-70-outer-wilds-echoes-of-the-eye-the-lost-reels-deluxe-original-game-soundtrack": "Echoes of the Eye"
         }
+      },
+      {
+        "name": "Disco Elysium",
+        "fa": "دیسکو الیسیوم",
+        "aliases": [
+          "دیسکو الیسیوم",
+          "Disco Elysium OST"
+        ],
+        "albums": {
+          "ost-71-disco-elysium-official-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Firewatch",
+        "fa": "فایرواچ",
+        "aliases": [
+          "فایر واچ",
+          "Firewatch OST"
+        ],
+        "albums": {
+          "ost-72-firewatch-original-score": "Soundtrack"
+        }
+      },
+      {
+        "name": "LIMBO",
+        "fa": "لیمبو",
+        "aliases": [
+          "لیمبو",
+          "LIMBO OST"
+        ],
+        "albums": {
+          "ost-73-limbo-original-videogame-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Little Nightmares II",
+        "fa": "لیتل نایتمیرز ۲",
+        "aliases": [
+          "Little Nightmares 2",
+          "لیتل نایتمرز ۲"
+        ],
+        "albums": {
+          "ost-74-little-nightmares-ii-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Untitled Goose Game",
+        "fa": "آنتایتلد گوس گیم",
+        "aliases": [
+          "Goose Game",
+          "گوس گیم"
+        ],
+        "albums": {
+          "ost-75-untitled-goose-game-official-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
