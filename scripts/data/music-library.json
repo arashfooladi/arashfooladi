@@ -206,6 +206,61 @@
         "albums": {
           "ost-60-the-binding-of-isaac-rebirth-ost": "The Binding Of Isaac: Rebirth OST"
         }
+      },
+      {
+        "name": "Hotline Miami",
+        "fa": "هاتلاین میامی",
+        "aliases": [
+          "هات لاین میامی",
+          "Hotline Miami OST"
+        ],
+        "albums": {
+          "ost-61-hotline-miami": "Hotline Miami"
+        }
+      },
+      {
+        "name": "Hotline Miami 2: Wrong Number",
+        "fa": "هاتلاین میامی ۲",
+        "aliases": [
+          "Hotline Miami 2",
+          "هاتلاین میامی ۲"
+        ],
+        "albums": {
+          "ost-62-hotline-miami-2-wrong-number-soundtrack": "Hotline Miami 2: Wrong Number Soundtrack"
+        }
+      },
+      {
+        "name": "Katana ZERO",
+        "fa": "کاتانا زیرو",
+        "aliases": [
+          "Katana Zero",
+          "کاتانا زیرو"
+        ],
+        "albums": {
+          "ost-63-katana-zero-soundtrack": "Katana ZERO Soundtrack"
+        }
+      },
+      {
+        "name": "Hyper Light Drifter",
+        "fa": "هایپر لایت دریفتر",
+        "aliases": [
+          "Hyper Light Drifter",
+          "هایپرلایت دریفتر"
+        ],
+        "albums": {
+          "ost-64-hyper-light-drifter": "Hyper Light Drifter"
+        }
+      },
+      {
+        "name": "FTL: Faster Than Light",
+        "fa": "اف‌تی‌ال: سریع‌تر از نور",
+        "aliases": [
+          "FTL",
+          "Faster Than Light"
+        ],
+        "albums": {
+          "ost-65-ftl-original-soundtrack": "FTL Original Soundtrack"
+        }
       }
     ]
   },
