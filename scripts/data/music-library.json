@@ -457,6 +457,61 @@
         "albums": {
           "ost-22-plants-vs-zombies-original-soundtrack": "Original Soundtrack"
         }
+      },
+      {
+        "name": "StarCraft",
+        "fa": "استارکرافت",
+        "aliases": [
+          "استار کرافت",
+          "SC1"
+        ],
+        "albums": {
+          "ost-76-starcraft-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "StarCraft II: Wings of Liberty",
+        "fa": "استارکرافت ۲: بال‌های آزادی",
+        "aliases": [
+          "SC2",
+          "استارکرافت ۲"
+        ],
+        "albums": {
+          "ost-77-starcraft-ii-wings-of-liberty-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Diablo II",
+        "fa": "دیابلو ۲",
+        "aliases": [
+          "دیابلو ۲",
+          "Diablo 2"
+        ],
+        "albums": {
+          "ost-78-diablo-ii-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Diablo II: Lord of Destruction",
+        "fa": "دیابلو ۲: ارباب ویرانی",
+        "aliases": [
+          "Diablo 2 LoD",
+          "لرد آو دستراکشن"
+        ],
+        "albums": {
+          "ost-79-diablo-2-lord-of-destruction": "Diablo 2 Lord of Destruction"
+        }
+      },
+      {
+        "name": "Diablo III",
+        "fa": "دیابلو ۳",
+        "aliases": [
+          "دیابلو ۳",
+          "Diablo 3"
+        ],
+        "albums": {
+          "ost-80-diablo-iii-collector-s-edition-soundtrack": "Collector's Edition"
+        }
       }
     ]
   },
