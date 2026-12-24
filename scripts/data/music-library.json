@@ -568,6 +568,61 @@
         "albums": {
           "ost-85-command-conquer-red-alert-2-the-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Command & Conquer: Generals",
+        "fa": "فرمان و تسخیر: ژنرال‌ها",
+        "aliases": [
+          "C&C Generals",
+          "جنرالز"
+        ],
+        "albums": {
+          "ost-86-command-conquer-generals-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Command & Conquer: Tiberian Sun",
+        "fa": "فرمان و تسخیر: خورشید تیبریوم",
+        "aliases": [
+          "Tiberian Sun",
+          "تیبرین سان"
+        ],
+        "albums": {
+          "ost-87-command-conquer-tiberian-sun-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Command & Conquer Remastered Collection",
+        "fa": "فرمان و تسخیر: نسخه ریمستر",
+        "aliases": [
+          "C&C Remastered",
+          "Red Alert Remastered"
+        ],
+        "albums": {
+          "ost-88-command-conquer-remastered-collection-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Total War: Warhammer",
+        "fa": "توتال وار: وارهمر",
+        "aliases": [
+          "Total War Warhammer",
+          "توتال وار"
+        ],
+        "albums": {
+          "ost-89-total-war-warhammer": "Soundtrack"
+        }
+      },
+      {
+        "name": "XCOM: Enemy Unknown",
+        "fa": "ایکس‌کام: دشمن ناشناخته",
+        "aliases": [
+          "XCOM EU",
+          "ایکس کام"
+        ],
+        "albums": {
+          "ost-90-xcom-enemy-unknown-special-edition-soundtrack": "Special Edition"
+        }
       }
     ]
   },
