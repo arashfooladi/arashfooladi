@@ -3388,6 +3388,28 @@
         "albums": {
           "ost-420-red-dead-redemption-undead-nightmare-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Dragon Age II",
+        "fa": "دراگون ایج ۲",
+        "aliases": [
+          "Dragon Age 2",
+          "دراگون ایج ۲"
+        ],
+        "albums": {
+          "ost-442-dragon-age-ii-original-videogame-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Dragon Age: Inquisition",
+        "fa": "دراگون ایج: اینکوییزیشن",
+        "aliases": [
+          "DA Inquisition",
+          "دراگون ایج"
+        ],
+        "albums": {
+          "ost-443-dragon-age-inquisition": "Soundtrack"
+        }
       }
     ]
   },
@@ -4059,6 +4081,39 @@
         ],
         "albums": {
           "ost-438-battlefield-v-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Call of Duty: Black Ops III",
+        "fa": "ندای وظیفه: بلک اپس ۳",
+        "aliases": [
+          "CoD BO3",
+          "بلک اپس ۳"
+        ],
+        "albums": {
+          "ost-439-call-of-duty-black-ops-iii-official-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Call of Duty: Infinite Warfare",
+        "fa": "ندای وظیفه: اینفینیت وارفر",
+        "aliases": [
+          "CoD IW",
+          "اینفینیت وارفر"
+        ],
+        "albums": {
+          "ost-440-call-of-duty-infinite-warfare-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Call of Duty: WWII",
+        "fa": "ندای وظیفه: جنگ جهانی دوم",
+        "aliases": [
+          "CoD WWII",
+          "کالاف جنگ جهانی دوم"
+        ],
+        "albums": {
+          "ost-441-call-of-duty-wwii-soundtrack": "Soundtrack"
         }
       }
     ]
