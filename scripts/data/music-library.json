@@ -1802,6 +1802,20 @@
         "albums": {
           "ost-328-no-more-heroes-original-sound-tracks": "SOUND TRACKS"
         }
+      },
+      {
+        "name": "No More Heroes 2: Desperate Struggle",
+        "fa": "نو مور هیروز ۲",
+        "aliases": [
+          "No More Heroes 2: Desperate Struggle",
+          "نو مور هیروز ۲",
+          "NMH2",
+          "No More Heroes 2",
+          "No More Heroes 2 Desperate Struggle"
+        ],
+        "albums": {
+          "ost-329-no-more-heroes-2-desperate-struggle-original-sound-tracks": "SOUND TRACKS"
+        }
       }
     ]
   },
@@ -1858,7 +1872,8 @@
         "aliases": [],
         "albums": {
           "ost-34-dark-souls-iii-official-soundtrack": "Official Soundtrack",
-          "ost-34-dark-souls-iii": "Gamerip"
+          "ost-34-dark-souls-iii": "Gamerip",
+          "ost-331-dark-souls-iii-the-fire-fades-edition-original-soundtrack-unused-tracks": "THE FIRE FADES EDITION"
         }
       },
       {
@@ -2624,6 +2639,19 @@
         "albums": {
           "ost-323-fire-emblem-radiant-dawn-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Tales of Vesperia",
+        "fa": "تیلز آو وسپریا",
+        "aliases": [
+          "Tales of Vesperia",
+          "تیلز آو وسپریا",
+          "Vesperia",
+          "Tales of Vesperia OST"
+        ],
+        "albums": {
+          "ost-332-tales-of-vesperia-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
@@ -3191,7 +3219,8 @@
         ],
         "albums": {
           "ost-182-tekken-7-official-game-soundtrack": "Soundtrack",
-          "ost-183-tekken-7-original-soundtrack-vol-2": "Original Soundtrack Vol. 2"
+          "ost-183-tekken-7-original-soundtrack-vol-2": "Original Soundtrack Vol. 2",
+          "ost-330-tekken-7-soundtrack-plus": "PLUS"
         }
       },
       {
@@ -3605,6 +3634,20 @@
         ],
         "albums": {
           "ost-326-metal-slug-3-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "F-Zero GX / AX",
+        "fa": "اف-زیرو جی‌ایکس",
+        "aliases": [
+          "F-Zero GX / AX",
+          "اف-زیرو جی‌ایکس",
+          "F-Zero GX",
+          "F-Zero AX",
+          "F Zero GX / AX"
+        ],
+        "albums": {
+          "ost-333-f-zero-gx-ax-original-soundtracks": "Soundtracks"
         }
       }
     ]
