@@ -1816,6 +1816,19 @@
         "albums": {
           "ost-329-no-more-heroes-2-desperate-struggle-original-sound-tracks": "SOUND TRACKS"
         }
+      },
+      {
+        "name": "Conker's Bad Fur Day",
+        "fa": "کانکرز بد فر دی",
+        "aliases": [
+          "Conker's Bad Fur Day",
+          "کانکرز بد فر دی",
+          "Conker",
+          "Bad Fur Day"
+        ],
+        "albums": {
+          "ost-335-conker-s-bad-fur-day-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
@@ -2651,6 +2664,19 @@
         ],
         "albums": {
           "ost-332-tales-of-vesperia-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Yakuza Kiwami",
+        "fa": "یاکوزا کیوامی",
+        "aliases": [
+          "Yakuza Kiwami",
+          "یاکوزا کیوامی",
+          "Yakuza 1 Kiwami",
+          "Ryu ga Gotoku Kiwami"
+        ],
+        "albums": {
+          "ost-338-ryu-ga-gotoku-kiwami-original-soundtrack": "Ryu ga Gotoku Kiwami"
         }
       }
     ]
@@ -3648,6 +3674,47 @@
         ],
         "albums": {
           "ost-333-f-zero-gx-ax-original-soundtracks": "Soundtracks"
+        }
+      },
+      {
+        "name": "Star Fox 64",
+        "fa": "استار فاکس ۶۴",
+        "aliases": [
+          "Star Fox 64",
+          "استار فاکس ۶۴",
+          "Lylat Wars",
+          "Star Fox 64 OST"
+        ],
+        "albums": {
+          "ost-334-starfox-64-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Diddy Kong Racing",
+        "fa": "دیدی کانگ ریسینگ",
+        "aliases": [
+          "Diddy Kong Racing",
+          "دیدی کانگ ریسینگ",
+          "DKR",
+          "Diddy Kong Racing OST"
+        ],
+        "albums": {
+          "ost-336-diddy-kong-racing-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Mega Man X",
+        "fa": "مگامن ایکس",
+        "aliases": [
+          "Mega Man X",
+          "مگامن ایکس",
+          "Rockman X",
+          "Mega Man X Collection",
+          "مگامن ایکس ۱ تا ۶",
+          "Mega Man X1 6 (Capcom Music Generation)"
+        ],
+        "albums": {
+          "ost-337-capcom-music-generation-rockman-x1-6": "Capcom Music Generation Rockman"
         }
       }
     ]
