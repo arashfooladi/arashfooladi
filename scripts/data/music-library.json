@@ -1388,6 +1388,70 @@
         "albums": {
           "ost-253-shadow-of-the-colossus-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Rayman Legends",
+        "fa": "ریمن لجندز",
+        "aliases": [
+          "Rayman Legends",
+          "ریمن لجندز",
+          "Rayman Legends OST"
+        ],
+        "albums": {
+          "ost-254-rayman-legends-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "13 Sentinels: Aegis Rim",
+        "fa": "۱۳ سنتینلز",
+        "aliases": [
+          "13 Sentinels: Aegis Rim",
+          "۱۳ سنتینلز",
+          "13 Sentinels OST",
+          "13 Sentinels Aegis Rim"
+        ],
+        "albums": {
+          "ost-255-13-sentinels-aegis-rim-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Star Wars Jedi: Fallen Order",
+        "fa": "استار وارز جدای: فال اوردر",
+        "aliases": [
+          "Star Wars Jedi: Fallen Order",
+          "استار وارز جدای: فال اوردر",
+          "Jedi Fallen Order",
+          "Star Wars Jedi Fallen Order"
+        ],
+        "albums": {
+          "ost-256-star-wars-jedi-fallen-order": "Soundtrack"
+        }
+      },
+      {
+        "name": "Red Dead Redemption II",
+        "fa": "رد دد ریدمپشن ۲",
+        "aliases": [
+          "Red Dead Redemption II",
+          "رد دد ریدمپشن ۲",
+          "RDR2 Original Score"
+        ],
+        "albums": {
+          "ost-257-the-music-of-red-dead-redemption-ii-original-score": "The Music of Red"
+        }
+      },
+      {
+        "name": "The Legend of Zelda: Ocarina of Time",
+        "fa": "افسانه زلدا اوکارینای زمان",
+        "aliases": [
+          "The Legend of Zelda: Ocarina of Time",
+          "افسانه زلدا اوکارینای زمان",
+          "OoT",
+          "Zelda Ocarina",
+          "The Legend of Zelda Ocarina of Time"
+        ],
+        "albums": {
+          "ost-258-the-legend-of-zelda-ocarina-of-time-original-soundtrack-soundtrack-serie": "Soundtrack"
+        }
       }
     ]
   },
