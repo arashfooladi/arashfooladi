@@ -1889,6 +1889,53 @@
         "albums": {
           "ost-18-brawl-stars": "Gamerip"
         }
+      },
+      {
+        "name": "Need for Speed: Carbon",
+        "fa": "نید فور اسپید: کربن",
+        "aliases": [
+          "NFS Carbon",
+          "NFS Carbon Ekstrak",
+          "نیاز فور اسپید کربن"
+        ],
+        "albums": {
+          "ost-176-need-for-speed-carbon": "Soundtrack"
+        }
+      },
+      {
+        "name": "Need for Speed: Underground",
+        "fa": "نید فور اسپید: آندرگراند",
+        "aliases": [
+          "NFSU",
+          "NFS Underground",
+          "آندرگراند"
+        ],
+        "albums": {
+          "ost-177-need-for-speed-underground-original-music-score": "Music Score"
+        }
+      },
+      {
+        "name": "Tony Hawk’s Pro Skater 2",
+        "fa": "تونی هاوک پرو اسکیتر ۲",
+        "aliases": [
+          "THPS2",
+          "Tony Hawk 2"
+        ],
+        "albums": {
+          "ost-178-tony-hawk-s-pro-skater-2": "Soundtrack"
+        }
+      },
+      {
+        "name": "Rocket League",
+        "fa": "راکت لیگ",
+        "aliases": [
+          "Rocket League OST",
+          "راکتلیگ"
+        ],
+        "albums": {
+          "ost-179-rocket-league-official-game-soundtrack": "Soundtrack",
+          "ost-180-rocket-league-official-game-soundtrack-vol-2": "Official Game Soundtrack Vol. 2"
+        }
       }
     ]
   }
