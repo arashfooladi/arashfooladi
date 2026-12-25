@@ -3244,6 +3244,69 @@
         "albums": {
           "ost-293-street-fighter-iv-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Street Fighter III: 3rd Strike",
+        "fa": "استریت فایتر ۳",
+        "aliases": [
+          "Street Fighter III: 3rd Strike",
+          "استریت فایتر ۳",
+          "SF3 3rd Strike",
+          "Street Fighter III 3rd Strike"
+        ],
+        "albums": {
+          "ost-294-street-fighter-iii-3rd-strike-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Street Fighter II",
+        "fa": "استریت فایتر ۲",
+        "aliases": [
+          "Street Fighter II",
+          "استریت فایتر ۲",
+          "SF2",
+          "Street Fighter II The Definitive Soundtrack"
+        ],
+        "albums": {
+          "ost-295-street-fighter-ii-the-definitive-soundtrack": "The Definitive"
+        }
+      },
+      {
+        "name": "Marvel vs. Capcom: Clash of Super Heroes",
+        "fa": "مارول در برابر کپکام",
+        "aliases": [
+          "Marvel vs. Capcom: Clash of Super Heroes",
+          "مارول در برابر کپکام",
+          "MvC1",
+          "Marvel vs Capcom Clash of Super Heroes"
+        ],
+        "albums": {
+          "ost-296-marvel-vs-capcom-clash-of-super-heroes-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "The King of Fighters XIII",
+        "fa": "کینگ آو فایترز ۱۳",
+        "aliases": [
+          "The King of Fighters XIII",
+          "کینگ آو فایترز ۱۳",
+          "KOF XIII"
+        ],
+        "albums": {
+          "ost-297-the-king-of-fighters-xiii-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "The King of Fighters '98",
+        "fa": "کینگ آو فایترز ۹۸",
+        "aliases": [
+          "The King of Fighters '98",
+          "کینگ آو فایترز ۹۸",
+          "KOF 98"
+        ],
+        "albums": {
+          "ost-298-the-king-of-fighters-98": "Soundtrack"
+        }
       }
     ]
   }
