@@ -647,6 +647,50 @@
         "albums": {
           "ost-380-world-of-goo-2-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "SUPERHOT: MIND CONTROL DELETE",
+        "fa": "سوپرهات",
+        "aliases": [
+          "SUPERHOT",
+          "سوپرهات"
+        ],
+        "albums": {
+          "ost-381-superhot-mind-control-delete-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Crypt of the NecroDancer",
+        "fa": "کریپت آو د نکروڈنسر",
+        "aliases": [
+          "NecroDancer",
+          "کریپت آو د نکروڈنسر"
+        ],
+        "albums": {
+          "ost-382-crypt-of-the-necrodancer-ost": "Soundtrack"
+        }
+      },
+      {
+        "name": "Guacamelee!",
+        "fa": "گواکاملی",
+        "aliases": [
+          "Guacamelee 1",
+          "گواکاملی"
+        ],
+        "albums": {
+          "ost-383-guacamelee-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Guacamelee! 2",
+        "fa": "گواکاملی ۲",
+        "aliases": [
+          "Guacamelee 2",
+          "گواکاملی ۲"
+        ],
+        "albums": {
+          "ost-384-guacamelee-2-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
