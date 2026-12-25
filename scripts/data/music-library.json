@@ -882,12 +882,14 @@
         "fa": "عصر امپراطوری‌ها ۲",
         "aliases": [
           "aoe2",
-          "عصر امپراتوری ها"
+          "عصر امپراتوری ها",
+          "Definitive Edition Vol 2"
         ],
         "albums": {
           "ost-09-age-of-empires-ii": "Age of Empires II",
           "ost-09-age-of-empires-ii-the-age-of-kings": "The Age of Kings",
-          "ost-09-age-of-empires-ii-definitive-edition-soundtrack-volume-1": "Definitive Edition · Vol. 1"
+          "ost-09-age-of-empires-ii-definitive-edition-soundtrack-volume-1": "Definitive Edition · Vol. 1",
+          "ost-403-age-of-empires-ii-definitive-edition-soundtrack-volume-2": "Definitive Edition · Vol. 2"
         }
       },
       {
@@ -1225,10 +1227,13 @@
           "Sid Meier's Civilization VI",
           "تمدن ۶",
           "Civ 6 New Frontier",
-          "Civilization VI New Frontier Pass Vol 1"
+          "Civilization VI New Frontier Pass Vol 1",
+          "Civ 6",
+          "New Frontier Pass Vol 2"
         ],
         "albums": {
-          "ost-232-civilization-vi-new-frontier-pass-volume-1-original-game-soundtrack": "Civilization VI New Frontier"
+          "ost-232-civilization-vi-new-frontier-pass-volume-1-original-game-soundtrack": "Civilization VI New Frontier",
+          "ost-402-civilization-vi-new-frontier-pass-volume-2-original-game-soundtrack": "New Frontier Pass · Vol. 2"
         }
       },
       {
@@ -1317,6 +1322,39 @@
         ],
         "albums": {
           "ost-239-command-conquer-3-tiberium-wars-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "XCOM: Chimera Squad",
+        "fa": "ایکس‌کام: جوخه کایمرا",
+        "aliases": [
+          "XCOM Chimera Squad",
+          "ایکس کام"
+        ],
+        "albums": {
+          "ost-399-xcom-chimera-squad-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Homeworld",
+        "fa": "هوم‌ورلد",
+        "aliases": [
+          "Homeworld OST",
+          "هوم ورلد"
+        ],
+        "albums": {
+          "ost-400-homeworld": "Soundtrack"
+        }
+      },
+      {
+        "name": "Total War: Attila",
+        "fa": "توتال وار: آتیلا",
+        "aliases": [
+          "Total War Attila",
+          "توتال وار آتیلا"
+        ],
+        "albums": {
+          "ost-401-total-war-attila-original-soundtrack-deluxe-edition": "Soundtrack"
         }
       }
     ]
