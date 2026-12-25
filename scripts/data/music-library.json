@@ -733,6 +733,55 @@
         "albums": {
           "ost-100-stronghold-crusader-ii": "Soundtrack"
         }
+      },
+      {
+        "name": "Age of Empires IV",
+        "fa": "عصر امپراتوری‌ها ۴",
+        "aliases": [
+          "Age of Empires IV",
+          "عصر امپراتوری‌ها ۴",
+          "AoE4"
+        ],
+        "albums": {
+          "ost-231-age-of-empires-iv-digital-soundtrack": "Digital"
+        }
+      },
+      {
+        "name": "Sid Meier's Civilization VI",
+        "fa": "تمدن ۶",
+        "aliases": [
+          "Sid Meier's Civilization VI",
+          "تمدن ۶",
+          "Civ 6 New Frontier",
+          "Civilization VI New Frontier Pass Vol 1"
+        ],
+        "albums": {
+          "ost-232-civilization-vi-new-frontier-pass-volume-1-original-game-soundtrack": "Civilization VI New Frontier"
+        }
+      },
+      {
+        "name": "Crusader Kings II",
+        "fa": "کرازیدر کینگز ۲",
+        "aliases": [
+          "Crusader Kings II",
+          "کرازیدر کینگز ۲",
+          "CK2"
+        ],
+        "albums": {
+          "ost-233-crusader-kings-ii-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Hearts of Iron IV",
+        "fa": "قلب‌های آهنین ۴",
+        "aliases": [
+          "Hearts of Iron IV",
+          "قلب‌های آهنین ۴",
+          "HOI4"
+        ],
+        "albums": {
+          "ost-234-hearts-of-iron-iv-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
@@ -1847,6 +1896,18 @@
         ],
         "albums": {
           "ost-229-pok-mon-black-white-super-music-collection": "Pokémon Black・White Super Music"
+        }
+      },
+      {
+        "name": "Pokémon X and Y",
+        "fa": "پوکمون ایکس و وای",
+        "aliases": [
+          "Pokémon X and Y",
+          "پوکمون ایکس و وای",
+          "Pokemon XY"
+        ],
+        "albums": {
+          "ost-230-pok-mon-x-pok-mon-y-super-music-collection": "Pokémon X & Pokémon"
         }
       }
     ]
