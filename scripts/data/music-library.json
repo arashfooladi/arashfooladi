@@ -62,7 +62,8 @@
         ],
         "albums": {
           "ost-30-stardew-valley": "2020 Edition",
-          "ost-30-stardew-valley-original-soundtrack": "Original Soundtrack"
+          "ost-30-stardew-valley-original-soundtrack": "Original Soundtrack",
+          "ost-312-stardew-valley": "Soundtrack"
         }
       },
       {
@@ -1715,6 +1716,21 @@
         "albums": {
           "ost-306-ace-combat-04-shattered-skies-original-sound-tracks": "SOUND TRACKS"
         }
+      },
+      {
+        "name": "The Legend of Zelda: Twilight Princess HD",
+        "fa": "افسانه زلدا: توالایت پرنسس",
+        "aliases": [
+          "The Legend of Zelda: Twilight Princess HD",
+          "افسانه زلدا: توالایت پرنسس",
+          "Twilight Princess",
+          "Zelda Twilight Princess",
+          "TP HD",
+          "The Legend of Zelda Twilight Princess HD"
+        ],
+        "albums": {
+          "ost-309-the-legend-of-zelda-twilight-princess-hd-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
@@ -2022,7 +2038,8 @@
           "دارک سولز ۲"
         ],
         "albums": {
-          "ost-147-dark-souls-ii-original-soundtrack": "Soundtrack"
+          "ost-147-dark-souls-ii-original-soundtrack": "Soundtrack",
+          "ost-313-dark-souls-ii-scholar-of-the-first-sin-original-soundtrack": "SCHOLAR OF THE FIRST SIN"
         }
       },
       {
@@ -2477,6 +2494,34 @@
         ],
         "albums": {
           "ost-308-persona4-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Xenoblade Chronicles 2",
+        "fa": "زنوبلد کرونیکلز ۲",
+        "aliases": [
+          "Xenoblade Chronicles 2",
+          "زنوبلد کرونیکلز ۲",
+          "Xenoblade 2",
+          "XC2"
+        ],
+        "albums": {
+          "ost-310-xenoblade-chronicles-2-original-soundtrack-type-c": "Soundtrack"
+        }
+      },
+      {
+        "name": "Kingdom Hearts: Birth by Sleep & 358/2 Days",
+        "fa": "کینگدم هارتس: بیرث بای اسلیپ و ۳۵۸/۲ روز",
+        "aliases": [
+          "Kingdom Hearts: Birth by Sleep & 358/2 Days",
+          "کینگدم هارتس: بیرث بای اسلیپ و ۳۵۸/۲ روز",
+          "KH BBS",
+          "Birth by Sleep",
+          "358/2 Days",
+          "Kingdom Hearts Birth by Sleep & 358/2 Days"
+        ],
+        "albums": {
+          "ost-311-kingdom-hearts-birth-by-sleep-358-2-days-original-soundtrack": "Soundtrack"
         }
       }
     ]
