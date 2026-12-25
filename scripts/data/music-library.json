@@ -894,7 +894,8 @@
         ],
         "albums": {
           "ost-32-god-of-war-playstation-soundtrack": "PlayStation Soundtrack",
-          "ost-32-god-of-war": "Gamerip"
+          "ost-32-god-of-war": "Gamerip",
+          "ost-241-god-of-war-soundtrack": "Soundtrack"
         }
       },
       {
@@ -1237,6 +1238,54 @@
         ],
         "albums": {
           "ost-227-danganronpa-2-goodbye-despair-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Death Stranding",
+        "fa": "دث استرندینگ",
+        "aliases": [
+          "Death Stranding",
+          "دث استرندینگ",
+          "Death Stranding OST"
+        ],
+        "albums": {
+          "ost-240-death-stranding-original-score": "Soundtrack"
+        }
+      },
+      {
+        "name": "God of War II",
+        "fa": "خدای جنگ ۲",
+        "aliases": [
+          "God of War II",
+          "خدای جنگ ۲",
+          "God of War 2"
+        ],
+        "albums": {
+          "ost-242-god-of-war-ii-original-soundtrack-from-the-video-game": "Soundtrack"
+        }
+      },
+      {
+        "name": "Silent Hill",
+        "fa": "سایلنت هیل",
+        "aliases": [
+          "Silent Hill",
+          "سایلنت هیل",
+          "Silent Hill 1"
+        ],
+        "albums": {
+          "ost-243-silent-hill-original-soundtracks": "SOUNDTRACKS"
+        }
+      },
+      {
+        "name": "Metal Gear Solid",
+        "fa": "متال گیر سالید",
+        "aliases": [
+          "Metal Gear Solid",
+          "متال گیر سالید",
+          "MGS1"
+        ],
+        "albums": {
+          "ost-244-metal-gear-solid-original-game-soundtrack": "Soundtrack"
         }
       }
     ]
