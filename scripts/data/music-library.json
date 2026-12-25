@@ -1829,6 +1829,21 @@
         "albums": {
           "ost-335-conker-s-bad-fur-day-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Danganronpa V3: Killing Harmony",
+        "fa": "دانگانرونپا V3",
+        "aliases": [
+          "Danganronpa V3: Killing Harmony",
+          "دانگانرونپا V3",
+          "Danganronpa V3",
+          "DRV3",
+          "New Danganronpa V3",
+          "Danganronpa V3 Killing Harmony"
+        ],
+        "albums": {
+          "ost-346-danganronpa-v3-killing-harmony-o-s-t-black": "O.S.T. BLACK"
+        }
       }
     ]
   },
@@ -2707,6 +2722,36 @@
         "albums": {
           "ost-343-the-legend-of-heroes-trails-of-cold-steel-ii-original-soundtrack-master": "Master"
         }
+      },
+      {
+        "name": "Fire Emblem Echoes: Shadows of Valentia",
+        "fa": "فایر امبلم اکوز: سایه‌های والنتینا",
+        "aliases": [
+          "Fire Emblem Echoes: Shadows of Valentia",
+          "فایر امبلم اکوز: سایه‌های والنتینا",
+          "Fire Emblem Echoes",
+          "FE Echoes",
+          "Shadows of Valentia",
+          "Fire Emblem Echoes Shadows of Valentia"
+        ],
+        "albums": {
+          "ost-344-fire-emblem-echoes-shadows-of-valentia-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Kingdom Hearts 3D: Dream Drop Distance",
+        "fa": "کینگدم هارتس ۳دی: دریم دراپ دیستنس",
+        "aliases": [
+          "Kingdom Hearts 3D: Dream Drop Distance",
+          "کینگدم هارتس ۳دی: دریم دراپ دیستنس",
+          "KH3D",
+          "Dream Drop Distance",
+          "Kingdom Hearts 3D",
+          "Kingdom Hearts 3D Dream Drop Distance"
+        ],
+        "albums": {
+          "ost-345-kingdom-hearts-3d-dream-drop-distance-original-soundtrack": "KINGDOM HEARTS 3D"
+        }
       }
     ]
   },
@@ -3150,6 +3195,32 @@
         ],
         "albums": {
           "ost-284-portal-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Team Fortress 2",
+        "fa": "تیم فورترس ۲",
+        "aliases": [
+          "Team Fortress 2",
+          "تیم فورترس ۲",
+          "TF2",
+          "Fight Songs"
+        ],
+        "albums": {
+          "ost-347-fight-songs-the-music-of-team-fortress-2": "Fight Songs The Music"
+        }
+      },
+      {
+        "name": "PAYDAY 2",
+        "fa": "پی‌دی ۲",
+        "aliases": [
+          "PAYDAY 2",
+          "پی‌دی ۲",
+          "Payday 2",
+          "PAYDAY 2 OST"
+        ],
+        "albums": {
+          "ost-348-payday-2-official-soundtrack": "Soundtrack"
         }
       }
     ]
