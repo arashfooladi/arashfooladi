@@ -1778,6 +1778,62 @@
         "albums": {
           "ost-170-halo-2-original-soundrack": "soundrack"
         }
+      },
+      {
+        "name": "Destiny 2",
+        "fa": "دستینی ۲",
+        "aliases": [
+          "Destiny 2",
+          "دستینی ۲"
+        ],
+        "albums": {
+          "ost-171-destiny-2-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Wolfenstein: The New Order",
+        "fa": "ولفنشتاین: نظم نوین",
+        "aliases": [
+          "Wolfenstein TNO",
+          "ولفنشتاین"
+        ],
+        "albums": {
+          "ost-172-wolfenstein-the-new-order-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Mass Effect 3: Citadel",
+        "fa": "مس افکت ۳: ارگ قلعه",
+        "aliases": [
+          "ME3 Citadel",
+          "Mass Effect Citadel"
+        ],
+        "albums": {
+          "ost-173-mass-effect-3-citadel-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Tom Clancy’s Rainbow Six Siege",
+        "fa": "تام کلنسی رنگین کمان شش سژ",
+        "aliases": [
+          "R6 Siege",
+          "Rainbow Six Siege",
+          "رینبو سیکس"
+        ],
+        "albums": {
+          "ost-174-tom-clancy-s-rainbow-six-siege-year-1": "Year 1"
+        }
+      },
+      {
+        "name": "Battlefield 1942",
+        "fa": "بتلفیلد ۱۹۴۲",
+        "aliases": [
+          "BF1942",
+          "Battlefield 1942"
+        ],
+        "albums": {
+          "ost-175-battlefield-1942-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
