@@ -1123,7 +1123,8 @@
           "متال گیر ۵"
         ],
         "albums": {
-          "ost-116-metal-gear-solid-v-original-soundtrack": "METAL GEAR SOLID V"
+          "ost-116-metal-gear-solid-v-original-soundtrack": "METAL GEAR SOLID V",
+          "ost-245-metal-gear-solid-v-extended-soundtrack": "METAL GEAR SOLID V EXTENDED"
         }
       },
       {
@@ -1286,6 +1287,44 @@
         ],
         "albums": {
           "ost-244-metal-gear-solid-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Bayonetta 2",
+        "fa": "بایونتا ۲",
+        "aliases": [
+          "Bayonetta 2",
+          "بایونتا ۲",
+          "Bayonetta 2 OST"
+        ],
+        "albums": {
+          "ost-246-bayonetta-2-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Batman: Arkham Asylum",
+        "fa": "بتمن آرکام اسایلم",
+        "aliases": [
+          "Batman: Arkham Asylum",
+          "بتمن آرکام اسایلم",
+          "Arkham Asylum",
+          "Batman Arkham Asylum"
+        ],
+        "albums": {
+          "ost-247-batman-arkham-asylum-original-video-game-score": "Video Game Score"
+        }
+      },
+      {
+        "name": "Marvel's Spider-Man",
+        "fa": "اسپایدرمن مارول",
+        "aliases": [
+          "Marvel's Spider-Man",
+          "اسپایدرمن مارول",
+          "Spider-Man 2018",
+          "Marvel's Spider Man"
+        ],
+        "albums": {
+          "ost-248-marvel-s-spider-man-original-video-game-soundtrack": "Soundtrack"
         }
       }
     ]
