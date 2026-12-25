@@ -1750,6 +1750,66 @@
         "albums": {
           "ost-220-yakuza-3": "Soundtrack"
         }
+      },
+      {
+        "name": "World of Warcraft",
+        "fa": "ورلد آو وارکرفت",
+        "aliases": [
+          "World of Warcraft",
+          "ورلد آو وارکرفت",
+          "WoW Classic"
+        ],
+        "albums": {
+          "ost-221-world-of-warcraft-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Ragnarok Online",
+        "fa": "راگناروک آنلاین",
+        "aliases": [
+          "Ragnarok Online",
+          "راگناروک آنلاین",
+          "RO OST"
+        ],
+        "albums": {
+          "ost-222-ragnarok-online-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Dark Souls",
+        "fa": "دارک سولز",
+        "aliases": [
+          "Dark Souls",
+          "دارک سولز",
+          "Dark Souls 1"
+        ],
+        "albums": {
+          "ost-223-dark-souls-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "The Witcher",
+        "fa": "ویچر ۱",
+        "aliases": [
+          "The Witcher",
+          "ویچر ۱",
+          "Witcher 1"
+        ],
+        "albums": {
+          "ost-224-the-witcher-role-playing-game-original-soundtrack": "Role Playing Game"
+        }
+      },
+      {
+        "name": "Mass Effect",
+        "fa": "مس افکت",
+        "aliases": [
+          "Mass Effect",
+          "مس افکت",
+          "Mass Effect 1"
+        ],
+        "albums": {
+          "ost-225-mass-effect-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
