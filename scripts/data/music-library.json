@@ -2791,6 +2791,19 @@
         "albums": {
           "ost-345-kingdom-hearts-3d-dream-drop-distance-original-soundtrack": "KINGDOM HEARTS 3D"
         }
+      },
+      {
+        "name": "Pokémon Omega Ruby and Alpha Sapphire",
+        "fa": "پوکمون امگا روبی و آلفا سافایر",
+        "aliases": [
+          "Pokémon Omega Ruby and Alpha Sapphire",
+          "پوکمون امگا روبی و آلفا سافایر",
+          "Pokemon ORAS",
+          "Omega Ruby Alpha Sapphire"
+        ],
+        "albums": {
+          "ost-355-pok-mon-omega-ruby-alpha-sapphire-super-music-complete": "Pokémon Omega Ruby &"
+        }
       }
     ]
   },
@@ -3903,6 +3916,44 @@
         ],
         "albums": {
           "ost-353-tekken-6-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Street Fighter V",
+        "fa": "استریت فایتر ۵",
+        "aliases": [
+          "Street Fighter V",
+          "استریت فایتر ۵",
+          "SFV",
+          "SF5",
+          "Street Fighter 5"
+        ],
+        "albums": {
+          "ost-354-street-fighter-v-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Splatoon 2",
+        "fa": "اسپلاتون ۲",
+        "aliases": [
+          "Splatoon 2",
+          "اسپلاتون ۲",
+          "Octotune"
+        ],
+        "albums": {
+          "ost-356-splatoon-2-original-soundtrack-octotune": "Octotune"
+        }
+      },
+      {
+        "name": "Spyro Reignited Trilogy",
+        "fa": "اسپایرو تریلوژی",
+        "aliases": [
+          "Spyro Reignited",
+          "Spyro",
+          "اسپایرو"
+        ],
+        "albums": {
+          "ost-357-spyro-reignited-trilogy-official-game-soundtrack": "Soundtrack"
         }
       }
     ]
