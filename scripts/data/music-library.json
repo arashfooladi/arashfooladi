@@ -1895,7 +1895,8 @@
         "aliases": [],
         "albums": {
           "ost-37-genshin-impact": "Gamerip",
-          "ost-37-genshin-impact-city-of-winds-and-idylls": "City of Winds and Idylls"
+          "ost-37-genshin-impact-city-of-winds-and-idylls": "City of Winds and Idylls",
+          "ost-342-genshin-impact-the-wind-and-the-star-traveler": "The Wind and the Star Traveler"
         }
       },
       {
@@ -2677,6 +2678,34 @@
         ],
         "albums": {
           "ost-338-ryu-ga-gotoku-kiwami-original-soundtrack": "Ryu ga Gotoku Kiwami"
+        }
+      },
+      {
+        "name": "Yakuza 6: The Song of Life",
+        "fa": "یاکوزا ۶: ترانه‌ی زندگی",
+        "aliases": [
+          "Yakuza 6: The Song of Life",
+          "یاکوزا ۶: ترانه‌ی زندگی",
+          "Yakuza 6",
+          "Ryu ga Gotoku 6",
+          "Yakuza 6 The Song of Life"
+        ],
+        "albums": {
+          "ost-339-ryu-ga-gotoku-6-inochi-no-uta-original-soundtrack": "Ryu ga Gotoku 6 Inochi no Uta"
+        }
+      },
+      {
+        "name": "The Legend of Heroes: Trails of Cold Steel II",
+        "fa": "افسانه قهرمانان: ردپای فولاد سرد ۲",
+        "aliases": [
+          "The Legend of Heroes: Trails of Cold Steel II",
+          "افسانه قهرمانان: ردپای فولاد سرد ۲",
+          "Trails of Cold Steel 2",
+          "Sen no Kiseki II",
+          "The Legend of Heroes Trails of Cold Steel II"
+        ],
+        "albums": {
+          "ost-343-the-legend-of-heroes-trails-of-cold-steel-ii-original-soundtrack-master": "Master"
         }
       }
     ]
@@ -3715,6 +3744,31 @@
         ],
         "albums": {
           "ost-337-capcom-music-generation-rockman-x1-6": "Capcom Music Generation Rockman"
+        }
+      },
+      {
+        "name": "Tekken 4",
+        "fa": "تیکن ۴",
+        "aliases": [
+          "Tekken 4",
+          "تیکن ۴",
+          "Tekken 4 OST"
+        ],
+        "albums": {
+          "ost-340-tekken-4-original-sound-tracks": "Sound Tracks"
+        }
+      },
+      {
+        "name": "Final Fight",
+        "fa": "فاینال فایت",
+        "aliases": [
+          "Final Fight",
+          "فاینال فایت",
+          "Final Fight 1-3",
+          "Final Fight Collection"
+        ],
+        "albums": {
+          "ost-341-final-fight-original-sound-collection": "Sound Collection"
         }
       }
     ]
