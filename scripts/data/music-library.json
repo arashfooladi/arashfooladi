@@ -2365,6 +2365,52 @@
         "albums": {
           "ost-413-batman-arkham-city-original-video-game-score": "Video Game Score"
         }
+      },
+      {
+        "name": "Batman: Arkham Knight",
+        "fa": "بتمن: آرکام نایت",
+        "aliases": [
+          "Arkham Knight Vol 1",
+          "بتمن آرکام نایت",
+          "Arkham Knight Vol 2"
+        ],
+        "albums": {
+          "ost-414-batman-arkham-knight-original-video-game-score-volume-1": "Video Game Score Volume 1",
+          "ost-415-batman-arkham-knight-original-video-game-score-volume-2": "Video Game Score Volume 2"
+        }
+      },
+      {
+        "name": "Batman: Arkham Origins",
+        "fa": "بتمن: آرکام اوریجینز",
+        "aliases": [
+          "Arkham Origins",
+          "بتمن آرکام اوریجینز"
+        ],
+        "albums": {
+          "ost-416-batman-arkham-origins-original-video-game-score": "Video Game Score"
+        }
+      },
+      {
+        "name": "Middle-earth: Shadow of Mordor",
+        "fa": "سرزمین میانه: سایه موردور",
+        "aliases": [
+          "Shadow of Mordor",
+          "سایه موردور"
+        ],
+        "albums": {
+          "ost-417-middle-earth-shadow-of-mordor-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Middle-earth: Shadow of War",
+        "fa": "سرزمین میانه: سایه جنگ",
+        "aliases": [
+          "Shadow of War",
+          "سایه جنگ"
+        ],
+        "albums": {
+          "ost-418-middle-earth-shadow-of-war-official-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
