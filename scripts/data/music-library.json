@@ -1326,6 +1326,68 @@
         "albums": {
           "ost-248-marvel-s-spider-man-original-video-game-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Uncharted: Drake's Fortune",
+        "fa": "آنچارتد ثروت دریک",
+        "aliases": [
+          "Uncharted: Drake's Fortune",
+          "آنچارتد ثروت دریک",
+          "Uncharted 1",
+          "Uncharted Drake's Fortune"
+        ],
+        "albums": {
+          "ost-249-uncharted-drake-s-fortune-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Uncharted 3: Drake's Deception",
+        "fa": "آنچارتد ۳",
+        "aliases": [
+          "Uncharted 3: Drake's Deception",
+          "آنچارتد ۳",
+          "Uncharted 3",
+          "Uncharted 3 Drake's Deception"
+        ],
+        "albums": {
+          "ost-250-uncharted-3-drake-s-deception-original-video-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Assassin's Creed",
+        "fa": "اساسینز کرید",
+        "aliases": [
+          "Assassin's Creed",
+          "اساسینز کرید",
+          "AC1"
+        ],
+        "albums": {
+          "ost-251-assassin-s-creed-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Assassin's Creed III",
+        "fa": "اساسینز کرید ۳",
+        "aliases": [
+          "Assassin's Creed III",
+          "اساسینز کرید ۳",
+          "AC3"
+        ],
+        "albums": {
+          "ost-252-assassin-s-creed-iii-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Shadow of the Colossus",
+        "fa": "سایه کلوسوس",
+        "aliases": [
+          "Shadow of the Colossus",
+          "سایه کلوسوس",
+          "Shadow of the Colossus 2018"
+        ],
+        "albums": {
+          "ost-253-shadow-of-the-colossus-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
