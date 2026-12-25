@@ -735,6 +735,52 @@
         "albums": {
           "ost-388-risk-of-rain": "Soundtrack"
         }
+      },
+      {
+        "name": "The Messenger",
+        "fa": "د مسنجر",
+        "aliases": [
+          "The Messenger Disc 1",
+          "د مسنجر",
+          "The Messenger Disc 2"
+        ],
+        "albums": {
+          "ost-389-the-messenger-disc-i-the-past": "Disc I The Past",
+          "ost-390-the-messenger-disc-ii-the-future": "Disc II The Future"
+        }
+      },
+      {
+        "name": "The Messenger: Picnic Panic",
+        "fa": "د مسنجر: پیکنیک پانیک",
+        "aliases": [
+          "The Messenger DLC",
+          "د مسنجر"
+        ],
+        "albums": {
+          "ost-391-the-messenger-picnic-panic-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Return of the Obra Dinn",
+        "fa": "بازگشت اوبرا دین",
+        "aliases": [
+          "Obra Dinn",
+          "اوبرا دین"
+        ],
+        "albums": {
+          "ost-392-return-of-the-obra-dinn-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "What Remains of Edith Finch",
+        "fa": "آنچه از ادیت فینچ باقی ماند",
+        "aliases": [
+          "Edith Finch",
+          "ادیت فینچ"
+        ],
+        "albums": {
+          "ost-393-what-remains-of-edith-finch-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
