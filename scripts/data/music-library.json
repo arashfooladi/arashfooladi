@@ -1452,6 +1452,69 @@
         "albums": {
           "ost-258-the-legend-of-zelda-ocarina-of-time-original-soundtrack-soundtrack-serie": "Soundtrack"
         }
+      },
+      {
+        "name": "Super Mario 64",
+        "fa": "سوپر ماریو ۶۴",
+        "aliases": [
+          "Super Mario 64",
+          "سوپر ماریو ۶۴",
+          "SM64"
+        ],
+        "albums": {
+          "ost-259-super-mario-64-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Super Mario Galaxy",
+        "fa": "سوپر ماریو گلکسی",
+        "aliases": [
+          "Super Mario Galaxy",
+          "سوپر ماریو گلکسی",
+          "Mario Galaxy"
+        ],
+        "albums": {
+          "ost-260-super-mario-galaxy-original-sound-track-platinum-version": "SOUND TRACK Platinum Version"
+        }
+      },
+      {
+        "name": "The Legend of Zelda: Majora's Mask",
+        "fa": "افسانه زلدا ماسک ماجورا",
+        "aliases": [
+          "The Legend of Zelda: Majora's Mask",
+          "افسانه زلدا ماسک ماجورا",
+          "Majoras Mask",
+          "The Legend of Zelda Majora's Mask"
+        ],
+        "albums": {
+          "ost-261-the-legend-of-zelda-majora-s-mask-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "The Legend of Zelda: The Wind Waker",
+        "fa": "افسانه زلدا وین ویکر",
+        "aliases": [
+          "The Legend of Zelda: The Wind Waker",
+          "افسانه زلدا وین ویکر",
+          "Wind Waker",
+          "The Legend of Zelda The Wind Waker"
+        ],
+        "albums": {
+          "ost-262-the-legend-of-zelda-takt-of-wind-original-sound-tracks": "THE LEGEND OF ZELDA"
+        }
+      },
+      {
+        "name": "The Legend of Zelda: Link's Awakening",
+        "fa": "افسانه زلدا بیداری لینک",
+        "aliases": [
+          "The Legend of Zelda: Link's Awakening",
+          "افسانه زلدا بیداری لینک",
+          "Links Awakening",
+          "The Legend of Zelda Link's Awakening"
+        ],
+        "albums": {
+          "ost-263-the-legend-of-zelda-link-s-awakening-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
