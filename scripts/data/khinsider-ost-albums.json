@@ -127467,6 +127467,825 @@
         ]
       ],
       "cover": "/list/images/music/ost-384-guacamelee-2-original-soundtrack.webp"
+    },
+    {
+      "rank": 385,
+      "game": "Rogue Legacy Official Soundtrack",
+      "album": "Rogue Legacy Official Soundtrack",
+      "persian": "روگ لیجیسی",
+      "composer": "Tettix",
+      "note": "موسیقی متن بازی روگ لیجیسی ساختهٔ Tettix، منتشرشده در سال 2016.",
+      "url": "https://downloads.khinsider.com/game-soundtracks/album/rogue-legacy-2017",
+      "year": 2016,
+      "tracks": 19,
+      "kind": "Soundtrack",
+      "checked": true,
+      "playlist": [
+        [
+          "The Fish and the Whale (End Credits)",
+          "2:36",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/iowyzjlkox/01.%20The%20Fish%20and%20the%20Whale%20%28End%20Credits%29.mp3"
+        ],
+        [
+          "Rogue Legacy (Main Theme)",
+          "1:52",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/jwpzlnhvli/02.%20Rogue%20Legacy%20%28Main%20Theme%29.mp3"
+        ],
+        [
+          "Trilobyte (Castle)",
+          "2:58",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/dzhyaldobe/03.%20Trilobyte%20%28Castle%29.mp3"
+        ],
+        [
+          "Pistol Shrimp (Castle Boss)",
+          "0:57",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/utdufklxqy/04.%20Pistol%20Shrimp%20%28Castle%20Boss%29.mp3"
+        ],
+        [
+          "SeaSawHorse (Legacy Select)",
+          "1:31",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/mobcmvkbwp/05.%20SeaSawHorse%20%28Legacy%20Select%29.mp3"
+        ],
+        [
+          "Broadswide of the Broadsword (Dungeon)",
+          "3:10",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/gbatcnzdpb/06.%20Broadswide%20of%20the%20Broadsword%20%28Dungeon%29.mp3"
+        ],
+        [
+          "Mincemeat (Dungeon Boss)",
+          "1:06",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/gxxcievlrz/07.%20Mincemeat%20%28Dungeon%20Boss%29.mp3"
+        ],
+        [
+          "The Grim Outdoors (Forest)",
+          "3:06",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/qpkkdwmbej/08.%20The%20Grim%20Outdoors%20%28Forest%29.mp3"
+        ],
+        [
+          "Skin off My Teeth (Forest Boss)",
+          "1:05",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/mfwsowyldu/09.%20Skin%20off%20My%20Teeth%20%28Forest%20Boss%29.mp3"
+        ],
+        [
+          "Poot-yan (Minigame)",
+          "0:56",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/oxqucsnjwu/10.%20Poot-yan%20%28Minigame%29.mp3"
+        ],
+        [
+          "Narwhal (Tower)",
+          "2:25",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/sukmtcovqo/11.%20Narwhal%20%28Tower%29.mp3"
+        ],
+        [
+          "Lamprey (Tower Boss)",
+          "1:00",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/jvexyzazyx/12.%20Lamprey%20%28Tower%20Boss%29.mp3"
+        ],
+        [
+          "Stereo Blindness (Bonus Track)",
+          "3:12",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/grmzgaefus/13.%20Stereo%20Blindness%20%28Bonus%20Track%29.mp3"
+        ],
+        [
+          "Rotten Legacy (Final Boss)",
+          "1:27",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/kzdavboqxk/14.%20Rotten%20Legacy%20%28Final%20Boss%29.mp3"
+        ],
+        [
+          "Whale. Shark. (End Sequence)",
+          "1:59",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/ylidaykkag/15.%20Whale.%20Shark.%20%28End%20Sequence%29.mp3"
+        ],
+        [
+          "Manta (Bonus)",
+          "2:19",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/nhlhmcxfgh/16.%20Manta%20%28Bonus%29.mp3"
+        ],
+        [
+          "ALAS!",
+          "0:21",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/eyvkrvdmdk/17.%20ALAS%21.mp3"
+        ],
+        [
+          "Whale. Shark. (End Sequence Sad Version)",
+          "2:13",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/tkeumotezt/18.%20Whale.%20Shark.%20%28End%20Sequence%20Sad%20Version%29.mp3"
+        ],
+        [
+          "Trilobyte (Game Version)",
+          "2:58",
+          "https://vgmtreasurechest.com/soundtracks/rogue-legacy-2017/sxrjuiqhla/19.%20Trilobyte%20%28Game%20Version%29.mp3"
+        ]
+      ],
+      "cover": "/list/images/music/ost-385-rogue-legacy-official-soundtrack.webp"
+    },
+    {
+      "rank": 386,
+      "game": "Spelunky",
+      "album": "Spelunky",
+      "persian": "اسپلانکی",
+      "composer": "Eirik Suhrke",
+      "note": "موسیقی متن بازی اسپلانکی ساختهٔ Eirik Suhrke، منتشرشده در سال 2012.",
+      "url": "https://downloads.khinsider.com/game-soundtracks/album/spelunky-soundtrack",
+      "year": 2012,
+      "tracks": 62,
+      "kind": "Soundtrack",
+      "checked": true,
+      "playlist": [
+        [
+          "Adventure Jingle",
+          "0:09",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/lprpxvkm/01.%20Adventure%20Jingle.mp3"
+        ],
+        [
+          "Title Screen",
+          "0:36",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/emwxzcqv/02.%20Title%20Screen.mp3"
+        ],
+        [
+          "Brothel",
+          "0:34",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/emwyagfg/03.%20Brothel.mp3"
+        ],
+        [
+          "Jungle B",
+          "0:53",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/rpyyxqmm/04.%20Jungle%20B.mp3"
+        ],
+        [
+          "Ice Caves B",
+          "0:43",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/zkcgzcnh/05.%20Ice%20Caves%20B.mp3"
+        ],
+        [
+          "Adventure Begins",
+          "0:57",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/xpjypfei/06.%20Adventure%20Begins.mp3"
+        ],
+        [
+          "Temple Dim",
+          "0:40",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/bhhqfflm/07.%20Temple%20Dim.mp3"
+        ],
+        [
+          "Shop Radio 4",
+          "1:22",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/fnzjuzkf/08.%20Shop%20Radio%204.mp3"
+        ],
+        [
+          "Mines B",
+          "1:00",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/tdncxhro/09.%20Mines%20B.mp3"
+        ],
+        [
+          "Temple A",
+          "0:38",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/tcgwrtsg/10.%20Temple%20A.mp3"
+        ],
+        [
+          "Worm",
+          "0:50",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/fhsvxcuq/11.%20Worm.mp3"
+        ],
+        [
+          "City of Gold",
+          "0:48",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/wkjouhbj/12.%20City%20of%20Gold.mp3"
+        ],
+        [
+          "Shop Radio 3",
+          "0:55",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/rfbrfydw/13.%20Shop%20Radio%203.mp3"
+        ],
+        [
+          "Jungle C",
+          "0:48",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/ycsfajwd/14.%20Jungle%20C.mp3"
+        ],
+        [
+          "Ice Caves C",
+          "0:41",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/emwxwoix/15.%20Ice%20Caves%20C.mp3"
+        ],
+        [
+          "Boss 2",
+          "0:49",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/msclwaor/16.%20Boss%202.mp3"
+        ],
+        [
+          "Lobby",
+          "0:43",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/rhovndau/17.%20Lobby.mp3"
+        ],
+        [
+          "Jungle Egg",
+          "0:43",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/xfflquca/18.%20Jungle%20Egg.mp3"
+        ],
+        [
+          "Temple B",
+          "0:55",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/xjckuqvh/19.%20Temple%20B.mp3"
+        ],
+        [
+          "Mines A",
+          "0:59",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/wnyebrhm/20.%20Mines%20A.mp3"
+        ],
+        [
+          "Ending 1",
+          "0:32",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/mxecxjzw/21.%20Ending%201.mp3"
+        ],
+        [
+          "Main Menu",
+          "0:30",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/lpsskyns/22.%20Main%20Menu.mp3"
+        ],
+        [
+          "Game Show",
+          "0:31",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/zwjhhqff/23.%20Game%20Show.mp3"
+        ],
+        [
+          "Ice Caves A",
+          "0:40",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/idppdyjx/24.%20Ice%20Caves%20A.mp3"
+        ],
+        [
+          "Jungle A",
+          "0:45",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/mpqjyrkd/25.%20Jungle%20A.mp3"
+        ],
+        [
+          "Yeti Caves",
+          "0:50",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/krbilepl/26.%20Yeti%20Caves.mp3"
+        ],
+        [
+          "Mines Dim",
+          "1:04",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/lwaldjmj/27.%20Mines%20Dim.mp3"
+        ],
+        [
+          "Mines C",
+          "1:08",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/ggkhhnul/28.%20Mines%20C.mp3"
+        ],
+        [
+          "Ice Caves Egg",
+          "0:30",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/uonvoiyv/29.%20Ice%20Caves%20Egg.mp3"
+        ],
+        [
+          "Black Market",
+          "0:48",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/gvjiqblz/30.%20Black%20Market.mp3"
+        ],
+        [
+          "Temple C",
+          "0:48",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/qgiwklyj/31.%20Temple%20C.mp3"
+        ],
+        [
+          "Deathmatch",
+          "2:21",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/zwlpobpv/32.%20Deathmatch.mp3"
+        ],
+        [
+          "Temple Egg",
+          "0:54",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/hahhqhnu/33.%20Temple%20Egg.mp3"
+        ],
+        [
+          "Mothership",
+          "0:48",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/kqxqmnef/34.%20Mothership.mp3"
+        ],
+        [
+          "Jungle Dim",
+          "0:56",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/qnqpdury/35.%20Jungle%20Dim.mp3"
+        ],
+        [
+          "Haunted Castle",
+          "1:02",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/qkerttme/36.%20Haunted%20Castle.mp3"
+        ],
+        [
+          "End Credits",
+          "1:21",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/lsevnegt/37.%20End%20Credits.mp3"
+        ],
+        [
+          "Shop Radio 2",
+          "1:10",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/avegufrv/38.%20Shop%20Radio%202.mp3"
+        ],
+        [
+          "Title Stripped",
+          "0:36",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/zosawibj/39.%20Title%20Stripped.mp3"
+        ],
+        [
+          "Mines Egg",
+          "0:52",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/otbbdmzl/40.%20Mines%20Egg.mp3"
+        ],
+        [
+          "Trial Nag",
+          "0:32",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/fwognwtd/41.%20Trial%20Nag.mp3"
+        ],
+        [
+          "Cemetery",
+          "0:48",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/joqovkqy/42.%20Cemetery.mp3"
+        ],
+        [
+          "Boss 1",
+          "0:59",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/tymndemv/43.%20Boss%201.mp3"
+        ],
+        [
+          "Slave Shop",
+          "0:20",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/saacjotc/44.%20Slave%20Shop.mp3"
+        ],
+        [
+          "Shop Radio 1",
+          "0:47",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/dijwdcba/45.%20Shop%20Radio%201.mp3"
+        ],
+        [
+          "Wrath of Yama",
+          "0:45",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/xnwvofkl/46.%20Wrath%20of%20Yama.mp3"
+        ],
+        [
+          "Ending 2",
+          "0:39",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/zmpllwzh/47.%20Ending%202.mp3"
+        ],
+        [
+          "Makrell",
+          "0:49",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/pdwxwpkh/48.%20Makrell.mp3"
+        ],
+        [
+          "Umbrella Beacon",
+          "0:57",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/gjaclxgm/49.%20Umbrella%20Beacon.mp3"
+        ],
+        [
+          "Mollusc",
+          "1:12",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/ppedemvs/50.%20Mollusc.mp3"
+        ],
+        [
+          "Cloudberry Castle",
+          "1:33",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/axpdapxu/51.%20Cloudberry%20Castle.mp3"
+        ],
+        [
+          "Diabolical",
+          "0:49",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/endeifan/52.%20Diabolical.mp3"
+        ],
+        [
+          "Tutorial",
+          "0:59",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/nzkzuxeg/53.%20Tutorial.mp3"
+        ],
+        [
+          "Cemetery Proto",
+          "1:07",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/pixklwcu/54.%20Cemetery%20Proto.mp3"
+        ],
+        [
+          "First Test for Spelunky",
+          "1:01",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/rzysvxam/55.%20First%20Test%20for%20Spelunky.mp3"
+        ],
+        [
+          "Ice Caves Dim",
+          "1:05",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/gudlurxm/56.%20Ice%20Caves%20Dim.mp3"
+        ],
+        [
+          "Menu Alternate",
+          "1:08",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/ukupqlfu/57.%20Menu%20Alternate.mp3"
+        ],
+        [
+          "Jungle Proto",
+          "0:38",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/jlemwybo/58.%20Jungle%20Proto.mp3"
+        ],
+        [
+          "Studio Jam",
+          "1:01",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/nanpivgu/59.%20Studio%20Jam.mp3"
+        ],
+        [
+          "Mines Proto",
+          "1:17",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/cdlsjoue/60.%20Mines%20Proto.mp3"
+        ],
+        [
+          "Worm Extra Lush",
+          "0:38",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/pjeqturc/61.%20Worm%20Extra%20Lush.mp3"
+        ],
+        [
+          "Turkish Coffee",
+          "4:59",
+          "https://vgmtreasurechest.com/soundtracks/spelunky-soundtrack/ktnkmeko/62.%20Turkish%20Coffee.mp3"
+        ]
+      ],
+      "cover": "/list/images/music/ost-386-spelunky.webp"
+    },
+    {
+      "rank": 387,
+      "game": "Spelunky 2",
+      "album": "Spelunky 2",
+      "persian": "اسپلانکی ۲",
+      "composer": "Eirik Suhrke",
+      "note": "موسیقی متن بازی اسپلانکی ۲ ساختهٔ Eirik Suhrke، منتشرشده در سال 2020.",
+      "url": "https://downloads.khinsider.com/game-soundtracks/album/spelunky-2-ost-2020",
+      "year": 2020,
+      "tracks": 52,
+      "kind": "Soundtrack",
+      "checked": true,
+      "playlist": [
+        [
+          "Dwelling",
+          "3:48",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/ssjsopgm/01.%20Dwelling.mp3"
+        ],
+        [
+          "Astral shoreline",
+          "1:59",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/scjotymq/02.%20Astral%20shoreline.mp3"
+        ],
+        [
+          "Menu",
+          "2:16",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/ttonwwrv/03.%20Menu.mp3"
+        ],
+        [
+          "Scorched grotto",
+          "2:11",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/ehzyudjk/04.%20Scorched%20grotto.mp3"
+        ],
+        [
+          "Beneath the moss",
+          "2:32",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/ynukpvkk/05.%20Beneath%20the%20moss.mp3"
+        ],
+        [
+          "Old timer",
+          "2:40",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/xhrpyxsx/06.%20Old%20timer.mp3"
+        ],
+        [
+          "Sweet incense",
+          "1:44",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/jchhpbld/07.%20Sweet%20incense.mp3"
+        ],
+        [
+          "Hidden dangers",
+          "3:28",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/hdsgbmhz/08.%20Hidden%20dangers.mp3"
+        ],
+        [
+          "The thirst",
+          "2:32",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/cnjdrzwi/09.%20The%20thirst.mp3"
+        ],
+        [
+          "Camp",
+          "2:35",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/bhgkjmjl/10.%20Camp.mp3"
+        ],
+        [
+          "Missing pages",
+          "2:51",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/atsgeask/11.%20Missing%20pages.mp3"
+        ],
+        [
+          "Little saucer",
+          "1:21",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/ymqtwcvw/12.%20Little%20saucer.mp3"
+        ],
+        [
+          "Flaming arrow",
+          "1:39",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/wsyoalbz/13.%20Flaming%20arrow.mp3"
+        ],
+        [
+          "Digestion",
+          "0:55",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/tvydvvqp/14.%20Digestion.mp3"
+        ],
+        [
+          "Molten factory",
+          "3:31",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/eczrhouj/15.%20Molten%20factory.mp3"
+        ],
+        [
+          "Theme of Waddler",
+          "1:09",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/mhblxhuy/16.%20Theme%20of%20Waddler.mp3"
+        ],
+        [
+          "Rock for sale",
+          "1:07",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/lhffklwc/17.%20Rock%20for%20sale.mp3"
+        ],
+        [
+          "Wet fur II",
+          "1:54",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/xdbuvulu/18.%20Wet%20fur%20II.mp3"
+        ],
+        [
+          "Moon challenge",
+          "2:15",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/qvgtbyrk/19.%20Moon%20challenge.mp3"
+        ],
+        [
+          "1000 eyes",
+          "1:48",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/baazveji/20.%201000%20eyes.mp3"
+        ],
+        [
+          "Beyond death",
+          "2:33",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/pzdsesax/21.%20Beyond%20death.mp3"
+        ],
+        [
+          "The great tomb",
+          "3:49",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/pdznoflo/22.%20The%20great%20tomb.mp3"
+        ],
+        [
+          "Space Walrus",
+          "2:09",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/lpsrghsp/23.%20Space%20Walrus.mp3"
+        ],
+        [
+          "Arena",
+          "5:17",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/wnzkcfte/24.%20Arena.mp3"
+        ],
+        [
+          "Ushabti",
+          "1:31",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/ogoajxjf/25.%20Ushabti.mp3"
+        ],
+        [
+          "Tread lightly",
+          "1:38",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/vqqfeguc/26.%20Tread%20lightly.mp3"
+        ],
+        [
+          "Opulence",
+          "2:30",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/ceohwjgc/27.%20Opulence.mp3"
+        ],
+        [
+          "Moon surface",
+          "2:18",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/sgffmsci/28.%20Moon%20surface.mp3"
+        ],
+        [
+          "Spelunky 2",
+          "1:30",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/jxlmbuwz/29.%20Spelunky%202.mp3"
+        ],
+        [
+          "Still waters",
+          "3:59",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/howplksh/30.%20Still%20waters.mp3"
+        ],
+        [
+          "Going fast",
+          "2:04",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/ivbxhuat/31.%20Going%20fast.mp3"
+        ],
+        [
+          "Bombas",
+          "1:25",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/qzyucfsy/32.%20Bombas.mp3"
+        ],
+        [
+          "Lahamu's warcry",
+          "1:36",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/pbpucene/33.%20Lahamu%27s%20warcry.mp3"
+        ],
+        [
+          "Turkey shop",
+          "1:35",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/gtauxcup/34.%20Turkey%20shop.mp3"
+        ],
+        [
+          "Space adventure",
+          "2:22",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/ssjsnnzi/35.%20Space%20adventure.mp3"
+        ],
+        [
+          "Frozen core",
+          "2:24",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/sosweiet/36.%20Frozen%20core.mp3"
+        ],
+        [
+          "Love song",
+          "1:05",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/heaotdif/37.%20Love%20song.mp3"
+        ],
+        [
+          "Madame's",
+          "2:08",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/dcbxkjqa/38.%20Madame%27s.mp3"
+        ],
+        [
+          "Mother",
+          "5:32",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/gfgqkcih/39.%20Mother.mp3"
+        ],
+        [
+          "Egg radio",
+          "1:18",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/lktkxfjf/40.%20Egg%20radio.mp3"
+        ],
+        [
+          "Timed challenge",
+          "0:42",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/xwqnvmxb/41.%20Timed%20challenge.mp3"
+        ],
+        [
+          "City of the future",
+          "3:34",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/pxpjbfwr/42.%20City%20of%20the%20future.mp3"
+        ],
+        [
+          "Marrow",
+          "2:31",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/uxebxhtx/43.%20Marrow.mp3"
+        ],
+        [
+          "Catching the wave",
+          "1:48",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/gnxwszsq/44.%20Catching%20the%20wave.mp3"
+        ],
+        [
+          "Cracked shell",
+          "2:31",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/cmcdknmw/45.%20Cracked%20shell.mp3"
+        ],
+        [
+          "The King's theme",
+          "2:27",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/ukortqzy/46.%20The%20King%27s%20theme.mp3"
+        ],
+        [
+          "Bottom of the well",
+          "4:04",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/wlqvgsuv/47.%20Bottom%20of%20the%20well.mp3"
+        ],
+        [
+          "Child",
+          "1:59",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/sdojcjqb/48.%20Child.mp3"
+        ],
+        [
+          "Sarcophagus",
+          "1:34",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/imkpvjge/49.%20Sarcophagus.mp3"
+        ],
+        [
+          "Curious alcove",
+          "1:02",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/bvzmkqab/50.%20Curious%20alcove.mp3"
+        ],
+        [
+          "Constellation",
+          "1:58",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/ikcgyxtc/51.%20Constellation.mp3"
+        ],
+        [
+          "Ripple",
+          "11:40",
+          "https://nu.vgmtreasurechest.com/soundtracks/spelunky-2-ost-2020/dkpswczn/52.%20Ripple.mp3"
+        ]
+      ],
+      "cover": "/list/images/music/ost-387-spelunky-2.webp"
+    },
+    {
+      "rank": 388,
+      "game": "Risk of Rain",
+      "album": "Risk of Rain",
+      "persian": "ریسک آو رین",
+      "composer": "Chris Christodoulou",
+      "note": "موسیقی متن بازی ریسک آو رین ساختهٔ Chris Christodoulou، منتشرشده در سال 2013.",
+      "url": "https://downloads.khinsider.com/game-soundtracks/album/risk-of-rain-ost",
+      "year": 2013,
+      "tracks": 18,
+      "kind": "Soundtrack",
+      "checked": true,
+      "playlist": [
+        [
+          "Risk of Rain",
+          "2:50",
+          "https://vgmtreasurechest.com/soundtracks/risk-of-rain-ost/nknhadrx/01.%20Risk%20of%20Rain.mp3"
+        ],
+        [
+          "Dew Point",
+          "3:28",
+          "https://vgmtreasurechest.com/soundtracks/risk-of-rain-ost/mseuhcpt/02.%20Dew%20Point.mp3"
+        ],
+        [
+          "Tropic of Capricorn",
+          "3:02",
+          "https://vgmtreasurechest.com/soundtracks/risk-of-rain-ost/zqfcwaoq/03.%20Tropic%20of%20Capricorn.mp3"
+        ],
+        [
+          "Monsoon",
+          "2:39",
+          "https://vgmtreasurechest.com/soundtracks/risk-of-rain-ost/owtaxmtf/04.%20Monsoon.mp3"
+        ],
+        [
+          "Cyclogenesis",
+          "3:25",
+          "https://vgmtreasurechest.com/soundtracks/risk-of-rain-ost/xwqntenf/05.%20Cyclogenesis.mp3"
+        ],
+        [
+          "25.3°N 91.7°E",
+          "4:17",
+          "https://jetta.vgmtreasurechest.com/soundtracks/risk-of-rain-ost/lnjhgkgc/06.%2025.3%C2%B0N%2091.7%C2%B0E.mp3"
+        ],
+        [
+          "Hailstorm",
+          "2:23",
+          "https://vgmtreasurechest.com/soundtracks/risk-of-rain-ost/sinmzjzv/07.%20Hailstorm.mp3"
+        ],
+        [
+          "Moisture Deficit",
+          "4:45",
+          "https://vgmtreasurechest.com/soundtracks/risk-of-rain-ost/czpajuuo/08.%20Moisture%20Deficit.mp3"
+        ],
+        [
+          "Intermission",
+          "0:25",
+          "https://vgmtreasurechest.com/soundtracks/risk-of-rain-ost/nxwrtups/09.%20Intermission.mp3"
+        ],
+        [
+          "Tropic of Cancer",
+          "3:28",
+          "https://vgmtreasurechest.com/soundtracks/risk-of-rain-ost/usfzghqj/10.%20Tropic%20of%20Cancer.mp3"
+        ],
+        [
+          "Aurora Borealis",
+          "3:53",
+          "https://vgmtreasurechest.com/soundtracks/risk-of-rain-ost/zveieunf/11.%20Aurora%20Borealis.mp3"
+        ],
+        [
+          "Surface Tension",
+          "3:42",
+          "https://vgmtreasurechest.com/soundtracks/risk-of-rain-ost/lppfhucd/12.%20Surface%20Tension.mp3"
+        ],
+        [
+          "Arctic Oscillation",
+          "6:40",
+          "https://vgmtreasurechest.com/soundtracks/risk-of-rain-ost/igiwjfal/13.%20Arctic%20Oscillation.mp3"
+        ],
+        [
+          "Precipitation",
+          "3:51",
+          "https://vgmtreasurechest.com/soundtracks/risk-of-rain-ost/emwzgiwh/14.%20Precipitation.mp3"
+        ],
+        [
+          "Double Fucking Rainbow",
+          "4:10",
+          "https://vgmtreasurechest.com/soundtracks/risk-of-rain-ost/yvievrwi/15.%20Double%20Fucking%20Rainbow.mp3"
+        ],
+        [
+          "Coalescence",
+          "5:39",
+          "https://vgmtreasurechest.com/soundtracks/risk-of-rain-ost/abjnpjbe/16.%20Coalescence.mp3"
+        ],
+        [
+          "Chanson d'Automne..",
+          "3:21",
+          "https://jetta.vgmtreasurechest.com/soundtracks/risk-of-rain-ost/teszssim/17.%20Chanson%20d%27Automne...mp3"
+        ],
+        [
+          "Hit it Son (Unused)",
+          "1:01",
+          "https://vgmtreasurechest.com/soundtracks/risk-of-rain-ost/mygmrxms/Hit%20it%20Son%20%28Unused%29.mp3"
+        ]
+      ],
+      "cover": "/list/images/music/ost-388-risk-of-rain.webp"
     }
   ]
 }

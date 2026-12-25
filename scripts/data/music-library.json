@@ -691,6 +691,50 @@
         "albums": {
           "ost-384-guacamelee-2-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Rogue Legacy",
+        "fa": "روگ لیجیسی",
+        "aliases": [
+          "Rogue Legacy OST",
+          "روگ لیجیسی"
+        ],
+        "albums": {
+          "ost-385-rogue-legacy-official-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Spelunky",
+        "fa": "اسپلانکی",
+        "aliases": [
+          "Spelunky OST",
+          "اسپلانکی"
+        ],
+        "albums": {
+          "ost-386-spelunky": "Soundtrack"
+        }
+      },
+      {
+        "name": "Spelunky 2",
+        "fa": "اسپلانکی ۲",
+        "aliases": [
+          "Spelunky 2",
+          "اسپلانکی ۲"
+        ],
+        "albums": {
+          "ost-387-spelunky-2": "Soundtrack"
+        }
+      },
+      {
+        "name": "Risk of Rain",
+        "fa": "ریسک آو رین",
+        "aliases": [
+          "Risk of Rain 1",
+          "ریسک آو رین"
+        ],
+        "albums": {
+          "ost-388-risk-of-rain": "Soundtrack"
+        }
       }
     ]
   },
