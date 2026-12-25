@@ -781,6 +781,61 @@
         "albums": {
           "ost-393-what-remains-of-edith-finch-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Little Nightmares",
+        "fa": "لیتل نایتمیرز",
+        "aliases": [
+          "Little Nightmares 1",
+          "لیتل نایتمیرز"
+        ],
+        "albums": {
+          "ost-394-little-nightmares-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "SOMA",
+        "fa": "سوما",
+        "aliases": [
+          "SOMA OST",
+          "سوما"
+        ],
+        "albums": {
+          "ost-395-soma-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Blasphemous 2",
+        "fa": "بلسفیموس ۲",
+        "aliases": [
+          "Blasphemous II",
+          "بلسفیموس ۲"
+        ],
+        "albums": {
+          "ost-396-blasphemous-2-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "SteamWorld Heist",
+        "fa": "استیم‌ورلد هیست",
+        "aliases": [
+          "SteamWorld Heist OST",
+          "استیم ورلد هیست"
+        ],
+        "albums": {
+          "ost-397-music-from-steamworld-heist": "Music from SteamWorld Heist"
+        }
+      },
+      {
+        "name": "Inscryption",
+        "fa": "اینسکریپشن",
+        "aliases": [
+          "Inscryption OST",
+          "اینسکریپشن"
+        ],
+        "albums": {
+          "ost-398-inscryption-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
