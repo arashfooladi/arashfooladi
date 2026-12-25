@@ -1569,6 +1569,62 @@
         "albums": {
           "ost-205-monster-hunter-3-tri-original-soundtrack": "MONSTER HUNTER 3"
         }
+      },
+      {
+        "name": "Shin Megami Tensei III: Nocturne",
+        "fa": "شین مگامی تنسی ۳ نوکتورن",
+        "aliases": [
+          "SMT III Nocturne",
+          "شین مگامی تنسی ۳ نوکتورن",
+          "Shin Megami Tensei III Nocturne"
+        ],
+        "albums": {
+          "ost-206-shin-megami-tensei-iii-nocturne-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Shin Megami Tensei IV",
+        "fa": "شین مگامی تنسی ۴",
+        "aliases": [
+          "SMT IV",
+          "شین مگامی تنسی ۴"
+        ],
+        "albums": {
+          "ost-207-shin-megami-tensei-iv-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Bravely Default",
+        "fa": "بریولی دیفالت",
+        "aliases": [
+          "Bravely Default Flying Fairy",
+          "بریولی دیفالت"
+        ],
+        "albums": {
+          "ost-208-bravely-default-flying-fairy-original-soundtrack": "FLYING FAIRY"
+        }
+      },
+      {
+        "name": "Xenogears",
+        "fa": "زنوگیرز",
+        "aliases": [
+          "Xenogears OST",
+          "زنوگیرز"
+        ],
+        "albums": {
+          "ost-209-xenogears-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Suikoden II",
+        "fa": "سوئیکودن ۲",
+        "aliases": [
+          "Suikoden 2",
+          "سوئیکودن ۲"
+        ],
+        "albums": {
+          "ost-210-gensosuikoden-ii-original-game-soundtrack-vol-1": "GENSOSUIKODEN II Vol. 1"
+        }
       }
     ]
   },
