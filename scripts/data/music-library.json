@@ -1688,6 +1688,68 @@
         "albums": {
           "ost-215-the-legend-of-heroes-trails-of-cold-steel-original-soundtrack-master": "Master"
         }
+      },
+      {
+        "name": "The Legend of Heroes: Trails in the Sky FC",
+        "fa": "افسانه قهرمانان: ردپای آسمان",
+        "aliases": [
+          "The Legend of Heroes: Trails in the Sky FC",
+          "افسانه قهرمانان: ردپای آسمان",
+          "Trails in the Sky",
+          "The Legend of Heroes Trails in the Sky FC"
+        ],
+        "albums": {
+          "ost-216-the-legend-of-heroes-trails-in-the-sky-fc-original-sound-track": "Sound Track"
+        }
+      },
+      {
+        "name": "Ys VIII: Lacrimosa of Dana",
+        "fa": "یس ۸",
+        "aliases": [
+          "Ys VIII: Lacrimosa of Dana",
+          "یس ۸",
+          "Ys 8",
+          "Ys VIII Lacrimosa of Dana"
+        ],
+        "albums": {
+          "ost-217-ys-viii-lacrimosa-of-dana-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "The World Ends with You",
+        "fa": "دنیا با تو تمام می‌شود",
+        "aliases": [
+          "The World Ends with You",
+          "دنیا با تو تمام می‌شود",
+          "TWEWY"
+        ],
+        "albums": {
+          "ost-218-subarashiki-kono-sekai-original-soundtrack": "Subarashiki Kono Sekai"
+        }
+      },
+      {
+        "name": "Yakuza 0",
+        "fa": "یاکوزا ۰",
+        "aliases": [
+          "Yakuza 0",
+          "یاکوزا ۰",
+          "Yakuza Zero"
+        ],
+        "albums": {
+          "ost-219-ryu-ga-gotoku-zero-chikai-no-basho-original-soundtrack-sides-a-b": "Ryu ga Gotoku Zero"
+        }
+      },
+      {
+        "name": "Yakuza 3",
+        "fa": "یاکوزا ۳",
+        "aliases": [
+          "Yakuza 3",
+          "یاکوزا ۳",
+          "Yakuza 3 OST"
+        ],
+        "albums": {
+          "ost-220-yakuza-3": "Soundtrack"
+        }
       }
     ]
   },
