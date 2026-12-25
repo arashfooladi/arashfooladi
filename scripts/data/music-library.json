@@ -1625,6 +1625,69 @@
         "albums": {
           "ost-210-gensosuikoden-ii-original-game-soundtrack-vol-1": "GENSOSUIKODEN II Vol. 1"
         }
+      },
+      {
+        "name": "Fire Emblem: Awakening",
+        "fa": "فایر امبلم بیداری",
+        "aliases": [
+          "Fire Emblem: Awakening",
+          "فایر امبلم بیداری",
+          "FE Awakening",
+          "Fire Emblem Awakening"
+        ],
+        "albums": {
+          "ost-211-fire-emblem-awakening-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Fire Emblem: Three Houses",
+        "fa": "فایر امبلم سه خانه",
+        "aliases": [
+          "Fire Emblem: Three Houses",
+          "فایر امبلم سه خانه",
+          "FE Three Houses",
+          "Fire Emblem Three Houses"
+        ],
+        "albums": {
+          "ost-212-fire-emblem-three-houses-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Tales of Symphonia",
+        "fa": "تیلز آو سیمفونیا",
+        "aliases": [
+          "Tales of Symphonia",
+          "تیلز آو سیمفونیا",
+          "Symphonia"
+        ],
+        "albums": {
+          "ost-213-tales-of-symphonia-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Tales of Berseria",
+        "fa": "تیلز آو برسریا",
+        "aliases": [
+          "Tales of Berseria",
+          "تیلز آو برسریا",
+          "Berseria"
+        ],
+        "albums": {
+          "ost-214-tales-of-berseria-original-soundtrack-limited-edition": "Soundtrack"
+        }
+      },
+      {
+        "name": "The Legend of Heroes: Trails of Cold Steel",
+        "fa": "افسانه قهرمانان: ردپای فولاد سرد",
+        "aliases": [
+          "The Legend of Heroes: Trails of Cold Steel",
+          "افسانه قهرمانان: ردپای فولاد سرد",
+          "Trails of Cold Steel",
+          "The Legend of Heroes Trails of Cold Steel"
+        ],
+        "albums": {
+          "ost-215-the-legend-of-heroes-trails-of-cold-steel-original-soundtrack-master": "Master"
+        }
       }
     ]
   },
