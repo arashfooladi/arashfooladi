@@ -490,6 +490,61 @@
         "albums": {
           "ost-276-don-t-starve-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Fez",
+        "fa": "فز",
+        "aliases": [
+          "FEZ OST",
+          "فز"
+        ],
+        "albums": {
+          "ost-366-fez-ost": "Soundtrack"
+        }
+      },
+      {
+        "name": "Super Meat Boy",
+        "fa": "سوپر میت بوی",
+        "aliases": [
+          "Super Meat Boy OST",
+          "سوپر میت بوی"
+        ],
+        "albums": {
+          "ost-367-official-super-meat-boy-soundtrack": "Super Meat Boy"
+        }
+      },
+      {
+        "name": "Braid",
+        "fa": "برید",
+        "aliases": [
+          "Music from Braid",
+          "برید"
+        ],
+        "albums": {
+          "ost-368-music-from-braid": "Music from Braid"
+        }
+      },
+      {
+        "name": "Castle Crashers",
+        "fa": "کسل کشرز",
+        "aliases": [
+          "Castle Crashers OST",
+          "کسل کشرز"
+        ],
+        "albums": {
+          "ost-369-castle-crashers-ost": "Soundtrack"
+        }
+      },
+      {
+        "name": "BattleBlock Theater",
+        "fa": "بتل بلاک تئاتر",
+        "aliases": [
+          "BattleBlock Theater OST",
+          "بتل بلاک"
+        ],
+        "albums": {
+          "ost-370-battleblock-theater-stamper-s-tracks-original-game-soundtrack": "Stamper's Tracks"
+        }
       }
     ]
   },
