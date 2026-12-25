@@ -2844,6 +2844,18 @@
         "albums": {
           "ost-283-battlefield-4-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Portal",
+        "fa": "پورتال",
+        "aliases": [
+          "Portal",
+          "پورتال",
+          "Portal 1"
+        ],
+        "albums": {
+          "ost-284-portal-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
@@ -3121,6 +3133,55 @@
         ],
         "albums": {
           "ost-279-katamari-damacy-soundtrack-katamari-fortissimo-damacy": "\"Katamari Fortissimo Damacy\""
+        }
+      },
+      {
+        "name": "Need for Speed Heat",
+        "fa": "نید فور اسپید هیت",
+        "aliases": [
+          "Need for Speed Heat",
+          "نید فور اسپید هیت",
+          "NFS Heat"
+        ],
+        "albums": {
+          "ost-285-nfs-heat": "NFS Heat"
+        }
+      },
+      {
+        "name": "Gran Turismo",
+        "fa": "گرن توریسمو",
+        "aliases": [
+          "Gran Turismo",
+          "گرن توریسمو",
+          "GT1"
+        ],
+        "albums": {
+          "ost-286-gran-turismo-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Gran Turismo 3: A-Spec",
+        "fa": "گرن توریسمو ۳",
+        "aliases": [
+          "Gran Turismo 3: A-Spec",
+          "گرن توریسمو ۳",
+          "GT3",
+          "Gran Turismo 3 A Spec"
+        ],
+        "albums": {
+          "ost-287-gran-turismo-3-a-spec-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Gran Turismo 4",
+        "fa": "گرن توریسمو ۴",
+        "aliases": [
+          "Gran Turismo 4",
+          "گرن توریسمو ۴",
+          "GT4"
+        ],
+        "albums": {
+          "ost-288-gran-turismo-4-original-game-soundtrack": "Soundtrack"
         }
       }
     ]
