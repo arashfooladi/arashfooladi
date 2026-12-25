@@ -1722,6 +1722,62 @@
         "albums": {
           "ost-165-quake-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Halo: Combat Evolved",
+        "fa": "هیلو: نبرد تکامل‌یافته",
+        "aliases": [
+          "Halo CE",
+          "Halo 1",
+          "هیلو ۱"
+        ],
+        "albums": {
+          "ost-166-halo-combat-evolved-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Halo 3",
+        "fa": "هیلو ۳",
+        "aliases": [
+          "Halo 3",
+          "هیلو ۳"
+        ],
+        "albums": {
+          "ost-167-halo-3-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Halo: Reach",
+        "fa": "هیلو: ریچ",
+        "aliases": [
+          "Halo Reach",
+          "هیلو ریچ"
+        ],
+        "albums": {
+          "ost-168-halo-reach-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Halo Infinite",
+        "fa": "هیلو اینفینیت",
+        "aliases": [
+          "Halo Infinite",
+          "هیلو اینفینیت"
+        ],
+        "albums": {
+          "ost-169-halo-infinite-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Halo 2",
+        "fa": "هیلو ۲",
+        "aliases": [
+          "Halo 2",
+          "هیلو ۲"
+        ],
+        "albums": {
+          "ost-170-halo-2-original-soundrack": "soundrack"
+        }
       }
     ]
   },
