@@ -545,6 +545,53 @@
         "albums": {
           "ost-370-battleblock-theater-stamper-s-tracks-original-game-soundtrack": "Stamper's Tracks"
         }
+      },
+      {
+        "name": "Night in the Woods",
+        "fa": "نایت این د وودز",
+        "aliases": [
+          "NITW",
+          "Vol. 1",
+          "نایت این د وودز",
+          "Vol. 2"
+        ],
+        "albums": {
+          "ost-371-night-in-the-woods-original-soundtrack-vol-1-at-the-end-of-everything": "Vol. 1 At The End Of Everything",
+          "ost-372-night-in-the-woods-original-soundtrack-vol-2-hold-onto-anything": "Vol. 2 Hold Onto Anything"
+        }
+      },
+      {
+        "name": "Oxenfree",
+        "fa": "آکسنفری",
+        "aliases": [
+          "Oxenfree OST",
+          "آکسنفری"
+        ],
+        "albums": {
+          "ost-373-oxenfree": "Soundtrack"
+        }
+      },
+      {
+        "name": "Oxenfree II: Lost Signals",
+        "fa": "آکسنفری ۲",
+        "aliases": [
+          "Oxenfree 2",
+          "آکسنفری ۲"
+        ],
+        "albums": {
+          "ost-374-oxenfree-ii-lost-signals": "Soundtrack"
+        }
+      },
+      {
+        "name": "The Banner Saga",
+        "fa": "بَنر ساگا",
+        "aliases": [
+          "Banner Saga 1",
+          "بنر ساگا"
+        ],
+        "albums": {
+          "ost-375-the-banner-saga": "Soundtrack"
+        }
       }
     ]
   },
