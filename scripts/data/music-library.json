@@ -4931,6 +4931,43 @@
         "albums": {
           "ost-363-spyro-enter-the-dragonfly-master-disc-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Gran Turismo 7",
+        "fa": "گرن توریسمو ۷",
+        "aliases": [
+          "GT7",
+          "گرن توریسمو ۷",
+          "GT7 Best Lap"
+        ],
+        "albums": {
+          "ost-452-find-your-line-official-music-from-gran-turismo-7": "Find Your Line",
+          "ost-453-gran-turismo-7-original-soundtrack-best-lap-vol-1": "Best Lap Vol. 1"
+        }
+      },
+      {
+        "name": "Forza Horizon 4",
+        "fa": "فورزا هورایزن ۴",
+        "aliases": [
+          "FH4",
+          "فورزا هورایزن ۴"
+        ],
+        "albums": {
+          "ost-454-forza-horizon-4-hospital": "Hospital"
+        }
+      },
+      {
+        "name": "Forza Horizon 5",
+        "fa": "فورزا هورایزن ۵",
+        "aliases": [
+          "FH5 Hospital",
+          "فورزا هورایزن ۵",
+          "FH5 Horizon Wave"
+        ],
+        "albums": {
+          "ost-455-forza-horizon-5-hospital-records-soundtrack": "Hospital Records",
+          "ost-456-forza-horizon-5-horizon-wave-soundtrack": "Horizon Wave"
+        }
       }
     ]
   }
