@@ -592,6 +592,61 @@
         "albums": {
           "ost-375-the-banner-saga": "Soundtrack"
         }
+      },
+      {
+        "name": "The Banner Saga 2",
+        "fa": "بَنر ساگا ۲",
+        "aliases": [
+          "Banner Saga 2",
+          "بنر ساگا ۲"
+        ],
+        "albums": {
+          "ost-376-the-banner-saga-2": "Soundtrack"
+        }
+      },
+      {
+        "name": "The Banner Saga 3",
+        "fa": "بَنر ساگا ۳",
+        "aliases": [
+          "Banner Saga 3",
+          "بنر ساگا ۳"
+        ],
+        "albums": {
+          "ost-377-the-banner-saga-3": "Soundtrack"
+        }
+      },
+      {
+        "name": "Machinarium",
+        "fa": "ماشیناریوم",
+        "aliases": [
+          "Machinarium OST",
+          "ماشیناریوم"
+        ],
+        "albums": {
+          "ost-378-machinarium-original-soundtrack-bonus-ep": "& Bonus EP"
+        }
+      },
+      {
+        "name": "World of Goo",
+        "fa": "ورلد آو گو",
+        "aliases": [
+          "World of Goo OST",
+          "ورلد آو گو"
+        ],
+        "albums": {
+          "ost-379-world-of-goo-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "World of Goo 2",
+        "fa": "ورلد آو گو ۲",
+        "aliases": [
+          "World of Goo 2",
+          "ورلد آو گو ۲"
+        ],
+        "albums": {
+          "ost-380-world-of-goo-2-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
