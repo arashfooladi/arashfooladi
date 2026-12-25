@@ -4968,6 +4968,62 @@
           "ost-455-forza-horizon-5-hospital-records-soundtrack": "Hospital Records",
           "ost-456-forza-horizon-5-horizon-wave-soundtrack": "Horizon Wave"
         }
+      },
+      {
+        "name": "F1 2021",
+        "fa": "اف۱ ۲۰۲۱",
+        "aliases": [
+          "F1 2021",
+          "اف ۱ ۲۰۲۱"
+        ],
+        "albums": {
+          "ost-457-f1-2021-full-soundtrack": "Full"
+        }
+      },
+      {
+        "name": "Need for Speed Payback",
+        "fa": "نید فور اسپید: پی‌بک",
+        "aliases": [
+          "NFS Payback",
+          "نید فور اسپید پی بک"
+        ],
+        "albums": {
+          "ost-458-need-for-speed-payback": "Soundtrack"
+        }
+      },
+      {
+        "name": "Burnout Paradise Remastered",
+        "fa": "برناوت پارادایس",
+        "aliases": [
+          "Burnout",
+          "برناوت"
+        ],
+        "albums": {
+          "ost-459-burnout-remastered-tracks": "Burnout Remastered Tracks"
+        }
+      },
+      {
+        "name": "Pro Evolution Soccer 5",
+        "fa": "پس ۵",
+        "aliases": [
+          "PES 5",
+          "PES5",
+          "پس ۵"
+        ],
+        "albums": {
+          "ost-460-pro-evolution-soccer-5-definitive-soundtrack": "Definitive"
+        }
+      },
+      {
+        "name": "Pro Evolution Soccer 2011",
+        "fa": "پس ۲۰۱۱",
+        "aliases": [
+          "PES 2011",
+          "پس ۲۰۱۱"
+        ],
+        "albums": {
+          "ost-461-pro-evolution-soccer-2011": "Soundtrack"
+        }
       }
     ]
   }
