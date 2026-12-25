@@ -364,6 +364,30 @@
         "albums": {
           "ost-75-untitled-goose-game-official-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "A Hat in Time",
+        "fa": "یک کلاه در زمان",
+        "aliases": [
+          "A Hat in Time",
+          "یک کلاه در زمان",
+          "Hat in Time"
+        ],
+        "albums": {
+          "ost-267-a-hat-in-time-ost": "Soundtrack"
+        }
+      },
+      {
+        "name": "Shovel Knight",
+        "fa": "شاول نایت",
+        "aliases": [
+          "Shovel Knight",
+          "شاول نایت",
+          "Shovel Knight OST"
+        ],
+        "albums": {
+          "ost-268-shovel-knight-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
@@ -1514,6 +1538,43 @@
         ],
         "albums": {
           "ost-263-the-legend-of-zelda-link-s-awakening-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Banjo-Kazooie",
+        "fa": "بنجو-کازوی",
+        "aliases": [
+          "Banjo-Kazooie",
+          "بنجو-کازوی",
+          "Banjo Kazooie"
+        ],
+        "albums": {
+          "ost-264-banjo-kazooie-the-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Donkey Kong Country 2: Diddy's Kong Quest",
+        "fa": "دانکی کانگ کانتری ۲",
+        "aliases": [
+          "Donkey Kong Country 2: Diddy's Kong Quest",
+          "دانکی کانگ کانتری ۲",
+          "DKC2",
+          "Donkey Kong Country 2 Diddy's Kong Quest"
+        ],
+        "albums": {
+          "ost-265-donkey-kong-country-2-diddy-s-kong-quest-the-original-donkey-kong-country2-soundtrack": "The Donkey Kong Country2"
+        }
+      },
+      {
+        "name": "Paper Mario",
+        "fa": "پیپر ماریو",
+        "aliases": [
+          "Paper Mario",
+          "پیپر ماریو",
+          "Paper Mario 64"
+        ],
+        "albums": {
+          "ost-266-paper-mario-original-soundtrack": "Soundtrack"
         }
       }
     ]
