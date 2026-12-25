@@ -3955,6 +3955,30 @@
         "albums": {
           "ost-357-spyro-reignited-trilogy-official-game-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "The Sound of Gran Turismo",
+        "fa": "گرن توریسمو",
+        "aliases": [
+          "Gran Turismo",
+          "GT",
+          "گرن توریسمو"
+        ],
+        "albums": {
+          "ost-358-the-sound-of-gran-turismo": "Soundtrack"
+        }
+      },
+      {
+        "name": "Persona 5",
+        "fa": "پرسونا ۵",
+        "aliases": [
+          "Persona 5",
+          "P5",
+          "پرسونا ۵"
+        ],
+        "albums": {
+          "ost-359-persona5-sounds-of-rebellion": "SOUNDS OF REBELLION"
+        }
       }
     ]
   }
