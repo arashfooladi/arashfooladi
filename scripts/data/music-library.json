@@ -3298,6 +3298,32 @@
         "albums": {
           "ost-348-payday-2-official-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Halo 4",
+        "fa": "هیلو ۴",
+        "aliases": [
+          "Halo 4",
+          "هیلو ۴",
+          "Halo 4 OST",
+          "Halo4"
+        ],
+        "albums": {
+          "ost-364-halo-4-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Dead Space",
+        "fa": "دد اسپیس",
+        "aliases": [
+          "Dead Space",
+          "دد اسپیس",
+          "Dead Space 1",
+          "Dead Space 2008 OST"
+        ],
+        "albums": {
+          "ost-365-dead-space-original-video-game-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
