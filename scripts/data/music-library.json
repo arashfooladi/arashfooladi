@@ -1747,6 +1747,61 @@
         "albums": {
           "ost-318-ace-combat-5-the-unsung-war-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Assassin's Creed: Brotherhood",
+        "fa": "اساسینز کرید: برادرهود",
+        "aliases": [
+          "Assassin's Creed: Brotherhood",
+          "اساسینز کرید: برادرهود",
+          "AC Brotherhood",
+          "Assassin's Creed 2 Brotherhood",
+          "Assassin's Creed Brotherhood"
+        ],
+        "albums": {
+          "ost-324-assassin-s-creed-brotherhood-game-soundtrack": "Game"
+        }
+      },
+      {
+        "name": "Assassin's Creed Rogue",
+        "fa": "اساسینز کرید روگ",
+        "aliases": [
+          "Assassin's Creed Rogue",
+          "اساسینز کرید روگ",
+          "AC Rogue",
+          "Assassin's Creed Rogue OST"
+        ],
+        "albums": {
+          "ost-325-assassin-s-creed-rogue-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Castlevania: Aria of Sorrow & Dawn of Sorrow",
+        "fa": "کسلوانیا: آریا آو سورو و دان آو سورو",
+        "aliases": [
+          "Castlevania: Aria of Sorrow & Dawn of Sorrow",
+          "کسلوانیا: آریا آو سورو و دان آو سورو",
+          "Castlevania Aria of Sorrow",
+          "Dawn of Sorrow",
+          "Akumajo Dracula",
+          "Castlevania Aria of Sorrow & Dawn of Sorrow"
+        ],
+        "albums": {
+          "ost-327-castlevania-aria-of-sorrow-castlevania-dawn-of-sorrow-original-soundtrack": "Castlevania Aria of Sorrow"
+        }
+      },
+      {
+        "name": "No More Heroes",
+        "fa": "نو مور هیروز",
+        "aliases": [
+          "No More Heroes",
+          "نو مور هیروز",
+          "No More Heroes 1",
+          "NMH"
+        ],
+        "albums": {
+          "ost-328-no-more-heroes-original-sound-tracks": "SOUND TRACKS"
+        }
       }
     ]
   },
@@ -3538,6 +3593,18 @@
         ],
         "albums": {
           "ost-321-streets-of-rage-4-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Metal Slug 3",
+        "fa": "متال اسلاگ ۳",
+        "aliases": [
+          "Metal Slug 3",
+          "متال اسلاگ ۳",
+          "Metal Slug 3 OST"
+        ],
+        "albums": {
+          "ost-326-metal-slug-3-original-soundtrack": "Soundtrack"
         }
       }
     ]
