@@ -3950,6 +3950,61 @@
         "albums": {
           "ost-428-gears-of-war-4-the-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Unreal Tournament III",
+        "fa": "آنریل تورنمنت ۳",
+        "aliases": [
+          "UT3",
+          "Unreal Tournament 3"
+        ],
+        "albums": {
+          "ost-429-unreal-tournament-iii-the-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Quake II",
+        "fa": "کوییک ۲",
+        "aliases": [
+          "Quake 2",
+          "کوییک ۲"
+        ],
+        "albums": {
+          "ost-430-quake-ii-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "DOOM 3",
+        "fa": "دوم ۳",
+        "aliases": [
+          "Doom 3",
+          "دوم ۳"
+        ],
+        "albums": {
+          "ost-431-doom-3-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Wolfenstein II: The New Colossus",
+        "fa": "ولفنشتاین ۲: نیو کالوسوس",
+        "aliases": [
+          "Wolfenstein 2",
+          "ولفنشتاین ۲"
+        ],
+        "albums": {
+          "ost-432-wolfenstein-ii-the-new-colossus-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Wolfenstein: The Old Blood",
+        "fa": "ولفنشتاین: اولد بلاد",
+        "aliases": [
+          "Wolfenstein Old Blood",
+          "ولفنشتاین اولد بلاد"
+        ],
+        "albums": {
+          "ost-433-wolfenstein-the-old-blood-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
