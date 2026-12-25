@@ -1431,6 +1431,28 @@
         "albums": {
           "ost-412-loop-hero-official-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Halo Wars",
+        "fa": "هیلو وارز",
+        "aliases": [
+          "Halo Wars 1",
+          "هیلو وارز"
+        ],
+        "albums": {
+          "ost-421-halo-wars-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Halo Wars 2",
+        "fa": "هیلو وارز ۲",
+        "aliases": [
+          "Halo Wars 2",
+          "هیلو وارز ۲"
+        ],
+        "albums": {
+          "ost-422-halo-wars-2-original-game-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
@@ -3344,6 +3366,28 @@
         "albums": {
           "ost-361-minecraft-dungeons": "Soundtrack"
         }
+      },
+      {
+        "name": "Red Dead Redemption",
+        "fa": "رد دد ریدمپشن",
+        "aliases": [
+          "RDR1",
+          "رد دد ریدمپشن ۱"
+        ],
+        "albums": {
+          "ost-419-red-dead-redemption-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Red Dead Redemption: Undead Nightmare",
+        "fa": "رد دد ریدمپشن: کابوس مردگان",
+        "aliases": [
+          "Undead Nightmare",
+          "کابوس مردگان"
+        ],
+        "albums": {
+          "ost-420-red-dead-redemption-undead-nightmare-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
@@ -3839,6 +3883,17 @@
         ],
         "albums": {
           "ost-365-dead-space-original-video-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Halo 3: ODST",
+        "fa": "هیلو ۳: اودست",
+        "aliases": [
+          "Halo ODST",
+          "هیلو اودست"
+        ],
+        "albums": {
+          "ost-423-halo-3-odst-original-soundtrack": "Soundtrack"
         }
       }
     ]
