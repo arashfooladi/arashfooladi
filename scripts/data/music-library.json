@@ -1112,6 +1112,19 @@
         "albums": {
           "ost-125-s-t-a-l-k-e-r-call-of-pripyat-ost": "Soundtrack"
         }
+      },
+      {
+        "name": "Danganronpa 2: Goodbye Despair",
+        "fa": "دانگانرونپا ۲",
+        "aliases": [
+          "Danganronpa 2: Goodbye Despair",
+          "دانگانرونپا ۲",
+          "Danganronpa 2",
+          "Danganronpa 2 Goodbye Despair"
+        ],
+        "albums": {
+          "ost-227-danganronpa-2-goodbye-despair-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
@@ -1148,7 +1161,8 @@
         "albums": {
           "ost-26-cyberpunk-2077-original-score-ep": "Original Score EP",
           "ost-26-cyberpunk-2077-complete-radio-collection": "Complete Radio Collection",
-          "ost-26-cyberpunk-2077": "Gamerip"
+          "ost-26-cyberpunk-2077": "Gamerip",
+          "ost-226-cyberpunk-2077-original-game-score": "Game Score"
         }
       },
       {
@@ -1809,6 +1823,30 @@
         ],
         "albums": {
           "ost-225-mass-effect-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Pokémon Diamond and Pearl",
+        "fa": "پوکمون دایموند و پرل",
+        "aliases": [
+          "Pokémon Diamond and Pearl",
+          "پوکمون دایموند و پرل",
+          "Pokemon DP"
+        ],
+        "albums": {
+          "ost-228-nintendo-ds-pok-mon-diamond-pearl-super-music-collection": "Nintendo DS Pokémon Diamond"
+        }
+      },
+      {
+        "name": "Pokémon Black and White",
+        "fa": "پوکمون بلک و وایت",
+        "aliases": [
+          "Pokémon Black and White",
+          "پوکمون بلک و وایت",
+          "Pokemon BW"
+        ],
+        "albums": {
+          "ost-229-pok-mon-black-white-super-music-collection": "Pokémon Black・White Super Music"
         }
       }
     ]
