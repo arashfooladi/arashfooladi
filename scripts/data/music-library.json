@@ -1677,6 +1677,31 @@
         "albums": {
           "ost-266-paper-mario-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Ace Combat 7: Skies Unknown",
+        "fa": "ایس کمبت ۷",
+        "aliases": [
+          "Ace Combat 7: Skies Unknown",
+          "ایس کمبت ۷",
+          "AC7",
+          "Ace Combat 7 Skies Unknown"
+        ],
+        "albums": {
+          "ost-301-ace-combat-7-skies-unknown-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Super Mario 3D World",
+        "fa": "سوپر ماریو ۳دی ورلد",
+        "aliases": [
+          "Super Mario 3D World",
+          "سوپر ماریو ۳دی ورلد",
+          "Mario 3D World"
+        ],
+        "albums": {
+          "ost-302-super-mario-3d-world-original-sound-track": "SOUND TRACK"
+        }
       }
     ]
   },
@@ -3306,6 +3331,43 @@
         ],
         "albums": {
           "ost-298-the-king-of-fighters-98": "Soundtrack"
+        }
+      },
+      {
+        "name": "Guilty Gear Xrd -SIGN-",
+        "fa": "گیلتی گیر ایکس‌آردی",
+        "aliases": [
+          "Guilty Gear Xrd -SIGN-",
+          "گیلتی گیر ایکس‌آردی",
+          "GG Xrd Sign",
+          "Guilty Gear Xrd SIGN"
+        ],
+        "albums": {
+          "ost-299-guilty-gear-xrd-sign-original-sound-track": "SOUND TRACK"
+        }
+      },
+      {
+        "name": "Soulcalibur II",
+        "fa": "سول‌کالیبر ۲",
+        "aliases": [
+          "Soulcalibur II",
+          "سول‌کالیبر ۲",
+          "Soul Calibur 2"
+        ],
+        "albums": {
+          "ost-300-soulcalibur-ii-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Mario Kart 8",
+        "fa": "ماریو کارت ۸",
+        "aliases": [
+          "Mario Kart 8",
+          "ماریو کارت ۸",
+          "MK8"
+        ],
+        "albums": {
+          "ost-303-mario-kart-8-original-sound-track": "SOUND TRACK"
         }
       }
     ]
