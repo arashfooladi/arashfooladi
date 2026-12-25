@@ -3410,6 +3410,39 @@
         "albums": {
           "ost-443-dragon-age-inquisition": "Soundtrack"
         }
+      },
+      {
+        "name": "Mass Effect: Andromeda",
+        "fa": "مس افکت: آندرومدا",
+        "aliases": [
+          "ME Andromeda",
+          "مس افکت آندرومدا"
+        ],
+        "albums": {
+          "ost-444-mass-effect-andromeda-original-score": "Soundtrack"
+        }
+      },
+      {
+        "name": "Divinity: Original Sin 2",
+        "fa": "دیویینیتی: گناه اصلی ۲",
+        "aliases": [
+          "DOS2",
+          "دیویینیتی ۲"
+        ],
+        "albums": {
+          "ost-445-divinity-original-sin-2-official-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Pillars of Eternity",
+        "fa": "ستون‌های ابدیت",
+        "aliases": [
+          "PoE",
+          "ستون های ابدیت"
+        ],
+        "albums": {
+          "ost-446-pillars-of-eternity-official-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
