@@ -3443,6 +3443,61 @@
         "albums": {
           "ost-446-pillars-of-eternity-official-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "The Witcher 2: Assassins of Kings",
+        "fa": "ویچر ۲",
+        "aliases": [
+          "Witcher 2",
+          "ویچر ۲"
+        ],
+        "albums": {
+          "ost-447-the-witcher-2-assassins-of-kings-official-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Thronebreaker: The Witcher Tales",
+        "fa": "ترون‌بریکر: قصه‌های ویچر",
+        "aliases": [
+          "Thronebreaker",
+          "ترون بریکر"
+        ],
+        "albums": {
+          "ost-448-thronebreaker-the-witcher-tales-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Fallout 76",
+        "fa": "فال‌اوت ۷۶",
+        "aliases": [
+          "Fallout 76",
+          "فال اوت ۷۶"
+        ],
+        "albums": {
+          "ost-449-fallout-76-original-game-score": "Soundtrack"
+        }
+      },
+      {
+        "name": "The Outer Worlds",
+        "fa": "د اُتر ورلدز",
+        "aliases": [
+          "Outer Worlds",
+          "د اتر ورلدز"
+        ],
+        "albums": {
+          "ost-450-the-outer-worlds-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Borderlands 2",
+        "fa": "بوردرلندز ۲",
+        "aliases": [
+          "Borderlands 2",
+          "بوردرلندز ۲"
+        ],
+        "albums": {
+          "ost-451-borderlands-2-campaign-add-on-tiny-tina-s-assault-on-dragon-keep-original-soundtrack": "Tiny Tina DLC"
+        }
       }
     ]
   },
