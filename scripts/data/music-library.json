@@ -896,12 +896,17 @@
         "name": "Warcraft III",
         "fa": "وارکرفت ۳",
         "aliases": [
-          "وارکرافت"
+          "وارکرافت",
+          "Warcraft 3",
+          "وارکرفت ۳",
+          "Warcraft III EP"
         ],
         "albums": {
           "ost-10-warcraft-iii-reign-of-chaos-soundtrack": "Reign of Chaos · Soundtrack",
           "ost-10-warcraft-iii-reign-of-chaos": "Reign of Chaos · Gamerip",
-          "ost-10-warcraft-iii-the-frozen-throne-soundtrack-ep": "The Frozen Throne EP"
+          "ost-10-warcraft-iii-the-frozen-throne-soundtrack-ep": "The Frozen Throne EP",
+          "ost-410-warcraft-iii-unreleased-soundtrack": "Unreleased",
+          "ost-411-warcraft-iii-reign-of-chaos-soundtrack-ep": "Reign of Chaos EP"
         }
       },
       {
@@ -1403,6 +1408,28 @@
         ],
         "albums": {
           "ost-408-tropico-6-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Oxygen Not Included",
+        "fa": "اکسیژن نات اینکلودد",
+        "aliases": [
+          "ONI",
+          "اکسیژن نات اینکلودد"
+        ],
+        "albums": {
+          "ost-409-oxygen-not-included-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Loop Hero",
+        "fa": "لوپ هیرو",
+        "aliases": [
+          "Loop Hero OST",
+          "لوپ هیرو"
+        ],
+        "albums": {
+          "ost-412-loop-hero-official-soundtrack": "Soundtrack"
         }
       }
     ]
@@ -2326,6 +2353,17 @@
         ],
         "albums": {
           "ost-360-bayonetta-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Batman: Arkham City",
+        "fa": "بتمن: آرکام سیتی",
+        "aliases": [
+          "Arkham City",
+          "بتمن آرکام سیتی"
+        ],
+        "albums": {
+          "ost-413-batman-arkham-city-original-video-game-score": "Video Game Score"
         }
       }
     ]
