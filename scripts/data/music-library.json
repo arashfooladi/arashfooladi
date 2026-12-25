@@ -3895,6 +3895,61 @@
         "albums": {
           "ost-423-halo-3-odst-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Halo 5: Guardians",
+        "fa": "هیلو ۵: گاردینز",
+        "aliases": [
+          "Halo 5",
+          "هیلو ۵"
+        ],
+        "albums": {
+          "ost-424-halo-5-guardians-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Gears of War",
+        "fa": "گیرز آو وار",
+        "aliases": [
+          "Gears 1",
+          "گیرز آو وار"
+        ],
+        "albums": {
+          "ost-425-gears-of-war-the-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Gears of War 2",
+        "fa": "گیرز آو وار ۲",
+        "aliases": [
+          "Gears 2",
+          "گیرز ۲"
+        ],
+        "albums": {
+          "ost-426-gears-of-war-2-the-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Gears of War 3",
+        "fa": "گیرز آو وار ۳",
+        "aliases": [
+          "Gears 3",
+          "گیرز ۳"
+        ],
+        "albums": {
+          "ost-427-gears-of-war-3-the-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Gears of War 4",
+        "fa": "گیرز آو وار ۴",
+        "aliases": [
+          "Gears 4",
+          "گیرز ۴"
+        ],
+        "albums": {
+          "ost-428-gears-of-war-4-the-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
