@@ -1731,6 +1731,21 @@
         "albums": {
           "ost-309-the-legend-of-zelda-twilight-princess-hd-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Ace Combat 5: The Unsung War",
+        "fa": "ایس کمبت ۵: جنگ ناخوانده",
+        "aliases": [
+          "Ace Combat 5: The Unsung War",
+          "ایس کمبت ۵: جنگ ناخوانده",
+          "AC5",
+          "Ace Combat 5 Unsung War",
+          "Ace Combat Squadron Leader",
+          "Ace Combat 5 The Unsung War"
+        ],
+        "albums": {
+          "ost-318-ace-combat-5-the-unsung-war-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
@@ -1757,7 +1772,8 @@
         ],
         "albums": {
           "ost-24-the-witcher-3-wild-hunt": "Wild Hunt · 2015",
-          "ost-24-the-witcher-3-wild-hunt-soundtrack": "Wild Hunt · 2017"
+          "ost-24-the-witcher-3-wild-hunt-soundtrack": "Wild Hunt · 2017",
+          "ost-314-the-witcher-3-wild-hunt-soundtrack": "Soundtrack · 35 tracks"
         }
       },
       {
@@ -1851,7 +1867,8 @@
           "فال اوت ۴"
         ],
         "albums": {
-          "ost-130-fallout-4-deluxe-vinyl-soundtrack": "Deluxe Vinyl"
+          "ost-130-fallout-4-deluxe-vinyl-soundtrack": "Deluxe Vinyl",
+          "ost-316-fallout-4-original-game-soundtrack": "Soundtrack"
         }
       },
       {
@@ -2050,7 +2067,8 @@
           "سکیرو"
         ],
         "albums": {
-          "ost-148-sekiro-shadows-die-twice-original-soundtrack": "Soundtrack"
+          "ost-148-sekiro-shadows-die-twice-original-soundtrack": "Soundtrack",
+          "ost-315-sekiro-shadows-die-twice-digital-soundtrack": "DIGITAL"
         }
       },
       {
@@ -2072,7 +2090,8 @@
           "هورایزن"
         ],
         "albums": {
-          "ost-150-horizon-zero-dawn-original-soundtrack": "Soundtrack"
+          "ost-150-horizon-zero-dawn-original-soundtrack": "Soundtrack",
+          "ost-317-horizon-zero-dawn-original-soundtrack": "Soundtrack · 80 tracks"
         }
       },
       {
