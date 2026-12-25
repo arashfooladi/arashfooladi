@@ -1273,7 +1273,8 @@
           "سایلنت هیل ۳"
         ],
         "albums": {
-          "ost-118-silent-hill-3-original-soundtrack-limited-edition": "Limited Edition"
+          "ost-118-silent-hill-3-original-soundtrack-limited-edition": "Limited Edition",
+          "ost-319-silent-hill-3-original-soundtracks": "SOUNDTRACKS"
         }
       },
       {
@@ -2542,6 +2543,32 @@
         "albums": {
           "ost-311-kingdom-hearts-birth-by-sleep-358-2-days-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Super Mario RPG",
+        "fa": "سوپر ماریو آر‌پی‌جی",
+        "aliases": [
+          "Super Mario RPG",
+          "سوپر ماریو آر‌پی‌جی",
+          "Legend of the Seven Stars"
+        ],
+        "albums": {
+          "ost-322-super-mario-rpg-original-sound-version": "Sound Version"
+        }
+      },
+      {
+        "name": "Fire Emblem: Radiant Dawn",
+        "fa": "فایر امبلم: سپیده‌دم درخشان",
+        "aliases": [
+          "Fire Emblem: Radiant Dawn",
+          "فایر امبلم: سپیده‌دم درخشان",
+          "FE Radiant Dawn",
+          "Fire Emblem Akatsuki no Megami",
+          "Fire Emblem Radiant Dawn"
+        ],
+        "albums": {
+          "ost-323-fire-emblem-radiant-dawn-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
@@ -3143,7 +3170,8 @@
           "گیلتی گیر"
         ],
         "albums": {
-          "ost-186-guilty-gear-strive-original-sound-track-vol-1": "SOUND TRACK VOL.1"
+          "ost-186-guilty-gear-strive-original-sound-track-vol-1": "SOUND TRACK VOL.1",
+          "ost-320-guilty-gear-strive-digital-soundtrack": "DIGITAL"
         }
       },
       {
@@ -3498,6 +3526,18 @@
         ],
         "albums": {
           "ost-305-splatoon-original-soundtrack-splatune": "Splatune"
+        }
+      },
+      {
+        "name": "Streets of Rage 4",
+        "fa": "خیابان‌های خشم ۴",
+        "aliases": [
+          "Streets of Rage 4",
+          "خیابان‌های خشم ۴",
+          "Bare Knuckle 4"
+        ],
+        "albums": {
+          "ost-321-streets-of-rage-4-original-soundtrack": "Soundtrack"
         }
       }
     ]
