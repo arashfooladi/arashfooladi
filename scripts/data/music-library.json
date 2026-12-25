@@ -1936,6 +1936,51 @@
           "ost-179-rocket-league-official-game-soundtrack": "Soundtrack",
           "ost-180-rocket-league-official-game-soundtrack-vol-2": "Official Game Soundtrack Vol. 2"
         }
+      },
+      {
+        "name": "Rocket League Classics",
+        "fa": "راکت لیگ کلاسیک",
+        "aliases": [
+          "RL Classics",
+          "Rocket League Classics"
+        ],
+        "albums": {
+          "ost-181-rocket-league-classics": "Soundtrack"
+        }
+      },
+      {
+        "name": "Tekken 7",
+        "fa": "تکن ۷",
+        "aliases": [
+          "Tekken 7 OST",
+          "تکن ۷"
+        ],
+        "albums": {
+          "ost-182-tekken-7-official-game-soundtrack": "Soundtrack",
+          "ost-183-tekken-7-original-soundtrack-vol-2": "Original Soundtrack Vol. 2"
+        }
+      },
+      {
+        "name": "Mortal Kombat 11",
+        "fa": "مورتال کامبت ۱۱",
+        "aliases": [
+          "MK11",
+          "مورتال کامبت ۱۱"
+        ],
+        "albums": {
+          "ost-184-mortal-kombat-11-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Mortal Kombat 11: Aftermath",
+        "fa": "مورتال کامبت ۱۱: افترمث",
+        "aliases": [
+          "MK11 Aftermath",
+          "مورتال کامبت افترمث"
+        ],
+        "albums": {
+          "ost-185-mortal-kombat-11-aftermath-official-soundtrack": "Soundtrack"
+        }
       }
     ]
   }
