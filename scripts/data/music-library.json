@@ -4005,6 +4005,61 @@
         "albums": {
           "ost-433-wolfenstein-the-old-blood-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Titanfall 2",
+        "fa": "تایتان‌فال ۲",
+        "aliases": [
+          "Titanfall 2",
+          "تایتان فال ۲"
+        ],
+        "albums": {
+          "ost-434-titanfall-2": "Soundtrack"
+        }
+      },
+      {
+        "name": "Star Wars Battlefront",
+        "fa": "استار وارز بتلفرانت",
+        "aliases": [
+          "SW Battlefront",
+          "بتلفرانت"
+        ],
+        "albums": {
+          "ost-435-star-wars-battlefront": "Soundtrack"
+        }
+      },
+      {
+        "name": "Star Wars Battlefront II",
+        "fa": "استار وارز بتلفرانت ۲",
+        "aliases": [
+          "SW Battlefront 2",
+          "بتلفرانت ۲"
+        ],
+        "albums": {
+          "ost-436-star-wars-battlefront-ii": "Soundtrack"
+        }
+      },
+      {
+        "name": "Star Wars: Squadrons",
+        "fa": "استار وارز: اسکادران‌ها",
+        "aliases": [
+          "Star Wars Squadrons",
+          "اسکادران"
+        ],
+        "albums": {
+          "ost-437-star-wars-squadrons-original-video-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Battlefield V",
+        "fa": "بتلفیلد ۵",
+        "aliases": [
+          "BFV",
+          "بتلفیلد ۵"
+        ],
+        "albums": {
+          "ost-438-battlefield-v-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
