@@ -1844,6 +1844,45 @@
         "albums": {
           "ost-346-danganronpa-v3-killing-harmony-o-s-t-black": "O.S.T. BLACK"
         }
+      },
+      {
+        "name": "Life is Strange",
+        "fa": "لایف ایز استرنج",
+        "aliases": [
+          "Life is Strange",
+          "لایف ایز استرنج",
+          "LiS",
+          "Life Is Strange"
+        ],
+        "albums": {
+          "ost-349-life-is-strange-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Rayman Origins",
+        "fa": "ریمن اوریجینز",
+        "aliases": [
+          "Rayman Origins",
+          "ریمن اوریجینز",
+          "Rayman Origins OST"
+        ],
+        "albums": {
+          "ost-350-rayman-origins-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Bloodstained: Ritual of the Night",
+        "fa": "بلادستین: آیین شب",
+        "aliases": [
+          "Bloodstained: Ritual of the Night",
+          "بلادستین: آیین شب",
+          "Bloodstained",
+          "Ritual of the Night",
+          "Bloodstained Ritual of the Night"
+        ],
+        "albums": {
+          "ost-351-bloodstained-ritual-of-the-night-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
@@ -3840,6 +3879,30 @@
         ],
         "albums": {
           "ost-341-final-fight-original-sound-collection": "Sound Collection"
+        }
+      },
+      {
+        "name": "Gran Turismo 2",
+        "fa": "گرن توریسمو ۲",
+        "aliases": [
+          "Gran Turismo 2",
+          "گرن توریسمو ۲",
+          "GT2"
+        ],
+        "albums": {
+          "ost-352-gran-turismo-2-original-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Tekken 6",
+        "fa": "تیکن ۶",
+        "aliases": [
+          "Tekken 6",
+          "تیکن ۶",
+          "Tekken 6 OST"
+        ],
+        "albums": {
+          "ost-353-tekken-6-soundtrack": "Soundtrack"
         }
       }
     ]
