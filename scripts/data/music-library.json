@@ -2793,6 +2793,57 @@
         "albums": {
           "ost-175-battlefield-1942-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Call of Duty: Black Ops",
+        "fa": "ندای وظیفه بلک اپس",
+        "aliases": [
+          "Call of Duty: Black Ops",
+          "ندای وظیفه بلک اپس",
+          "CoD Black Ops",
+          "Call of Duty Black Ops"
+        ],
+        "albums": {
+          "ost-280-call-of-duty-black-ops": "Soundtrack"
+        }
+      },
+      {
+        "name": "Call of Duty: Black Ops II",
+        "fa": "ندای وظیفه بلک اپس ۲",
+        "aliases": [
+          "Call of Duty: Black Ops II",
+          "ندای وظیفه بلک اپس ۲",
+          "CoD Black Ops 2",
+          "Call of Duty Black Ops II"
+        ],
+        "albums": {
+          "ost-281-call-of-duty-black-ops-ii-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Call of Duty: Modern Warfare",
+        "fa": "ندای وظیفه مدرن وارفر ۲۰۱۹",
+        "aliases": [
+          "Call of Duty: Modern Warfare",
+          "ندای وظیفه مدرن وارفر ۲۰۱۹",
+          "CoD MW 2019",
+          "Call of Duty Modern Warfare"
+        ],
+        "albums": {
+          "ost-282-call-of-duty-modern-warfare-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Battlefield 4",
+        "fa": "بتلفیلد ۴",
+        "aliases": [
+          "Battlefield 4",
+          "بتلفیلد ۴",
+          "BF4"
+        ],
+        "albums": {
+          "ost-283-battlefield-4-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
@@ -3058,6 +3109,18 @@
         ],
         "albums": {
           "ost-278-scott-pilgrim-vs-the-world-the-game-original-videogame-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Katamari Damacy",
+        "fa": "کاتاماری داماسی",
+        "aliases": [
+          "Katamari Damacy",
+          "کاتاماری داماسی",
+          "Katamari Fortissimo Damacy"
+        ],
+        "albums": {
+          "ost-279-katamari-damacy-soundtrack-katamari-fortissimo-damacy": "\"Katamari Fortissimo Damacy\""
         }
       }
     ]
