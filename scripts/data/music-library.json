@@ -1453,6 +1453,65 @@
         "albums": {
           "ost-150-horizon-zero-dawn-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Persona 5 Royal",
+        "fa": "پرسونا ۵ رویال",
+        "aliases": [
+          "P5R",
+          "Persona5 Royal",
+          "پرسونا ۵ رویال"
+        ],
+        "albums": {
+          "ost-196-persona5-the-royal-straight-flush-edition-original-soundtrack": "PERSONA5 THE ROYAL STRAIGHT"
+        }
+      },
+      {
+        "name": "Persona 4 Golden",
+        "fa": "پرسونا ۴ گلدن",
+        "aliases": [
+          "P4G",
+          "Persona4 Golden",
+          "پرسونا ۴ گلدن"
+        ],
+        "albums": {
+          "ost-197-persona4-the-golden-original-soundtrack": "Persona4 The GOLDEN"
+        }
+      },
+      {
+        "name": "Persona 3",
+        "fa": "پرسونا ۳",
+        "aliases": [
+          "P3",
+          "Persona3",
+          "پرسونا ۳"
+        ],
+        "albums": {
+          "ost-198-persona3-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Persona 5 Strikers",
+        "fa": "پرسونا ۵ استرایکرز",
+        "aliases": [
+          "P5S",
+          "Persona 5 Strikers",
+          "پرسونا ۵ استرایکرز"
+        ],
+        "albums": {
+          "ost-199-persona-5-strikers-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Xenoblade Chronicles",
+        "fa": "زنوبلد کرونیکلز",
+        "aliases": [
+          "Xenoblade 1",
+          "زنوبلد کرونیکلز"
+        ],
+        "albums": {
+          "ost-200-xenoblade-chronicles-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
