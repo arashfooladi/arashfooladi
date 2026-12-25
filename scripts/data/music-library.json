@@ -10,7 +10,8 @@
         ],
         "albums": {
           "ost-29-hollow-knight": "Hollow Knight",
-          "ost-29-hollow-knight-silksong": "Silksong"
+          "ost-29-hollow-knight-silksong": "Silksong",
+          "ost-277-hollow-knight-gods-nightmares": "Gods & Nightmares"
         }
       },
       {
@@ -450,6 +451,43 @@
         ],
         "albums": {
           "ost-273-bug-fables-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "LISA: The Painful",
+        "fa": "لیزا",
+        "aliases": [
+          "LISA: The Painful",
+          "لیزا",
+          "LISA OST",
+          "LISA The Painful"
+        ],
+        "albums": {
+          "ost-274-lisa-soundtrack": "LISA"
+        }
+      },
+      {
+        "name": "Sayonara Wild Hearts",
+        "fa": "خداحافظ قلب‌های وحشی",
+        "aliases": [
+          "Sayonara Wild Hearts",
+          "خداحافظ قلب‌های وحشی",
+          "Sayonara Wild Hearts OST"
+        ],
+        "albums": {
+          "ost-275-sayonara-wild-hearts": "Soundtrack"
+        }
+      },
+      {
+        "name": "Don't Starve",
+        "fa": "گرسنه نمان",
+        "aliases": [
+          "Don't Starve",
+          "گرسنه نمان",
+          "Dont Starve"
+        ],
+        "albums": {
+          "ost-276-don-t-starve-soundtrack": "Soundtrack"
         }
       }
     ]
@@ -3007,6 +3045,19 @@
         ],
         "albums": {
           "ost-195-the-sims-4": "Soundtrack"
+        }
+      },
+      {
+        "name": "Scott Pilgrim vs. the World: The Game",
+        "fa": "اسکات پیلگریم",
+        "aliases": [
+          "Scott Pilgrim vs. the World: The Game",
+          "اسکات پیلگریم",
+          "Scott Pilgrim",
+          "Scott Pilgrim vs the World The Game"
+        ],
+        "albums": {
+          "ost-278-scott-pilgrim-vs-the-world-the-game-original-videogame-soundtrack": "Soundtrack"
         }
       }
     ]
