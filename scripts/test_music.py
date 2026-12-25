@@ -58,7 +58,7 @@ def run(api):
             assert 0 < rows.count() < total
             page.select_option('#category', '')
             for query, n in [('half life', 3), ('هف لایف', 3), ('risk of rain ۲', 1),
-                             ('Minecraft', 2), ('ماینکرفت', 2), ('zzzxxxx', 0), ('', total)]:
+                             ('Minecraft', 3), ('ماینکرفت', 3), ('zzzxxxx', 0), ('', total)]:
                 field.fill(query)
                 assert rows.count() == n, query
             field.fill('Sweden')

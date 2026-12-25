@@ -1883,6 +1883,18 @@
         "albums": {
           "ost-351-bloodstained-ritual-of-the-night-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Bayonetta",
+        "fa": "بایونتا",
+        "aliases": [
+          "Bayonetta",
+          "بایونتا",
+          "Bayonetta 1"
+        ],
+        "albums": {
+          "ost-360-bayonetta-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
@@ -2803,6 +2815,18 @@
         ],
         "albums": {
           "ost-355-pok-mon-omega-ruby-alpha-sapphire-super-music-complete": "Pokémon Omega Ruby &"
+        }
+      },
+      {
+        "name": "Minecraft Dungeons",
+        "fa": "ماینکرفت دانجنز",
+        "aliases": [
+          "Minecraft Dungeons",
+          "ماینکرفت دانجنز",
+          "Minecraft Dungeons OST"
+        ],
+        "albums": {
+          "ost-361-minecraft-dungeons": "Soundtrack"
         }
       }
     ]
@@ -3978,6 +4002,29 @@
         ],
         "albums": {
           "ost-359-persona5-sounds-of-rebellion": "SOUNDS OF REBELLION"
+        }
+      },
+      {
+        "name": "Crash Bandicoot 2: Cortex Strikes Back",
+        "fa": "کرش بندیکوت ۲: انتقام کورتکس",
+        "aliases": [
+          "Crash 2",
+          "Crash Bandicoot 2",
+          "کرش"
+        ],
+        "albums": {
+          "ost-362-crash-bandicoot-2-cortex-strikes-back": "Soundtrack"
+        }
+      },
+      {
+        "name": "Spyro: Enter the Dragonfly",
+        "fa": "اسپایرو: ورود سنجاقک",
+        "aliases": [
+          "Spyro Enter the Dragonfly",
+          "اسپایرو ۴"
+        ],
+        "albums": {
+          "ost-363-spyro-enter-the-dragonfly-master-disc-soundtrack": "Soundtrack"
         }
       }
     ]
