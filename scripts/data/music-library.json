@@ -1512,6 +1512,63 @@
         "albums": {
           "ost-200-xenoblade-chronicles-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Xenoblade Chronicles X",
+        "fa": "زنوبلد کرونیکلز ایکس",
+        "aliases": [
+          "Xenoblade X",
+          "زنوبلد کرونیکلز ایکس"
+        ],
+        "albums": {
+          "ost-201-xenoblade-chronicles-x-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Octopath Traveler",
+        "fa": "اکتوپاث تراولر",
+        "aliases": [
+          "Octopath Traveler OST",
+          "اکتوپاث تراولر"
+        ],
+        "albums": {
+          "ost-202-octopath-traveler-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Monster Hunter: World",
+        "fa": "مانستر هانتر ورلد",
+        "aliases": [
+          "MHW",
+          "مانستر هانتر ورلد",
+          "Monster Hunter World"
+        ],
+        "albums": {
+          "ost-203-monster-hunter-world-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Monster Hunter World: Iceborne",
+        "fa": "مانستر هانتر ورلد آیس‌بورن",
+        "aliases": [
+          "MHW Iceborne",
+          "مانستر هانتر ورلد آیس‌بورن",
+          "Monster Hunter World Iceborne"
+        ],
+        "albums": {
+          "ost-204-monster-hunter-world-iceborne-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Monster Hunter 3 (tri)",
+        "fa": "مانستر هانتر ۳",
+        "aliases": [
+          "Monster Hunter Tri",
+          "مانستر هانتر ۳"
+        ],
+        "albums": {
+          "ost-205-monster-hunter-3-tri-original-soundtrack": "MONSTER HUNTER 3"
+        }
       }
     ]
   },
