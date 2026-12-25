@@ -2038,6 +2038,55 @@
         "albums": {
           "ost-190-super-mario-galaxy-2-original-sound-track": "SOUND TRACK"
         }
+      },
+      {
+        "name": "The Legend of Zelda: Breath of the Wild",
+        "fa": "افسانه زلدا: نفس وحش",
+        "aliases": [
+          "Zelda BOTW",
+          "BOTW",
+          "زلدا"
+        ],
+        "albums": {
+          "ost-191-the-legend-of-zelda-breath-of-the-wild-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Animal Crossing: New Horizons",
+        "fa": "انیمال کراسینگ: افق‌های نو",
+        "aliases": [
+          "ACNH",
+          "Animal Crossing",
+          "انیمال کراسینگ",
+          "انیمال کراسینگ ۲",
+          "انیمال کراسینگ: افق‌های نو"
+        ],
+        "albums": {
+          "ost-193-animal-crossing-new-horizons-original-soundtrack-2": "Soundtrack 2",
+          "ost-192-animal-crossing-new-horizons": "Soundtrack"
+        }
+      },
+      {
+        "name": "The Sims",
+        "fa": "سیمز",
+        "aliases": [
+          "Sims 1",
+          "سیمز ۱"
+        ],
+        "albums": {
+          "ost-194-the-sims": "Soundtrack"
+        }
+      },
+      {
+        "name": "The Sims 4",
+        "fa": "سیمز ۴",
+        "aliases": [
+          "Sims 4",
+          "سیمز ۴"
+        ],
+        "albums": {
+          "ost-195-the-sims-4": "Soundtrack"
+        }
       }
     ]
   }
