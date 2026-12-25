@@ -3183,6 +3183,67 @@
         "albums": {
           "ost-288-gran-turismo-4-original-game-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "R4: Ridge Racer Type 4",
+        "fa": "آر۴ ریج ریسر",
+        "aliases": [
+          "R4: Ridge Racer Type 4",
+          "آر۴ ریج ریسر",
+          "Ridge Racer Type 4",
+          "R4 Ridge Racer Type 4"
+        ],
+        "albums": {
+          "ost-289-r4-ridge-racer-type-4-direct-audio": "/ DIRECT AUDIO"
+        }
+      },
+      {
+        "name": "Jet Set Radio",
+        "fa": "جت ست رادیو",
+        "aliases": [
+          "Jet Set Radio",
+          "جت ست رادیو",
+          "Jet Grind Radio"
+        ],
+        "albums": {
+          "ost-290-jet-set-radio-original-sound-tracks": "SOUND TRACKS"
+        }
+      },
+      {
+        "name": "Tekken 3",
+        "fa": "تیکن ۳",
+        "aliases": [
+          "Tekken 3",
+          "تیکن ۳",
+          "Tekken 3 OST"
+        ],
+        "albums": {
+          "ost-291-tekken-3-playstation-soundtrack-002": "PlayStation 002"
+        }
+      },
+      {
+        "name": "Tekken 5",
+        "fa": "تیکن ۵",
+        "aliases": [
+          "Tekken 5",
+          "تیکن ۵",
+          "Tekken 5 Dark Resurrection"
+        ],
+        "albums": {
+          "ost-292-tekken-5-tekken-dark-resurrection-original-soundtrack": "\"TEKKEN DARK RESURRECTION\""
+        }
+      },
+      {
+        "name": "Street Fighter IV",
+        "fa": "استریت فایتر ۴",
+        "aliases": [
+          "Street Fighter IV",
+          "استریت فایتر ۴",
+          "SF4"
+        ],
+        "albums": {
+          "ost-293-street-fighter-iv-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   }
