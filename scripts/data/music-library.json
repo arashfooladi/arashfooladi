@@ -1702,6 +1702,19 @@
         "albums": {
           "ost-302-super-mario-3d-world-original-sound-track": "SOUND TRACK"
         }
+      },
+      {
+        "name": "Ace Combat 04: Shattered Skies",
+        "fa": "ایس کمبت ۰۴",
+        "aliases": [
+          "Ace Combat 04: Shattered Skies",
+          "ایس کمبت ۰۴",
+          "Ace Combat 4",
+          "Ace Combat 04 Shattered Skies"
+        ],
+        "albums": {
+          "ost-306-ace-combat-04-shattered-skies-original-sound-tracks": "SOUND TRACKS"
+        }
       }
     ]
   },
@@ -2436,6 +2449,34 @@
         ],
         "albums": {
           "ost-230-pok-mon-x-pok-mon-y-super-music-collection": "Pokémon X & Pokémon"
+        }
+      },
+      {
+        "name": "Persona 5",
+        "fa": "پرسونا ۵",
+        "aliases": [
+          "Persona 5",
+          "پرسونا ۵",
+          "P5",
+          "Persona5",
+          "Persona 5 Original Soundtrack"
+        ],
+        "albums": {
+          "ost-307-persona5-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Persona 4",
+        "fa": "پرسونا ۴",
+        "aliases": [
+          "Persona 4",
+          "پرسونا ۴",
+          "P4",
+          "Persona4",
+          "Shin Megami Tensei Persona 4"
+        ],
+        "albums": {
+          "ost-308-persona4-original-soundtrack": "Soundtrack"
         }
       }
     ]
@@ -3368,6 +3409,31 @@
         ],
         "albums": {
           "ost-303-mario-kart-8-original-sound-track": "SOUND TRACK"
+        }
+      },
+      {
+        "name": "Crash Bandicoot 4: It's About Time",
+        "fa": "کراش باندیکوت ۴",
+        "aliases": [
+          "Crash Bandicoot 4: It's About Time",
+          "کراش باندیکوت ۴",
+          "Crash 4",
+          "Crash Bandicoot 4 It's About Time"
+        ],
+        "albums": {
+          "ost-304-crash-bandicoot-4-it-s-about-time-official-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Splatoon",
+        "fa": "اسپلاتون",
+        "aliases": [
+          "Splatoon",
+          "اسپلاتون",
+          "Splatune"
+        ],
+        "albums": {
+          "ost-305-splatoon-original-soundtrack-splatune": "Splatune"
         }
       }
     ]
