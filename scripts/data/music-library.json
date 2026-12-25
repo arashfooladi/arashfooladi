@@ -1003,10 +1003,13 @@
         "fa": "عصر امپراتوری‌ها ۳",
         "aliases": [
           "aoe3",
-          "عصر امپراطوری ها ۳"
+          "عصر امپراطوری ها ۳",
+          "aoe3 Asian",
+          "عصر امپراتوری ها ۳"
         ],
         "albums": {
-          "ost-82-age-of-empires-iii-original-soundtrack": "Soundtrack"
+          "ost-82-age-of-empires-iii-original-soundtrack": "Soundtrack",
+          "ost-404-age-of-empires-iii-soundtrack-asian": "Asian Dynasties"
         }
       },
       {
@@ -1355,6 +1358,51 @@
         ],
         "albums": {
           "ost-401-total-war-attila-original-soundtrack-deluxe-edition": "Soundtrack"
+        }
+      },
+      {
+        "name": "Warhammer 40,000: Dawn of War II",
+        "fa": "وارهمر ۴۰ هزار: طلوع جنگ ۲",
+        "aliases": [
+          "Dawn of War 2",
+          "Dawn of War II",
+          "طلوع جنگ ۲"
+        ],
+        "albums": {
+          "ost-405-warhammer-40-000-dawn-of-war-2-soundtrack": "Warhammer 40,000 Dawn of War 2"
+        }
+      },
+      {
+        "name": "Darkest Dungeon",
+        "fa": "دارکست دانجن",
+        "aliases": [
+          "Darkest Dungeon 1",
+          "دارکست دانجن"
+        ],
+        "albums": {
+          "ost-406-darkest-dungeon-original-video-game-soundtrack-deluxe-edition": "Deluxe Edition"
+        }
+      },
+      {
+        "name": "Darkest Dungeon II",
+        "fa": "دارکست دانجن ۲",
+        "aliases": [
+          "Darkest Dungeon 2",
+          "دارکست دانجن ۲"
+        ],
+        "albums": {
+          "ost-407-darkest-dungeon-ii-original-video-game-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Tropico 6",
+        "fa": "تروپیکو ۶",
+        "aliases": [
+          "Tropico 6",
+          "تروپیکو ۶"
+        ],
+        "albums": {
+          "ost-408-tropico-6-original-soundtrack": "Soundtrack"
         }
       }
     ]
