@@ -782,6 +782,70 @@
         "albums": {
           "ost-234-hearts-of-iron-iv-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Frostpunk",
+        "fa": "فراست‌پانک",
+        "aliases": [
+          "Frostpunk",
+          "فراست‌پانک",
+          "Frostpunk 1"
+        ],
+        "albums": {
+          "ost-235-frostpunk-original-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Total War: Rome II",
+        "fa": "توتال وار روم ۲",
+        "aliases": [
+          "Total War: Rome II",
+          "توتال وار روم ۲",
+          "Rome II",
+          "Total War Rome II"
+        ],
+        "albums": {
+          "ost-236-total-war-rome-ii-original-soundtrack-deluxe-edition": "Soundtrack"
+        }
+      },
+      {
+        "name": "Cities: Skylines",
+        "fa": "سیتیز اسکایلاینز",
+        "aliases": [
+          "Cities: Skylines",
+          "سیتیز اسکایلاینز",
+          "Cities Skylines 1",
+          "Cities Skylines"
+        ],
+        "albums": {
+          "ost-237-cities-skylines-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "StarCraft II: Legacy of the Void",
+        "fa": "استارکرفت ۲ میراث تهی",
+        "aliases": [
+          "StarCraft II: Legacy of the Void",
+          "استارکرفت ۲ میراث تهی",
+          "SC2 LotV",
+          "StarCraft II Legacy of the Void"
+        ],
+        "albums": {
+          "ost-238-starcraft-ii-legacy-of-the-void-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Command & Conquer 3: Tiberium Wars",
+        "fa": "فرمان و فتح ۳",
+        "aliases": [
+          "Command & Conquer 3: Tiberium Wars",
+          "فرمان و فتح ۳",
+          "C&C 3",
+          "Command & Conquer 3 Tiberium Wars"
+        ],
+        "albums": {
+          "ost-239-command-conquer-3-tiberium-wars-original-soundtrack": "Soundtrack"
+        }
       }
     ]
   },
