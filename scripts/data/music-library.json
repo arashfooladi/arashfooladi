@@ -1981,6 +1981,63 @@
         "albums": {
           "ost-185-mortal-kombat-11-aftermath-official-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Guilty Gear -Strive-",
+        "fa": "گیلیتی گیر استرایو",
+        "aliases": [
+          "GG Strive",
+          "Guilty Gear Strive",
+          "گیلتی گیر"
+        ],
+        "albums": {
+          "ost-186-guilty-gear-strive-original-sound-track-vol-1": "SOUND TRACK VOL.1"
+        }
+      },
+      {
+        "name": "Guilty Gear -Strive- Season Pass 1",
+        "fa": "گیلیتی گیر استرایو سیزن پس ۱",
+        "aliases": [
+          "GG Strive Season Pass 1",
+          "Guilty Gear SP1"
+        ],
+        "albums": {
+          "ost-187-guilty-gear-strive-season-pass-1-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Street Fighter 25th Anniversary",
+        "fa": "استریت فایتر ۲۵ سالگی",
+        "aliases": [
+          "Street Fighter 25th",
+          "SF25",
+          "استریت فایتر"
+        ],
+        "albums": {
+          "ost-188-street-fighter-25th-anniversary-collector-s-set-limited-edition": "Collector's Set"
+        }
+      },
+      {
+        "name": "Super Mario Odyssey",
+        "fa": "سوپر ماریو اودیسه",
+        "aliases": [
+          "Mario Odyssey",
+          "ماریو اودیسه"
+        ],
+        "albums": {
+          "ost-189-super-mario-odyssey-original-sound-track": "SOUND TRACK"
+        }
+      },
+      {
+        "name": "Super Mario Galaxy 2",
+        "fa": "سوپر ماریو گلکسی ۲",
+        "aliases": [
+          "Mario Galaxy 2",
+          "ماریو گلکسی ۲"
+        ],
+        "albums": {
+          "ost-190-super-mario-galaxy-2-original-sound-track": "SOUND TRACK"
+        }
       }
     ]
   }
