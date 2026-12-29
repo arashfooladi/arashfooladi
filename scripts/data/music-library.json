@@ -2634,6 +2634,38 @@
         "albums": {
           "ost-524-dragon-ball-z3-original-soundtrack": "l soundtrack"
         }
+      },
+      {
+        "name": "The Legend of Zelda",
+        "fa": "افسانه زلدا",
+        "aliases": [
+          "The Legend of Zelda 30th Anniversary Game Music Collection",
+          "Zelda 30th Anniversary Music Collection",
+          "30 Shuunen Kinenban Zelda no Densetsu Game Ongakushuu",
+          "30周年記念盤 ゼルダの伝説 ゲーム音楽集",
+          "افسانه زلدا ۳۰ سالگی",
+          "Zelda 30th Anniversary Concert",
+          "The Legend of Zelda 30th Anniversary Live",
+          "ゼルダの伝説 30周年記念コンサート",
+          "افسانه زلدا کنسرت سی‌امین سالگرد"
+        ],
+        "albums": {
+          "ost-532-the-legend-of-zelda-30th-anniversary-concert": "30th Anniversary Concert"
+        }
+      },
+      {
+        "name": "Castlevania: Portrait of Ruin",
+        "fa": "کسلوانیا: پرترهٔ ویرانی",
+        "aliases": [
+          "Castlevania: Portrait of Ruin",
+          "Castlevania Portrait of Ruin OST",
+          "Akumajo Dracula: Gallery of Labyrinth",
+          "Akumajo-Doracula -Gallery Of Labyrinth- Original Soundtrack",
+          "کسلوانیا پرتره ویرانی"
+        ],
+        "albums": {
+          "ost-534-akumajo-dracula-gallery-of-labyrinth-original-soundtrack": "byrinth Original Soundtrack"
+        }
       }
     ]
   },
@@ -3145,10 +3177,17 @@
         "fa": "شین مگامی تنسی ۴",
         "aliases": [
           "SMT IV",
-          "شین مگامی تنسی ۴"
+          "شین مگامی تنسی ۴",
+          "Shin Megami Tensei IV Apocalypse",
+          "Shin Megami Tensei IV Final",
+          "SMT IV Apocalypse",
+          "SMT4 Apocalypse",
+          "真・女神転生IV FINAL",
+          "شین مگامی تنسی ۴ فاینال"
         ],
         "albums": {
-          "ost-207-shin-megami-tensei-iv-original-soundtrack": "Soundtrack"
+          "ost-207-shin-megami-tensei-iv-original-soundtrack": "Soundtrack",
+          "ost-529-shin-megami-tensei-iv-apocalypse-original-soundtrack": "Apocalypse ORIGINAL SOUNDTRACK"
         }
       },
       {
@@ -5835,6 +5874,34 @@
         ],
         "albums": {
           "ost-528-under-night-in-birth-exe-late-st-original-sound-track": "Original Sound Track"
+        }
+      },
+      {
+        "name": "Metal Slug 5",
+        "fa": "متال اسلاگ ۵",
+        "aliases": [
+          "Metal Slug 5",
+          "Metal Slug V",
+          "Metal Slug 5 Original Sound Track",
+          "メタルスラッグ5",
+          "متال اسلاگ ۵",
+          "متال اسلاگ 5"
+        ],
+        "albums": {
+          "ost-530-metal-slug-5-original-sound-track": "ORIGINAL SOUND TRACK"
+        }
+      },
+      {
+        "name": "DJMAX Respect",
+        "fa": "دی‌جی‌مکس ریسپکت",
+        "aliases": [
+          "DJMAX RESPECT Original Soundtrack",
+          "DJ MAX Respect",
+          "DJMAX Respect OST",
+          "دی‌جی‌مکس ریسپکت"
+        ],
+        "albums": {
+          "ost-533-djmax-respect-original-soundtrack": "Original Soundtrack"
         }
       }
     ]
