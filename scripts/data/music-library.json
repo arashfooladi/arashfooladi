@@ -879,6 +879,20 @@
         "albums": {
           "ost-486-undertale-yellow-ost": "OST"
         }
+      },
+      {
+        "name": "The Henry Stickmin Collection",
+        "fa": "مجموعه هنری استیکمین",
+        "aliases": [
+          "The Henry Stickmin Collection (Soundtrack, Ockeroid Edition)",
+          "The Henry Stickmin Collection OST",
+          "Henry Stickmin soundtrack",
+          "Henry Stickmin OST",
+          "هنری استیکمین ساوندترک"
+        ],
+        "albums": {
+          "ost-491-the-henry-stickmin-collection-soundtrack-ockeroid-edition": "Soundtrack (ockeroid Edition)"
+        }
       }
     ]
   },
@@ -2495,6 +2509,20 @@
         "albums": {
           "ost-480-star-wars-jedi-survivor-original-video-game-soundtrack": "Original Video Game Soundtrack"
         }
+      },
+      {
+        "name": "Assassin's Creed Shadows",
+        "fa": "اساسینز کرید شدوز",
+        "aliases": [
+          "Assassin’s Creed Shadows Original Game Soundtrack",
+          "Assassin’s Creed Shadows OST",
+          "AC Shadows soundtrack",
+          "Assassin’s Creed: Shadows",
+          "اساسینز کرید شدوز ساوندترک"
+        ],
+        "albums": {
+          "ost-489-assassin-s-creed-shadows-original-game-soundtrack": "(Original Game Soundtrack)"
+        }
       }
     ]
   },
@@ -3756,6 +3784,51 @@
         ],
         "albums": {
           "ost-481-hogwarts-legacy-original-video-game-soundtrack": "(Original Video Game Soundtrack)"
+        }
+      },
+      {
+        "name": "Monster Hunter Wilds",
+        "fa": "مانستر هانتر وایلدز",
+        "aliases": [
+          "Monster Hunter Wilds OST",
+          "Monster Hunter Wilds soundtrack",
+          "MH Wilds OST",
+          "MHWs Original Soundtrack",
+          "Monster Hunter: Wilds OST",
+          "مانستر هانتر وایلدز ساوندترک"
+        ],
+        "albums": {
+          "ost-488-monster-hunter-wilds-original-soundtrack": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Kingdom Come: Deliverance II",
+        "fa": "کینگدم کام: دلیورنس ۲",
+        "aliases": [
+          "Kingdom Come Deliverance II OST",
+          "Kingdom Come: Deliverance 2 soundtrack",
+          "KCD II Soundtrack",
+          "KCD2 OST",
+          "Kingdom Come: Deliverance II - Soundtrack Essentials",
+          "کینگدم کام دلیورنس ۲ ساوندترک"
+        ],
+        "albums": {
+          "ost-490-kingdom-come-deliverance-ii-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Pokémon Sun and Moon",
+        "fa": "پوکمون سان و مون",
+        "aliases": [
+          "Pokémon Sun & Pokémon Moon: Super Music Collection",
+          "Pokémon Sun & Moon Super Music Complete",
+          "Pokémon Sun Moon OST",
+          "Pokemon SM soundtrack",
+          "Nintendo 3DS Pokémon Sun and Moon OST",
+          "پوکمون سان و مون ساوندترک"
+        ],
+        "albums": {
+          "ost-492-nintendo-3ds-pok-mon-sun-moon-super-music-complete": "n Sun & Moon Super Music Complete"
         }
       }
     ]
