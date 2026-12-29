@@ -2397,10 +2397,16 @@
           "Danganronpa V3",
           "DRV3",
           "New Danganronpa V3",
-          "Danganronpa V3 Killing Harmony"
+          "Danganronpa V3 Killing Harmony",
+          "NEW DANGANRONPA V3 O.S.T. WHITE",
+          "Danganronpa V3: Killing Harmony Original Soundtrack White",
+          "Danganronpa V3 OST WHITE",
+          "Danganronpa V3 soundtrack",
+          "دانگانرونپا وی ۳ ساوندترک"
         ],
         "albums": {
-          "ost-346-danganronpa-v3-killing-harmony-o-s-t-black": "O.S.T. BLACK"
+          "ost-346-danganronpa-v3-killing-harmony-o-s-t-black": "O.S.T. BLACK",
+          "ost-507-danganronpa-v3-killing-harmony-o-s-t-white": "O.S.T. WHITE"
         }
       },
       {
@@ -3915,6 +3921,20 @@
         "albums": {
           "ost-501-pok-mon-let-s-go-pikachu-let-s-go-eevee-super-music-complete": "er Music Complete"
         }
+      },
+      {
+        "name": "Honkai Impact 3rd",
+        "fa": "هونکای ایمپکت ۳",
+        "aliases": [
+          "Honkai Impact 3rd Onwards Original Soundtrack",
+          "崩坏3-Onwards Original Soundtrack",
+          "Honkai Impact 3rd OST",
+          "Honkai 3 Onwards OST",
+          "هونکای ایمپکت ۳ آنواردز ساوندترک"
+        ],
+        "albums": {
+          "ost-503-honkai-impact-3-onwards-original-soundtrack": "wards Original Soundtrack"
+        }
       }
     ]
   },
@@ -4619,6 +4639,20 @@
         ],
         "albums": {
           "ost-441-call-of-duty-wwii-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Call of Duty: Modern Warfare 3",
+        "fa": "کال آو دیوتی: مدرن وارفر ۳",
+        "aliases": [
+          "Call of Duty: Modern Warfare 3 Original Game Soundtrack",
+          "Call of Duty MW3 OST",
+          "MW3 Soundtrack",
+          "Call of Duty: Modern Warfare 3 soundtrack",
+          "کال آو دیوتی مدرن وارفر ۳ ساوندترک"
+        ],
+        "albums": {
+          "ost-506-call-of-duty-modern-warfare-3-soundtrack": "Soundtrack"
         }
       }
     ]
@@ -5509,6 +5543,34 @@
         ],
         "albums": {
           "ost-500-metal-slug-complete-sound-box": "TE SOUND BOX"
+        }
+      },
+      {
+        "name": "Guilty Gear Xrd -REVELATOR-",
+        "fa": "گیلتی گیر ایکس‌آرد رِوِلِیتِر",
+        "aliases": [
+          "Guilty Gear Xrd Revelator Original Soundtrack",
+          "Guilty Gear Xrd Revelator OST",
+          "Guilty Gear Revelator soundtrack",
+          "GG Xrd REV OST",
+          "گیلتی گیر ایکس‌آرد رِوِلِیتِر ساوندترک"
+        ],
+        "albums": {
+          "ost-504-guilty-gear-xrd-revelator-original-sound-track": "ORIGINAL SOUND TRACK"
+        }
+      },
+      {
+        "name": "Rhythm Heaven Fever",
+        "fa": "ریتم هیون فیور",
+        "aliases": [
+          "Minna no Rhythm Tengoku Complete Music Collection",
+          "Minna no Rhythm Tengoku Zenkyokushuu",
+          "Beat the Beat: Rhythm Paradise OST",
+          "Rhythm Heaven Fever OST",
+          "ریتم هیون فیور ساوندترک"
+        ],
+        "albums": {
+          "ost-505-rhythm-heaven-fever-complete-music-collection": "Complete Music Collection"
         }
       }
     ]
