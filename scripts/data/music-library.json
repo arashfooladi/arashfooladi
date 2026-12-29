@@ -3542,6 +3542,59 @@
         "albums": {
           "ost-465-tyranny-original-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Pokémon Scarlet & Pokémon Violet",
+        "fa": "پوکمون اسکارلت و وایولت",
+        "aliases": [
+          "Pokémon Scarlet and Violet",
+          "Pokémon Scarlet",
+          "Pokémon Violet",
+          "Pokémon SV",
+          "Scarlet & Violet",
+          "Pokémon Scarlet Violet OST",
+          "پوکمون اسکارلت",
+          "پوکمون وایولت"
+        ],
+        "albums": {
+          "ost-466-pok-mon-scarlet-pok-mon-violet-super-music-collection-expanded-complete": "Super Music Collection (Expanded & Complete)"
+        }
+      },
+      {
+        "name": "Kingdom Hearts",
+        "fa": "کینگدم هارتس",
+        "aliases": [
+          "Kingdom Hearts III OST",
+          "Kingdom Hearts 3",
+          "KH3",
+          "KH III",
+          "Kingdom Hearts II.8",
+          "Kingdom Hearts Unchained χ",
+          "Kingdom Hearts Union χ",
+          "KINGDOM HEARTS III Original Soundtrack",
+          "کینگدم هارتس ۳",
+          "کینگدام هارتس ۳",
+          "کینگدم هارتس ۲٫۸",
+          "Kingdom Hearts III, II.8, Unchained χ & Union χ [Cross]"
+        ],
+        "albums": {
+          "ost-467-kingdom-hearts-iii-ii-8-unchained-union-cross-original-soundtrack": "III, II.8, Unchained χ & Union χ Original Soundtrack"
+        }
+      },
+      {
+        "name": "Pokémon Black 2 & White 2",
+        "fa": "پوکمون بلک ۲ و وایت ۲",
+        "aliases": [
+          "Pokémon Black 2",
+          "Pokémon White 2",
+          "Pokémon B2W2",
+          "Pokemon Black 2 White 2 OST",
+          "Black 2 & White 2 Super Music Collection",
+          "پوکمون سیاه ۲ و سفید ۲"
+        ],
+        "albums": {
+          "ost-468-pok-mon-black-2-white-2-super-music-collection": "Super Music Collection"
+        }
       }
     ]
   },
@@ -4911,10 +4964,16 @@
         "aliases": [
           "Splatoon 2",
           "اسپلاتون ۲",
-          "Octotune"
+          "Octotune",
+          "Splatoon 2 OST",
+          "Splatune 2",
+          "Splatoon II",
+          "Splatoon 2 Original Soundtrack",
+          "اسپلاتون دو"
         ],
         "albums": {
-          "ost-356-splatoon-2-original-soundtrack-octotune": "Octotune"
+          "ost-356-splatoon-2-original-soundtrack-octotune": "Octotune",
+          "ost-470-splatoon-2-original-soundtrack-splatune2": "Splatoon 2 ORIGINAL SOUNDTRACK -Splatune2-"
         }
       },
       {
@@ -5067,6 +5126,21 @@
         ],
         "albums": {
           "ost-461-pro-evolution-soccer-2011": "Soundtrack"
+        }
+      },
+      {
+        "name": "Splatoon 3",
+        "fa": "اسپلاتون ۳",
+        "aliases": [
+          "Splatoon 3 OST",
+          "Splatune 3",
+          "Splatoon3",
+          "Splatoon 3 Original Soundtrack",
+          "اسپلاتون ۳",
+          "اسپلاتون سه"
+        ],
+        "albums": {
+          "ost-469-splatoon3-original-soundtrack-splatune3": "Splatoon3 ORIGINAL SOUNDTRACK -Splatune3-"
         }
       }
     ]
