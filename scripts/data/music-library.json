@@ -3887,6 +3887,34 @@
         "albums": {
           "ost-497-persona-q2-new-cinema-labyrinth-original-soundtrack": "ORIGINAL SOUNDTRACK"
         }
+      },
+      {
+        "name": "Pokémon FireRed and LeafGreen",
+        "fa": "پوکمون فایررد و لیف‌گرین",
+        "aliases": [
+          "Pokémon FireRed & Pokémon LeafGreen: Super Music Collection",
+          "GBA Pokémon FireRed & LeafGreen Music Super Complete",
+          "Pokémon FireRed and LeafGreen OST",
+          "Pokémon FRLG soundtrack",
+          "پوکمون فایررد و لیف‌گرین ساوندترک"
+        ],
+        "albums": {
+          "ost-498-pok-mon-firered-pok-mon-leafgreen-super-music-collection": "reen: Super Music Collection"
+        }
+      },
+      {
+        "name": "Pokémon: Let’s Go, Pikachu! and Let’s Go, Eevee!",
+        "fa": "پوکمون لتس گو پیکاچو و لتس گو ایوی",
+        "aliases": [
+          "Nintendo Switch Pokémon: Let’s Go, Pikachu! & Let’s Go, Eevee! Super Music Complete",
+          "Pokémon Let’s Go Pikachu & Eevee OST",
+          "Pokémon Let’s Go soundtrack",
+          "Pokémon Let’s Go music",
+          "پوکمون لتس گو پیکاچو و ایوی ساوندترک"
+        ],
+        "albums": {
+          "ost-501-pok-mon-let-s-go-pikachu-let-s-go-eevee-super-music-complete": "er Music Complete"
+        }
       }
     ]
   },
@@ -5244,10 +5272,16 @@
           "استریت فایتر ۵",
           "SFV",
           "SF5",
-          "Street Fighter 5"
+          "Street Fighter 5",
+          "Street Fighter V Arcade Edition OST",
+          "Street Fighter V AE Original Soundtrack",
+          "SFV Arcade Edition Soundtrack",
+          "Street Fighter V OST Vol. 3",
+          "استریت فایتر ۵ آرکید ادیشن ساوندترک"
         ],
         "albums": {
-          "ost-354-street-fighter-v-original-soundtrack": "Soundtrack"
+          "ost-354-street-fighter-v-original-soundtrack": "Soundtrack",
+          "ost-502-street-fighter-v-arcade-edition-original-soundtrack": "Original Soundtrack"
         }
       },
       {
@@ -5447,6 +5481,34 @@
         ],
         "albums": {
           "ost-496-kirby-star-allies-the-original-soundtrack-limited-edition": "THE ORIGINAL SOUNDTRACK [Limited Edition]"
+        }
+      },
+      {
+        "name": "Kirby: Planet Robobot",
+        "fa": "کربی: سیاره روبوبات",
+        "aliases": [
+          "Hoshi no Kirby Robobo Planet Original Soundtrack",
+          "Kirby Planet Robobot Original Soundtrack",
+          "Kirby Planet Robobot OST",
+          "Kirby Planet Robobot soundtrack",
+          "کربی سیاره روبوبات ساوندترک"
+        ],
+        "albums": {
+          "ost-499-kirby-planet-robobot-original-soundtrack": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Metal Slug series",
+        "fa": "مجموعه متال اسلاگ",
+        "aliases": [
+          "Metal Slug Complete Sound Box",
+          "Metal Slug Series Complete Soundtrack",
+          "Metal Slug 1–6 OST",
+          "METAL SLUG COMPLETE SOUND BOX 8 CD",
+          "مجموعه موسیقی متال اسلاگ"
+        ],
+        "albums": {
+          "ost-500-metal-slug-complete-sound-box": "TE SOUND BOX"
         }
       }
     ]
