@@ -908,6 +908,20 @@
         "albums": {
           "ost-493-library-of-ruina-original-sound-track": "Original Sound Track"
         }
+      },
+      {
+        "name": "Bloodstained: Curse of the Moon",
+        "fa": "بلادستین: نفرین ماه",
+        "aliases": [
+          "Bloodstained Curse of the Moon OST",
+          "Bloodstained: Curse of the Moon soundtrack",
+          "Curse of the Moon Official Soundtrack",
+          "Bloodstained CotM OST",
+          "بلادستین نفرین ماه"
+        ],
+        "albums": {
+          "ost-517-bloodstained-curse-of-the-moon-official-soundtrack": "Official Soundtrack"
+        }
       }
     ]
   },
@@ -2557,6 +2571,20 @@
         ],
         "albums": {
           "ost-494-doors-original-game-soundtrack-vol-1": "(Original Game Soundtrack), Vol. 1"
+        }
+      },
+      {
+        "name": "The Legend of Zelda series",
+        "fa": "افسانه زلدا",
+        "aliases": [
+          "The Legend of Zelda 25th Anniversary Orchestra CD",
+          "Zelda 25th Anniversary Special Orchestra CD",
+          "Zelda 25th Anniversary soundtrack",
+          "Legend of Zelda orchestra CD",
+          "افسانه زلدا ۲۵ سالگی"
+        ],
+        "albums": {
+          "ost-518-the-legend-of-zelda-25th-anniversary-special-orchestra-cd": "niversary Special Orchestra CD"
         }
       }
     ]
@@ -5633,6 +5661,48 @@
         ],
         "albums": {
           "ost-505-rhythm-heaven-fever-complete-music-collection": "Complete Music Collection"
+        }
+      },
+      {
+        "name": "The King of Fighters '97",
+        "fa": "کینگ آو فایترز ۹۷",
+        "aliases": [
+          "The King of Fighters 97 Original Soundtrack",
+          "KOF '97 OST",
+          "KOF 97 soundtrack",
+          "King of Fighters 97 OST",
+          "کینگ آو فایترز ۹۷"
+        ],
+        "albums": {
+          "ost-514-the-king-of-fighters-97": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Street Fighter Alpha 3",
+        "fa": "استریت فایتر آلفا ۳",
+        "aliases": [
+          "Street Fighter ZERO3 Original Soundtrack",
+          "Street Fighter Alpha 3 OST",
+          "Street Fighter Zero 3 soundtrack",
+          "SF Alpha 3 OST",
+          "استریت فایتر آلفا ۳ ساوندترک"
+        ],
+        "albums": {
+          "ost-515-street-fighter-alpha-3-original-soundtrack": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Guilty Gear Xrd REV 2",
+        "fa": "گیلتی گیر ایکس‌آردی رِو ۲",
+        "aliases": [
+          "Guilty Gear Xrd Rev 2 Original Soundtrack",
+          "Guilty Gear Xrd Rev 2 OST",
+          "Guilty Gear Xrd REV2 soundtrack",
+          "Guilty Gear REV 2 OST",
+          "گیلتی گیر ایکس‌آردی رو ۲"
+        ],
+        "albums": {
+          "ost-516-guilty-gear-xrd-rev-2-original-sound-track": "ORIGINAL SOUND TRACK"
         }
       }
     ]
