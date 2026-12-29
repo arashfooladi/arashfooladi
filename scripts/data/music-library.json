@@ -3935,6 +3935,54 @@
         "albums": {
           "ost-503-honkai-impact-3-onwards-original-soundtrack": "wards Original Soundtrack"
         }
+      },
+      {
+        "name": "Fate/Grand Order",
+        "fa": "فیت/گرند اوردر",
+        "aliases": [
+          "Fate/Grand Order Original Soundtrack Ⅰ",
+          "FGO Original Soundtrack I",
+          "Fate Grand Order OST 1",
+          "FGO OST I",
+          "فیت گرند اوردر ساوندترک ۱",
+          "Fate/Grand Order Original Soundtrack Ⅱ",
+          "FGO Original Soundtrack II",
+          "Fate Grand Order OST 2",
+          "FGO OST II",
+          "فیت گرند اوردر ساوندترک ۲"
+        ],
+        "albums": {
+          "ost-508-fate-grand-order-original-soundtrack-i": "Original Soundtrack I",
+          "ost-509-fate-grand-order-original-soundtrack-ii": "Original Soundtrack II"
+        }
+      },
+      {
+        "name": "Persona 4 Arena Ultimax",
+        "fa": "پرسونا ۴ آرنا آلتیمکس",
+        "aliases": [
+          "Persona4 The ULTIMAX ULTRA SUPLEX HOLD Original Soundtrack",
+          "Persona 4 Arena Ultimax OST",
+          "Persona 4 Ultimax soundtrack",
+          "Persona 4 Arena Ultimax Original Soundtrack",
+          "پرسونا ۴ آرنا آلتیمکس ساوندترک"
+        ],
+        "albums": {
+          "ost-512-persona-4-arena-ultimax-original-soundtrack": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Persona 2: Innocent Sin",
+        "fa": "پرسونا ۲: اینوسنت سین",
+        "aliases": [
+          "Persona 2 Tsumi Innocent Sin. Original Soundtrack",
+          "Persona 2: Innocent Sin Original Soundtrack",
+          "Persona 2 Innocent Sin OST",
+          "Persona 2 PSP soundtrack",
+          "پرسونا ۲ اینوسنت سین"
+        ],
+        "albums": {
+          "ost-513-persona2-innocent-sin-original-soundtrack": ". ORIGINAL SOUNDTRACK"
+        }
       }
     ]
   },
@@ -4653,6 +4701,20 @@
         ],
         "albums": {
           "ost-506-call-of-duty-modern-warfare-3-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Call of Duty: Black Ops Zombies",
+        "fa": "کال آو دیوتی: بلک آپس زامبی‌ها",
+        "aliases": [
+          "Call of Duty Black Ops Zombies",
+          "Call of Duty: Black Ops Zombies Soundtrack",
+          "Black Ops Zombies OST",
+          "Call of Duty Black Ops Zombies OST",
+          "کال آو دیوتی بلک آپس زامبی‌ها"
+        ],
+        "albums": {
+          "ost-511-call-of-duty-black-ops-zombies-soundtrack": "Soundtrack"
         }
       }
     ]
