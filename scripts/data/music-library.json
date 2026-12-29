@@ -922,6 +922,20 @@
         "albums": {
           "ost-517-bloodstained-curse-of-the-moon-official-soundtrack": "Official Soundtrack"
         }
+      },
+      {
+        "name": "Shantae: Half-Genie Hero",
+        "fa": "شانتی: قهرمان نیمه‌جن",
+        "aliases": [
+          "Shantae Half-Genie Hero OST",
+          "Shantae Half Genie Hero soundtrack",
+          "Shantae HFG original soundtrack",
+          "Jake Kaufman Shantae Half-Genie Hero",
+          "شانتی نیمه جن موسیقی متن"
+        ],
+        "albums": {
+          "ost-527-shantae-half-genie-hero-original-soundtrack": "Original Soundtrack"
+        }
       }
     ]
   },
@@ -1588,12 +1602,18 @@
         "fa": "گاد آو وار",
         "aliases": [
           "gow",
-          "خدای جنگ"
+          "خدای جنگ",
+          "God of War Ascension Original Soundtrack",
+          "God of War: Ascension OST",
+          "God of War Ascension soundtrack",
+          "God of War Ascension Tyler Bates",
+          "خدای جنگ عروج موسیقی متن"
         ],
         "albums": {
           "ost-32-god-of-war-playstation-soundtrack": "PlayStation Soundtrack",
           "ost-32-god-of-war": "Gamerip",
-          "ost-241-god-of-war-soundtrack": "Soundtrack"
+          "ost-241-god-of-war-soundtrack": "Soundtrack",
+          "ost-526-god-of-war-ascension-original-soundtrack": "ORIGINAL SOUNDTRACK"
         }
       },
       {
@@ -2599,6 +2619,20 @@
         ],
         "albums": {
           "ost-521-the-legend-of-zelda-a-link-between-worlds-sound-selection": "SOUND SELECTION"
+        }
+      },
+      {
+        "name": "Dragon Ball Z: Budokai 3",
+        "fa": "دراگون بال زد: بودوکای ۳",
+        "aliases": [
+          "Dragon Ball Z3 Original Soundtrack",
+          "Dragon Ball Z: Budokai 3 Original Soundtrack",
+          "Budokai 3 OST",
+          "Dragon Ball Z3 soundtrack",
+          "دراگون بال زد بودوکای ۳ موسیقی متن"
+        ],
+        "albums": {
+          "ost-524-dragon-ball-z3-original-soundtrack": "l soundtrack"
         }
       }
     ]
@@ -5773,6 +5807,34 @@
         ],
         "albums": {
           "ost-523-the-king-of-fighters-xiv-original-soundtrack": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "The King of Fighters '96",
+        "fa": "کینگ آو فایترز ۹۶",
+        "aliases": [
+          "The King of Fighters '96 Arrange Sound Trax",
+          "KOF '96 Arrange Sound Trax",
+          "KOF 96 soundtrack",
+          "King of Fighters 96 OST",
+          "کینگ آو فایترز ۹۶ موسیقی متن"
+        ],
+        "albums": {
+          "ost-525-the-king-of-fighters-96-arrange-sound-trax": "ARRANGE SOUND TRAX"
+        }
+      },
+      {
+        "name": "UNDER NIGHT IN-BIRTH Exe:Late[st]",
+        "fa": "آندر نایت این‌بِرث اکس‌لیت",
+        "aliases": [
+          "Under Night In-Birth Exe:Late[st] Original Soundtrack",
+          "Under Night In-Birth Exe:Late st OST",
+          "Under Night In-Birth soundtrack",
+          "UNI Exe:Late[st] soundtrack",
+          "آندر نایت این‌بِرث موسیقی متن"
+        ],
+        "albums": {
+          "ost-528-under-night-in-birth-exe-late-st-original-sound-track": "Original Sound Track"
         }
       }
     ]
