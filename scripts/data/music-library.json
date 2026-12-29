@@ -2647,10 +2647,16 @@
           "Zelda 30th Anniversary Concert",
           "The Legend of Zelda 30th Anniversary Live",
           "ゼルダの伝説 30周年記念コンサート",
-          "افسانه زلدا کنسرت سی‌امین سالگرد"
+          "افسانه زلدا کنسرت سی‌امین سالگرد",
+          "The Legend of Zelda: Majora's Mask 3D",
+          "Majora's Mask 3D OST",
+          "Zelda Majora’s Mask 3D",
+          "ゼルダの伝説 ムジュラの仮面3D オリジナルサウンドトラック",
+          "افسانه زلدا نقاب ماجورا"
         ],
         "albums": {
-          "ost-532-the-legend-of-zelda-30th-anniversary-concert": "30th Anniversary Concert"
+          "ost-532-the-legend-of-zelda-30th-anniversary-concert": "30th Anniversary Concert",
+          "ost-539-the-legend-of-zelda-majora-s-mask-3d-original-sound-track": "ORIGINAL SOUND TRACK"
         }
       },
       {
@@ -2665,6 +2671,32 @@
         ],
         "albums": {
           "ost-534-akumajo-dracula-gallery-of-labyrinth-original-soundtrack": "byrinth Original Soundtrack"
+        }
+      },
+      {
+        "name": "Donkey Kong 64",
+        "fa": "دانکی کونگ ۶۴",
+        "aliases": [
+          "Donkey Kong 64",
+          "DK64",
+          "Donkey Kong 64 Official Soundtrack",
+          "دانکی کونگ ۶۴"
+        ],
+        "albums": {
+          "ost-536-donkey-kong-64-official-soundtrack": "• Official Soundtrack"
+        }
+      },
+      {
+        "name": "Steins;Gate",
+        "fa": "اشتاینز؛گیت",
+        "aliases": [
+          "Steins;Gate Original Soundtrack + Radio CD (Kari)",
+          "Steins;Gate OST",
+          "シュタインズ・ゲート オリジナル・サウンドトラック + ラジオCD (仮)",
+          "اشتاینز گیت"
+        ],
+        "albums": {
+          "ost-537-steins-gate-original-soundtrack-radio-cd-kari": "Original Soundtrack+Radio CD (Kari)"
         }
       }
     ]
@@ -4111,6 +4143,20 @@
         ],
         "albums": {
           "ost-519-fate-stay-night-r-alta-nua-soundtrack-reproduction": "Soundtrack Reproduction"
+        }
+      },
+      {
+        "name": "The Legend of Heroes: Trails of Cold Steel III",
+        "fa": "افسانه قهرمانان: مسیرهای فولاد سرد ۳",
+        "aliases": [
+          "Trails of Cold Steel III OST Volume 1",
+          "Sen no Kiseki III Original Soundtrack first volume",
+          "The Legend of Heroes: Sen no Kiseki III",
+          "英雄伝説 閃の軌跡III オリジナルサウンドトラック[上巻]",
+          "مسیرهای فولاد سرد ۳"
+        ],
+        "albums": {
+          "ost-535-the-legend-of-heroes-trails-of-cold-steel-iii-original-soundtrack-first-volume": "ORIGINAL SOUNDTRACK first volume"
         }
       }
     ]
@@ -5902,6 +5948,20 @@
         ],
         "albums": {
           "ost-533-djmax-respect-original-soundtrack": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Granblue Fantasy: Versus",
+        "fa": "گرن‌بلو فانتزی: ورسوس",
+        "aliases": [
+          "Granblue Fantasy Versus",
+          "Granblue Fantasy: Versus OST",
+          "GBVS Original Soundtrack",
+          "グランブルーファンタジー ヴァーサス オリジナル・サウンドトラック",
+          "گرن‌بلو فانتزی ورسوس"
+        ],
+        "albums": {
+          "ost-538-granblue-fantasy-versus-original-soundtrack": "ORIGINAL SOUNDTRACK"
         }
       }
     ]
