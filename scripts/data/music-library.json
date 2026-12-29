@@ -893,6 +893,21 @@
         "albums": {
           "ost-491-the-henry-stickmin-collection-soundtrack-ockeroid-edition": "Soundtrack (ockeroid Edition)"
         }
+      },
+      {
+        "name": "Library of Ruina",
+        "fa": "لایبرری آو روینا",
+        "aliases": [
+          "Library of Ruina (Original Soundtrack)",
+          "Library Of Ruina Soundtrack",
+          "Library of Ruina OST",
+          "LoR OST",
+          "Library of Ruina music",
+          "لایبرری آو روینا ساوندترک"
+        ],
+        "albums": {
+          "ost-493-library-of-ruina-original-sound-track": "Original Sound Track"
+        }
       }
     ]
   },
@@ -2523,6 +2538,20 @@
         "albums": {
           "ost-489-assassin-s-creed-shadows-original-game-soundtrack": "(Original Game Soundtrack)"
         }
+      },
+      {
+        "name": "DOORS",
+        "fa": "دورز",
+        "aliases": [
+          "DOORS OST Vol. 1",
+          "DOORS Original Game Soundtrack Vol. 1",
+          "Roblox DOORS soundtrack",
+          "DOORS Vol. 1 OST",
+          "دورز ساوندترک"
+        ],
+        "albums": {
+          "ost-494-doors-original-game-soundtrack-vol-1": "(Original Game Soundtrack), Vol. 1"
+        }
       }
     ]
   },
@@ -3829,6 +3858,34 @@
         ],
         "albums": {
           "ost-492-nintendo-3ds-pok-mon-sun-moon-super-music-complete": "n Sun & Moon Super Music Complete"
+        }
+      },
+      {
+        "name": "Pokémon Ruby and Sapphire",
+        "fa": "پوکمون روبی و سافایر",
+        "aliases": [
+          "Pokémon Ruby & Pokémon Sapphire: Super Music Collection",
+          "GBA Pokémon Ruby & Sapphire Music Super Complete",
+          "Pokémon Ruby and Sapphire OST",
+          "Pokémon Ruby Sapphire soundtrack",
+          "پوکمون روبی و سافایر ساوندترک"
+        ],
+        "albums": {
+          "ost-495-pok-mon-ruby-sapphire-music-super-complete": "ic Super Complete"
+        }
+      },
+      {
+        "name": "Persona Q2: New Cinema Labyrinth",
+        "fa": "پرسونا کیو ۲: هزارتوی سینمای نو",
+        "aliases": [
+          "Persona Q2: New Cinema Labyrinth Original Soundtrack",
+          "Persona Q2 Original Soundtrack",
+          "Persona Q2 OST",
+          "Persona Q2 soundtrack",
+          "پرسونا کیو ۲ ساوندترک"
+        ],
+        "albums": {
+          "ost-497-persona-q2-new-cinema-labyrinth-original-soundtrack": "ORIGINAL SOUNDTRACK"
         }
       }
     ]
@@ -5376,6 +5433,20 @@
         ],
         "albums": {
           "ost-469-splatoon3-original-soundtrack-splatune3": "Splatoon3 ORIGINAL SOUNDTRACK -Splatune3-"
+        }
+      },
+      {
+        "name": "Kirby Star Allies",
+        "fa": "کربی استار الایز",
+        "aliases": [
+          "Kirby Star Allies: The Original Soundtrack",
+          "Kirby Star Allies Original Soundtrack",
+          "Kirby Star Allies OST",
+          "Hoshi no Kirby Star Allies Original Soundtrack",
+          "کربی استار الایز ساوندترک"
+        ],
+        "albums": {
+          "ost-496-kirby-star-allies-the-original-soundtrack-limited-edition": "THE ORIGINAL SOUNDTRACK [Limited Edition]"
         }
       }
     ]
