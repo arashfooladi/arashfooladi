@@ -2455,6 +2455,20 @@
         "albums": {
           "ost-418-middle-earth-shadow-of-war-official-soundtrack": "Soundtrack"
         }
+      },
+      {
+        "name": "Star Wars Jedi: Survivor",
+        "fa": "استار وارز جدای: سورویور",
+        "aliases": [
+          "Jedi: Survivor OST",
+          "Star Wars Jedi Survivor Soundtrack",
+          "Star Wars Jedi: Survivor Original Game Soundtrack",
+          "جدای سورویور",
+          "جنگ ستارگان جدای: بازمانده"
+        ],
+        "albums": {
+          "ost-480-star-wars-jedi-survivor-original-video-game-soundtrack": "Original Video Game Soundtrack"
+        }
       }
     ]
   },
@@ -2802,10 +2816,16 @@
         "fa": "گوست آو تسوشیما",
         "aliases": [
           "Ghost of Tsushima",
-          "گوست آو سوشیما"
+          "گوست آو سوشیما",
+          "Ghost of Tsushima Iki Island",
+          "Ghost of Tsushima: Iki Island & Legends",
+          "Ghost of Tsushima Iki Island and Legends OST",
+          "گوست آو تسوشیما جزیره ایکی",
+          "موسیقی ایکی آیلند و لجندز"
         ],
         "albums": {
-          "ost-149-ghost-of-tsushima": "Soundtrack"
+          "ost-149-ghost-of-tsushima": "Soundtrack",
+          "ost-477-ghost-of-tsushima-music-from-iki-island-legends": "Music from Iki Island & Legends"
         }
       },
       {
@@ -3646,6 +3666,49 @@
         ],
         "albums": {
           "ost-473-the-legend-of-zelda-tears-of-the-kingdom-original-soundtrack": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Black Myth: Wukong",
+        "fa": "بلک میث: ووکونگ",
+        "aliases": [
+          "Black Myth Wukong",
+          "Black Myth: Wukong OST",
+          "Black Myth Wukong soundtrack",
+          "黑神话：悟空",
+          "بلک میث ووکونگ",
+          "اسطوره سیاه: ووکونگ"
+        ],
+        "albums": {
+          "ost-476-black-myth-wukong-soundtrack-selection": "Soundtrack Selection"
+        }
+      },
+      {
+        "name": "Ghost of Yōtei",
+        "fa": "گوست آو یوتی",
+        "aliases": [
+          "Ghost of Yotei",
+          "Ghost of Yōtei OST",
+          "Ghost of Yotei Original Soundtrack",
+          "گوست آو یوتی",
+          "گوست آو یوتی او اس تی"
+        ],
+        "albums": {
+          "ost-478-ghost-of-y-tei-original-soundtrack": "(Original Soundtrack)"
+        }
+      },
+      {
+        "name": "Metaphor: ReFantazio",
+        "fa": "متافور: ری‌فانتازیو",
+        "aliases": [
+          "Metaphor Re Fantazio",
+          "Metaphor: ReFantazio OST",
+          "ReFantazio",
+          "Metaphor ReFantazio Original Soundtrack",
+          "متافور ری فانتازیو"
+        ],
+        "albums": {
+          "ost-479-metaphor-refantazio-original-soundtrack": "Original Soundtrack"
         }
       }
     ]
