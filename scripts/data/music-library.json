@@ -48,10 +48,16 @@
         "name": "Risk of Rain 2",
         "fa": "ریسک آو رین ۲",
         "aliases": [
-          "ror2"
+          "ror2",
+          "Risk of Rain 2 Alloyed Collective OST",
+          "Risk of Rain 2: Alloyed Collective soundtrack",
+          "ROR2 Alloyed Collective",
+          "Risk of Rain 2 DLC 3 soundtrack",
+          "ریسک آو رین ۲ آلویِد کالکتیو"
         ],
         "albums": {
-          "risk-of-rain-2": "Original Soundtrack"
+          "risk-of-rain-2": "Original Soundtrack",
+          "ost-487-risk-of-rain-2-alloyed-collective": "Original Soundtrack · 2025"
         }
       },
       {
@@ -858,6 +864,21 @@
         "albums": {
           "ost-463-rogue-legacy-2-ost": "Soundtrack"
         }
+      },
+      {
+        "name": "Undertale Yellow",
+        "fa": "آندرتیل یلو",
+        "aliases": [
+          "Undertale Yellow Soundtrack",
+          "Undertale Yellow OST",
+          "Undertale Yellow music",
+          "UTY OST",
+          "Undertale Yellow soundtrack 2023",
+          "آندرتیل یلو ساوندترک"
+        ],
+        "albums": {
+          "ost-486-undertale-yellow-ost": "OST"
+        }
       }
     ]
   },
@@ -1019,10 +1040,15 @@
         "fa": "دیابلو ۴",
         "aliases": [
           "دیابلو ۴",
-          "Diablo 4"
+          "Diablo 4",
+          "Diablo IV: Vessel of Hatred Official Soundtrack",
+          "Diablo 4 Vessel of Hatred OST",
+          "Vessel of Hatred soundtrack",
+          "دیابلو ۴: وسل آو هیترد"
         ],
         "albums": {
-          "ost-81-diablo-iv-original-soundtrack": "Soundtrack"
+          "ost-81-diablo-iv-original-soundtrack": "Soundtrack",
+          "ost-484-diablo-iv-vessel-of-hatred-original-soundtrack": "Original Soundtrack"
         }
       },
       {
@@ -2513,10 +2539,17 @@
       {
         "name": "Elden Ring",
         "fa": "الدن رینگ",
-        "aliases": [],
+        "aliases": [
+          "ELDEN RING SHADOW OF THE ERDTREE ORIGINAL SOUND TRACK",
+          "Elden Ring: Shadow of the Erdtree OST",
+          "Shadow of the Erdtree soundtrack",
+          "Elden Ring DLC soundtrack",
+          "الدن رینگ: شدو آو د اردتری"
+        ],
         "albums": {
           "ost-27-elden-ring-digital-soundtrack": "Digital Soundtrack",
-          "ost-27-elden-ring": "Gamerip"
+          "ost-27-elden-ring": "Gamerip",
+          "ost-485-elden-ring-shadow-of-the-erdtree-dlc": "Shadow of the Erdtree DLC"
         }
       },
       {
@@ -3709,6 +3742,20 @@
         ],
         "albums": {
           "ost-479-metaphor-refantazio-original-soundtrack": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Hogwarts Legacy",
+        "fa": "هاگوارتز لگسی",
+        "aliases": [
+          "Hogwarts Legacy OST",
+          "Hogwarts Legacy Soundtrack",
+          "Hogwarts Legacy Original Video Game Soundtrack",
+          "هاگوارتز لگسی",
+          "موسیقی هاگوارتز لگسی"
+        ],
+        "albums": {
+          "ost-481-hogwarts-legacy-original-video-game-soundtrack": "(Original Video Game Soundtrack)"
         }
       }
     ]
