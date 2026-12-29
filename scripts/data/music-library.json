@@ -2586,6 +2586,20 @@
         "albums": {
           "ost-518-the-legend-of-zelda-25th-anniversary-special-orchestra-cd": "niversary Special Orchestra CD"
         }
+      },
+      {
+        "name": "The Legend of Zelda: A Link Between Worlds",
+        "fa": "افسانه زلدا: پیوند میان جهان‌ها",
+        "aliases": [
+          "The Legend of Zelda A Link Between Worlds Sound Selection",
+          "A Link Between Worlds Original Soundtrack",
+          "A Link Between Worlds OST",
+          "Zelda ALBW soundtrack",
+          "افسانه زلدا پیوند میان جهان‌ها"
+        ],
+        "albums": {
+          "ost-521-the-legend-of-zelda-a-link-between-worlds-sound-selection": "SOUND SELECTION"
+        }
       }
     ]
   },
@@ -4010,6 +4024,20 @@
         ],
         "albums": {
           "ost-513-persona2-innocent-sin-original-soundtrack": ". ORIGINAL SOUNDTRACK"
+        }
+      },
+      {
+        "name": "Fate/stay night [Réalta Nua]",
+        "fa": "فیت/استی نایت [رئالتا نوآ]",
+        "aliases": [
+          "Fate stay night Realta Nua Soundtrack Reproduction",
+          "Fate/stay night [Realta Nua] Original Soundtrack",
+          "Fate stay night PSVita soundtrack",
+          "Fate stay night OST 2012",
+          "فیت استی نایت رئالتا نوآ"
+        ],
+        "albums": {
+          "ost-519-fate-stay-night-r-alta-nua-soundtrack-reproduction": "Soundtrack Reproduction"
         }
       }
     ]
@@ -5703,6 +5731,48 @@
         ],
         "albums": {
           "ost-516-guilty-gear-xrd-rev-2-original-sound-track": "ORIGINAL SOUND TRACK"
+        }
+      },
+      {
+        "name": "Mario Kart Wii",
+        "fa": "ماریو کارت وی",
+        "aliases": [
+          "Mario Kart Wii Platinum Soundtrack",
+          "Mario Kart Wii Original Soundtrack",
+          "Mario Kart Wii OST",
+          "Mario Kart Wii soundtrack CD",
+          "ماریو کارت وی ساوندترک"
+        ],
+        "albums": {
+          "ost-520-mariokart-wii-platinum-soundtrack": "PLATINUM SOUNDTRACK"
+        }
+      },
+      {
+        "name": "The King of Fighters 2002",
+        "fa": "کینگ آو فایترز ۲۰۰۲",
+        "aliases": [
+          "KOF'02 Be the Fighter Original Sound Track",
+          "The King of Fighters 2002 Original Soundtrack",
+          "KOF 2002 OST",
+          "King of Fighters 2002 soundtrack",
+          "کینگ آو فایترز ۲۰۰۲ ساوندترک"
+        ],
+        "albums": {
+          "ost-522-the-king-of-fighters-2002-original-sound-trax": "ORIGINAL SOUND TRAX"
+        }
+      },
+      {
+        "name": "The King of Fighters XIV",
+        "fa": "کینگ آو فایترز ۱۴",
+        "aliases": [
+          "The King of Fighters 14 Original Soundtrack",
+          "KOF XIV Original Soundtrack",
+          "KOF 14 OST",
+          "KOF XIV OST",
+          "کینگ آو فایترز ۱۴ ساوندترک"
+        ],
+        "albums": {
+          "ost-523-the-king-of-fighters-xiv-original-soundtrack": "Original Soundtrack"
         }
       }
     ]
