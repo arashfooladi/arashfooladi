@@ -75,10 +75,16 @@
       {
         "name": "Terraria",
         "fa": "تراریا",
-        "aliases": [],
+        "aliases": [
+          "Terraria Original Soundtrack",
+          "Terraria OST",
+          "Terraria 1.4 soundtrack",
+          "Terraria soundtrack all volumes"
+        ],
         "albums": {
           "ost-31-terraria-soundtrack": "Soundtrack",
-          "ost-31-terraria-soundtrack-volume-4": "Volume 4"
+          "ost-31-terraria-soundtrack-volume-4": "Volume 4",
+          "ost-577-terraria-official-soundtrack": "Official Soundtrack"
         }
       },
       {
@@ -935,6 +941,19 @@
         ],
         "albums": {
           "ost-527-shantae-half-genie-hero-original-soundtrack": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Freedom Planet",
+        "fa": "فریدم پلنت",
+        "aliases": [
+          "Freedom Planet OST",
+          "Freedom Planet soundtrack",
+          "Freedom Planet official game soundtrack",
+          "Freedom Planet music"
+        ],
+        "albums": {
+          "ost-576-freedom-planet-official-soundtrack": "Official Soundtrack"
         }
       }
     ]
@@ -2762,6 +2781,32 @@
         ],
         "albums": {
           "ost-570-the-very-best-of-kirby-52-hit-tracks": "The Very Best of Kirby: 52 Hit Tracks"
+        }
+      },
+      {
+        "name": "Shantae and the Pirate's Curse",
+        "fa": "شانتی و نفرین دزد دریایی",
+        "aliases": [
+          "Shantae and the Pirate's Curse OST",
+          "Shantae Pirate's Curse soundtrack",
+          "Shantae: Pirate's Curse Original Soundtrack",
+          "Shantae 3 OST"
+        ],
+        "albums": {
+          "ost-575-shantae-and-the-pirate-s-curse-original-soundtrack": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Metal Gear Solid V: The Phantom Pain / Ground Zeroes",
+        "fa": "متال گیر سالید ۵: فانتوم پین و گراند زیروز",
+        "aliases": [
+          "Metal Gear Solid V The Lost Tapes",
+          "MGS V Original Soundtrack The Lost Tapes",
+          "MGS5 soundtrack",
+          "The Phantom Pain and Ground Zeroes Lost Tapes"
+        ],
+        "albums": {
+          "ost-578-metal-gear-solid-v-original-soundtrack-the-lost-tapes": "Original Soundtrack"
         }
       }
     ]
@@ -6168,10 +6213,15 @@
           "Killer Instinct Original Arcade Soundtrack",
           "Killer Instinct Double Album Set",
           "Killer Instinct 2013 soundtrack",
-          "کیلر اینستینکت موسیقی متن"
+          "کیلر اینستینکت موسیقی متن",
+          "Killer Instinct Season 2 Original Soundtrack",
+          "Killer Instinct Season 2 OST",
+          "KI Season 2 soundtrack",
+          "Killer Instinct Gold vintage score"
         ],
         "albums": {
-          "ost-547-killer-instinct-season-one-soundtrack-original-arcade-soundtrack": "Original Soundtrack"
+          "ost-547-killer-instinct-season-one-soundtrack-original-arcade-soundtrack": "Original Soundtrack",
+          "ost-573-killer-instinct-original-game-soundtrack-season-2": "(Original Game Soundtrack), Season 2"
         }
       },
       {
