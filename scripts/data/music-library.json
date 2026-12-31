@@ -2738,6 +2738,18 @@
         "albums": {
           "ost-556-dead-rising-original-soundtrack": "Original Soundtrack"
         }
+      },
+      {
+        "name": "Silent Hill: Shattered Memories",
+        "fa": "سایلنت هیل: خاطرات شکسته",
+        "aliases": [
+          "Silent Hill: Shattered Memories Original Soundtrack",
+          "Silent Hill Shattered Memories OST",
+          "Shattered Memories soundtrack"
+        ],
+        "albums": {
+          "ost-565-silent-hill-shattered-memories-soundtrack": "Silent Hill Shattered Memories Soundtrack"
+        }
       }
     ]
   },
@@ -5014,6 +5026,18 @@
         "albums": {
           "ost-555-ace-combat-zero-the-belkan-war-original-soundtrack": "Original Soundtrack"
         }
+      },
+      {
+        "name": "Ace Combat 6: Fires of Liberation",
+        "fa": "ایس کامبت ۶: آتش آزادی",
+        "aliases": [
+          "Ace Combat 6 OST",
+          "Ace Combat 6 Kaihou he no Senka Original Soundtrack",
+          "Ace Combat Fires of Liberation soundtrack"
+        ],
+        "albums": {
+          "ost-563-ace-combat-6-fires-of-liberation-original-soundtrack": "Original Soundtrack"
+        }
       }
     ]
   },
@@ -5375,7 +5399,9 @@
         "aliases": [
           "Tekken 3",
           "تیکن ۳",
-          "Tekken 3 OST"
+          "Tekken 3 OST",
+          "TEKKEN 3 Original Soundtrack",
+          "Tekken 3 soundtrack"
         ],
         "albums": {
           "ost-291-tekken-3-playstation-soundtrack-002": "PlayStation 002"
@@ -6146,6 +6172,42 @@
         ],
         "albums": {
           "ost-557-rockman-zx-soundtrack-zx-tunes": "Rockman ZX Soundtrack: ZX Tunes"
+        }
+      },
+      {
+        "name": "The King of Fighters XI",
+        "fa": "کینگ آو فایترز ۱۱",
+        "aliases": [
+          "KOF XI Sound Collection",
+          "The King of Fighters 11 OST",
+          "KOF XI soundtrack"
+        ],
+        "albums": {
+          "ost-562-the-king-of-fighters-xi-sound-collection": "SOUND COLLECTION"
+        }
+      },
+      {
+        "name": "Mega Man 10",
+        "fa": "مگا من ۱۰",
+        "aliases": [
+          "Rockman 10 Original Soundtrack",
+          "Mega Man 10 OST",
+          "Rockman 10 Uchuu Kara no Kyoui Original Soundtrack"
+        ],
+        "albums": {
+          "ost-566-mega-man-10-original-soundtrack": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Super Mario (series)",
+        "fa": "مجموعه بازی‌های سوپر ماریو",
+        "aliases": [
+          "Happy! Mario 20th - SUPER MARIO Sound Collection",
+          "Mario 20th Super Mario Sound Collection",
+          "Super Mario OST Collection"
+        ],
+        "albums": {
+          "ost-567-super-mario-sound-collection": "SUPER MARIO SOUND COLLECTION"
         }
       }
     ]
