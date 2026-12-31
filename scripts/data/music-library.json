@@ -2750,6 +2750,19 @@
         "albums": {
           "ost-565-silent-hill-shattered-memories-soundtrack": "Silent Hill Shattered Memories Soundtrack"
         }
+      },
+      {
+        "name": "Kirby series",
+        "fa": "مجموعهٔ بازی‌های کربی",
+        "aliases": [
+          "The Very Best of Kirby",
+          "Kirby 52 Hit Tracks",
+          "星のカービィ ベストセレクション",
+          "Kirby soundtrack compilation"
+        ],
+        "albums": {
+          "ost-570-the-very-best-of-kirby-52-hit-tracks": "The Very Best of Kirby: 52 Hit Tracks"
+        }
       }
     ]
   },
@@ -4254,6 +4267,19 @@
         ],
         "albums": {
           "ost-553-xenoblade-chronicles-2-torna-the-golden-country-original-soundtrack": "Original Soundtrack"
+        }
+      },
+      {
+        "name": ".hack//G.U. Vol. 1: Rebirth",
+        "fa": "هک جی‌یو: تولد دوباره",
+        "aliases": [
+          ".hack G.U. Vol. 1 Rebirth",
+          ".hack//G.U. OST",
+          ".hack G.U. soundtrack",
+          "Dot Hack G.U. GAME MUSIC O.S.T."
+        ],
+        "albums": {
+          "ost-571-hack-g-u-game-music-o-s-t": ".hack//G.U. GAME MUSIC O.S.T."
         }
       }
     ]
@@ -6208,6 +6234,44 @@
         ],
         "albums": {
           "ost-567-super-mario-sound-collection": "SUPER MARIO SOUND COLLECTION"
+        }
+      },
+      {
+        "name": "PaRappa the Rapper",
+        "fa": "پاراپا د رپر",
+        "aliases": [
+          "PaRappa the Rapper OST",
+          "PaRappa Original Soundtrack",
+          "Parappa the Rapper soundtrack"
+        ],
+        "albums": {
+          "ost-568-parappa-the-rapper-original-soundtrack": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Streets of Rage 3",
+        "fa": "خیابان‌های خشم ۳",
+        "aliases": [
+          "Bare Knuckle III OST",
+          "Bare Knuckle 3 soundtrack",
+          "Streets of Rage 3 soundtrack",
+          "SoR3 OST"
+        ],
+        "albums": {
+          "ost-569-bare-knuckle-iii": "BARE KNUCKLE III"
+        }
+      },
+      {
+        "name": "Taiko no Tatsujin",
+        "fa": "تایکو نو تاتسوجین",
+        "aliases": [
+          "Taiko no Tatsujin Donderful soundtrack",
+          "Taiko no Tatsujin Original Soundtrack Donderful",
+          "Taiko Drum Master Donderful OST",
+          "太鼓の達人 オリジナルサウンドトラック ドンダフル！"
+        ],
+        "albums": {
+          "ost-572-taiko-no-tatsujin-original-soundtrack-donderful": "Original Soundtrack \"Donderful!\""
         }
       }
     ]
