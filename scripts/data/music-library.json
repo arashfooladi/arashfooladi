@@ -2698,6 +2698,20 @@
         "albums": {
           "ost-537-steins-gate-original-soundtrack-radio-cd-kari": "Original Soundtrack+Radio CD (Kari)"
         }
+      },
+      {
+        "name": "Castlevania: Harmony of Despair",
+        "fa": "کسلوانیا: هارمونی آو دیسپیر",
+        "aliases": [
+          "Akumajo Dracula: Harmony of Despair Original Soundtrack",
+          "Castlevania Harmony of Despair OST",
+          "Harmony of Despair soundtrack",
+          "Castlevania HoD OST",
+          "کسلوانیا هارمونی آو دیسپیر"
+        ],
+        "albums": {
+          "ost-543-castlevania-harmony-of-despair-original-soundtrack": "Original Soundtrack"
+        }
       }
     ]
   },
@@ -4158,6 +4172,20 @@
         "albums": {
           "ost-535-the-legend-of-heroes-trails-of-cold-steel-iii-original-soundtrack-first-volume": "ORIGINAL SOUNDTRACK first volume"
         }
+      },
+      {
+        "name": "Persona Q: Shadow of the Labyrinth",
+        "fa": "پرسونا کیو: سایه هزارتو",
+        "aliases": [
+          "Persona Q: Shadow of the Labyrinth Original Soundtrack",
+          "Persona Q Original Soundtrack",
+          "Persona Q OST",
+          "Persona Q soundtrack",
+          "پرسونا کیو ساوندترک"
+        ],
+        "albums": {
+          "ost-542-persona-q-shadow-of-the-labyrinth-original-soundtrack": "Original Soundtrack"
+        }
       }
     ]
   },
@@ -4890,6 +4918,20 @@
         ],
         "albums": {
           "ost-511-call-of-duty-black-ops-zombies-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Call of Duty: Advanced Warfare",
+        "fa": "ندای وظیفه: جنگاوری پیشرفته",
+        "aliases": [
+          "Call of Duty Advanced Warfare Original Game Soundtrack",
+          "Call of Duty: Advanced Warfare OST",
+          "Advanced Warfare soundtrack",
+          "Call of Duty AW soundtrack",
+          "ندای وظیفه جنگاوری پیشرفته موسیقی متن"
+        ],
+        "albums": {
+          "ost-545-call-of-duty-advanced-warfare-soundtrack": "Soundtrack"
         }
       }
     ]
@@ -5902,10 +5944,13 @@
           "KOF '96 Arrange Sound Trax",
           "KOF 96 soundtrack",
           "King of Fighters 96 OST",
-          "کینگ آو فایترز ۹۶ موسیقی متن"
+          "کینگ آو فایترز ۹۶ موسیقی متن",
+          "The King of Fighters '96 Original Soundtrack",
+          "KOF '96 Original Sound Trax"
         ],
         "albums": {
-          "ost-525-the-king-of-fighters-96-arrange-sound-trax": "ARRANGE SOUND TRAX"
+          "ost-525-the-king-of-fighters-96-arrange-sound-trax": "ARRANGE SOUND TRAX",
+          "ost-544-the-king-of-fighters-96": "Original Soundtrack"
         }
       },
       {
@@ -5962,6 +6007,20 @@
         ],
         "albums": {
           "ost-538-granblue-fantasy-versus-original-soundtrack": "ORIGINAL SOUNDTRACK"
+        }
+      },
+      {
+        "name": "Mega Man 11",
+        "fa": "مگا من ۱۱",
+        "aliases": [
+          "Rockman 11: Unmei no Haguruma!! Original Soundtrack",
+          "Mega Man 11 Original Soundtrack",
+          "Mega Man 11 OST",
+          "Rockman 11 OST",
+          "مگا من ۱۱ موسیقی متن"
+        ],
+        "albums": {
+          "ost-546-rockman-11-original-soundtrack": "ROCKMAN 11 Original Soundtrack"
         }
       }
     ]
