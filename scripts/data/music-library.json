@@ -2712,6 +2712,20 @@
         "albums": {
           "ost-543-castlevania-harmony-of-despair-original-soundtrack": "Original Soundtrack"
         }
+      },
+      {
+        "name": "Gravity Rush 2",
+        "fa": "گراویتی راش ۲",
+        "aliases": [
+          "Gravity Rush 2 OST",
+          "Gravity Daze 2",
+          "GRAVITY DAZE 2 ORIGINAL SOUNDTRACK",
+          "GRAVITY DAZE 2 オリジナルサウンドトラック",
+          "گراویتی راش ۲"
+        ],
+        "albums": {
+          "ost-551-gravity-rush-2-original-soundtrack": "ORIGINAL SOUNDTRACK"
+        }
       }
     ]
   },
@@ -4110,7 +4124,12 @@
           "FGO Original Soundtrack II",
           "Fate Grand Order OST 2",
           "FGO OST II",
-          "فیت گرند اوردر ساوندترک ۲"
+          "فیت گرند اوردر ساوندترک ۲",
+          "Fate/Grand Order OST III",
+          "FGO Original Soundtrack 3",
+          "FGO OST 3",
+          "フェイト/グランドオーダー オリジナル・サウンドトラック III",
+          "فیت گرند اوردر آلبوم موسیقی متن سوم"
         ],
         "albums": {
           "ost-508-fate-grand-order-original-soundtrack-i": "Original Soundtrack I",
@@ -4185,6 +4204,20 @@
         ],
         "albums": {
           "ost-542-persona-q-shadow-of-the-labyrinth-original-soundtrack": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Fate/EXTRA CCC",
+        "fa": "فیت/اکسترا سی‌سی‌سی",
+        "aliases": [
+          "Fate Extra CCC",
+          "Fate/EXTRA CCC Original Soundtrack",
+          "Fate Extra CCC OST",
+          "フェイト/エクストラ CCC オリジナル・サウンドトラック",
+          "فیت اکسترا سی‌سی‌سی"
+        ],
+        "albums": {
+          "ost-550-fate-extra-ccc-original-soundtrack-limited-edition": "Original Soundtrack [Limited Edition]"
         }
       }
     ]
@@ -4932,6 +4965,18 @@
         ],
         "albums": {
           "ost-545-call-of-duty-advanced-warfare-soundtrack": "Soundtrack"
+        }
+      },
+      {
+        "name": "Dead by Daylight",
+        "fa": "دد بای دیلایت",
+        "aliases": [
+          "Dead by Daylight OST",
+          "Dead by Daylight Original Soundtrack",
+          "DBD soundtrack"
+        ],
+        "albums": {
+          "ost-552-dead-by-daylight-original-game-soundtrack": "Original Game Soundtrack"
         }
       }
     ]
@@ -6021,6 +6066,34 @@
         ],
         "albums": {
           "ost-546-rockman-11-original-soundtrack": "ROCKMAN 11 Original Soundtrack"
+        }
+      },
+      {
+        "name": "Killer Instinct",
+        "fa": "کیلر اینستینکت",
+        "aliases": [
+          "Killer Instinct Season One Soundtrack",
+          "Killer Instinct Original Arcade Soundtrack",
+          "Killer Instinct Double Album Set",
+          "Killer Instinct 2013 soundtrack",
+          "کیلر اینستینکت موسیقی متن"
+        ],
+        "albums": {
+          "ost-547-killer-instinct-season-one-soundtrack-original-arcade-soundtrack": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Street Fighter X Tekken",
+        "fa": "استریت فایتر در برابر تکن",
+        "aliases": [
+          "Street Fighter X Tekken Original Soundtrack",
+          "Street Fighter x Tekken OST",
+          "SFXT Original Sound Track",
+          "Street Fighter X Tekken soundtrack",
+          "استریت فایتر در برابر تکن موسیقی متن"
+        ],
+        "albums": {
+          "ost-548-street-fighter-x-tekken-original-sound-track": "ORIGINAL SOUND TRACK"
         }
       }
     ]
