@@ -2856,6 +2856,51 @@
         "albums": {
           "ost-586-astral-chain-sound-selection": "Sound Selection"
         }
+      },
+      {
+        "name": "The Legend of Zelda: The Wind Waker HD",
+        "fa": "افسانه زلدا: ویند ویکر HD",
+        "aliases": [
+          "The Legend of Zelda Wind Waker HD Sound Selection",
+          "Zelda Wind Waker HD Sound Selection",
+          "The Legend of Zelda: The Wind Waker HD soundtrack",
+          "Wind Waker HD OST",
+          "Zelda Wind Waker HD OST",
+          "ゼルダの伝説 風のタクト HD サウンドセレクション"
+        ],
+        "albums": {
+          "ost-597-the-legend-of-zelda-the-wind-waker-hd-sound-selection": "Sound Selection"
+        }
+      },
+      {
+        "name": "Witch on the Holy Night",
+        "fa": "ویچ آن د هولی نایت",
+        "aliases": [
+          "Mahoutsukai no Yoru",
+          "Mahoyo",
+          "Witch on the Holy Night Original Soundtrack",
+          "魔法使いの夜 ORIGINAL SOUNDTRACK",
+          "جادوگر در شب مقدس",
+          "ویژوال ناول ماهویو"
+        ],
+        "albums": {
+          "ost-600-witch-on-the-holy-night-original-soundtrack": "ORIGINAL SOUNDTRACK"
+        }
+      },
+      {
+        "name": "Yakuza series (Yakuza, Yakuza 2, Yakuza 3, Yakuza 4, Ryu ga Gotoku Kenzan!, Yakuza: Dead Souls)",
+        "fa": "سری یاکوزا (یاکوزا ۱ تا ۴، ریو گا گوتوکو کنزان و یاکوزا: دد سولز)",
+        "aliases": [
+          "Yakuza The Best Original Sound Track",
+          "龍が如く THE BEST Original Sound Track",
+          "Yakuza series soundtrack collection",
+          "Yakuza 1–4 soundtrack collection",
+          "Ryu ga Gotoku soundtrack best",
+          "یاکوزا: بهترین موسیقی متن"
+        ],
+        "albums": {
+          "ost-601-ryu-ga-gotoku-the-best-original-sound-track": "Ryu ga Gotoku The Best Original Sound Track"
+        }
       }
     ]
   },
@@ -3656,7 +3701,13 @@
           "پرسونا ۴",
           "P4",
           "Persona4",
-          "Shin Megami Tensei Persona 4"
+          "Shin Megami Tensei Persona 4",
+          "Never More —Reincarnation:PERSONA4—",
+          "Never More Reincarnation Persona 4",
+          "Persona 4 Never More soundtrack",
+          "Persona 4 Reincarnation OST",
+          "P4 Never More OST",
+          "ネバー＊モア ─「ペルソナ4」輪廻転生─"
         ],
         "albums": {
           "ost-308-persona4-original-soundtrack": "Soundtrack"
@@ -4487,6 +4538,21 @@
         ],
         "albums": {
           "ost-594-persona3-portable-original-soundtrack": "PERSONA3 PORTABLE Original Soundtrack"
+        }
+      },
+      {
+        "name": "Kingdom Hearts HD 2.5 ReMIX",
+        "fa": "کینگدام هارتس HD 2.5 ریمیکس",
+        "aliases": [
+          "Kingdom Hearts 2.5 ReMIX Original Soundtrack",
+          "Kingdom Hearts HD 2.5 Remix OST",
+          "KH 2.5 ReMIX OST",
+          "Kingdom Hearts II HD 2.5",
+          "Kingdom Hearts Birth by Sleep Final Mix soundtrack",
+          "کینگدام هارتس ۲٫۵ ریمیکس"
+        ],
+        "albums": {
+          "ost-598-kingdom-hearts-hd-2-5-remix-original-soundtrack": "Original Soundtrack"
         }
       }
     ]
@@ -6533,6 +6599,21 @@
         ],
         "albums": {
           "ost-592-persona4-dancing-all-night-original-soundtrack-advanced-cd-collector-s-edition": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "The King of Fighters 2002: Unlimited Match",
+        "fa": "کینگ آو فایترز ۲۰۰۲: آنلیمیتد مچ",
+        "aliases": [
+          "THE KING OF FIGHTERS 2002 -UNLIMITED MATCH- ORIGINAL SOUNDTRACK",
+          "The King of Fighters 2002 Unlimited Match Original Soundtrack",
+          "The King of Fighters 2002 Unlimited Match OST",
+          "KOF 2002 UM soundtrack",
+          "KOF 2002 Unlimited Match OST",
+          "ザ・キング・オブ・ファイターズ2002 -アンリミテッドマッチ- オリジナルサウンドトラック"
+        ],
+        "albums": {
+          "ost-596-the-king-of-fighters-2002-unlimited-match-original-soundtrack": "Original Soundtrack"
         }
       }
     ]
