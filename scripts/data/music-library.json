@@ -385,10 +385,15 @@
         "aliases": [
           "A Hat in Time",
           "یک کلاه در زمان",
-          "Hat in Time"
+          "Hat in Time",
+          "A Hat in Time B-Side Soundtrack",
+          "A Hat in Time: Seal the Deal soundtrack",
+          "A Hat in Time: Nyakuza Metro soundtrack",
+          "AHIT B-Side OST"
         ],
         "albums": {
-          "ost-267-a-hat-in-time-ost": "Soundtrack"
+          "ost-267-a-hat-in-time-ost": "Soundtrack",
+          "ost-579-a-hat-in-time-b-side-soundtrack": "(B-Side Soundtrack)"
         }
       },
       {
@@ -954,6 +959,19 @@
         ],
         "albums": {
           "ost-576-freedom-planet-official-soundtrack": "Official Soundtrack"
+        }
+      },
+      {
+        "name": "Everhood",
+        "fa": "اورهود",
+        "aliases": [
+          "Everhood Soundtrack",
+          "Everhood OST",
+          "Everhood official soundtrack",
+          "Everhood Original Game Soundtrack"
+        ],
+        "albums": {
+          "ost-580-everhood-official-game-soundtrack": "(Official Game Soundtrack)"
         }
       }
     ]
@@ -4326,6 +4344,32 @@
         "albums": {
           "ost-571-hack-g-u-game-music-o-s-t": ".hack//G.U. GAME MUSIC O.S.T."
         }
+      },
+      {
+        "name": "Tokyo Mirage Sessions #FE Encore",
+        "fa": "توکیو میراژ سشنز #اف‌ای انکور",
+        "aliases": [
+          "Tokyo Mirage Sessions #FE Encore soundtrack",
+          "Genei Ibunroku #FE Encore",
+          "TMS #FE Encore OST",
+          "Tokyo Mirage Sessions FE Best Sound Collection"
+        ],
+        "albums": {
+          "ost-582-genei-ibunroku-fe-encore-best-sound-collection": "Genei Ibunroku #FE Encore Best Sound Collection"
+        }
+      },
+      {
+        "name": "Monster Hunter 4",
+        "fa": "مانستر هانتر ۴",
+        "aliases": [
+          "Monster Hunter 4 OST",
+          "MH4 Original Soundtrack",
+          "Monster Hunter 4 soundtrack",
+          "モンスターハンター4 オリジナル・サウンドトラック"
+        ],
+        "albums": {
+          "ost-583-monster-hunter-4-original-soundtrack": "Original Soundtrack"
+        }
       }
     ]
   },
@@ -6322,6 +6366,19 @@
         ],
         "albums": {
           "ost-572-taiko-no-tatsujin-original-soundtrack-donderful": "Original Soundtrack \"Donderful!\""
+        }
+      },
+      {
+        "name": "Street Fighter III: 2nd Impact – Giant Attack",
+        "fa": "استریت فایتر ۳: سکند ایمپکت - جاینت اتک",
+        "aliases": [
+          "Street Fighter III 2nd Impact soundtrack",
+          "Street Fighter 3 2nd Impact OST",
+          "Street Fighter III: Giant Attack soundtrack",
+          "Street Fighter 3 Giant Attack Original Sound Track"
+        ],
+        "albums": {
+          "ost-581-street-fighter-iii-2nd-impact-giant-attack-original-sound-track": "STREET FIGHTER III 2nd IMPACT GIANT ATTACK OR…"
         }
       }
     ]
