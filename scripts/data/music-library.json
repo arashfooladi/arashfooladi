@@ -2726,6 +2726,18 @@
         "albums": {
           "ost-551-gravity-rush-2-original-soundtrack": "ORIGINAL SOUNDTRACK"
         }
+      },
+      {
+        "name": "Dead Rising",
+        "fa": "دد رایزینگ",
+        "aliases": [
+          "Dead Rising OST",
+          "Dead Rising Original Game Soundtrack",
+          "Dead Rising Capcom soundtrack"
+        ],
+        "albums": {
+          "ost-556-dead-rising-original-soundtrack": "Original Soundtrack"
+        }
       }
     ]
   },
@@ -4219,6 +4231,18 @@
         "albums": {
           "ost-550-fate-extra-ccc-original-soundtrack-limited-edition": "Original Soundtrack [Limited Edition]"
         }
+      },
+      {
+        "name": "Xenoblade Chronicles 2: Torna ~ The Golden Country",
+        "fa": "زنوبلید کرانیکلز ۲: تورنا، سرزمین طلایی",
+        "aliases": [
+          "Xenoblade 2 Torna OST",
+          "Xenoblade Chronicles 2 Kingdom of Torna Original Soundtrack",
+          "Xenoblade2 Ougon no Kuni Ira OST"
+        ],
+        "albums": {
+          "ost-553-xenoblade-chronicles-2-torna-the-golden-country-original-soundtrack": "Original Soundtrack"
+        }
       }
     ]
   },
@@ -4977,6 +5001,18 @@
         ],
         "albums": {
           "ost-552-dead-by-daylight-original-game-soundtrack": "Original Game Soundtrack"
+        }
+      },
+      {
+        "name": "Ace Combat Zero: The Belkan War",
+        "fa": "ایس کامبت زیرو: جنگ بلکان",
+        "aliases": [
+          "Ace Combat Zero soundtrack",
+          "Ace Combat Zero The Belkan War OST",
+          "ACZ Original Soundtrack"
+        ],
+        "albums": {
+          "ost-555-ace-combat-zero-the-belkan-war-original-soundtrack": "Original Soundtrack"
         }
       }
     ]
@@ -5905,10 +5941,14 @@
           "KOF '97 OST",
           "KOF 97 soundtrack",
           "King of Fighters 97 OST",
-          "کینگ آو فایترز ۹۷"
+          "کینگ آو فایترز ۹۷",
+          "KOF '97 Arrange Sound Trax",
+          "The King of Fighters 97 Arranged Soundtrack",
+          "KOF97 OST"
         ],
         "albums": {
-          "ost-514-the-king-of-fighters-97": "Original Soundtrack"
+          "ost-514-the-king-of-fighters-97": "Original Soundtrack",
+          "ost-554-the-king-of-fighters-97-arrange-sound-trax": "ARRANGE SOUND TRAX"
         }
       },
       {
@@ -6094,6 +6134,18 @@
         ],
         "albums": {
           "ost-548-street-fighter-x-tekken-original-sound-track": "ORIGINAL SOUND TRACK"
+        }
+      },
+      {
+        "name": "Mega Man ZX (Rockman ZX)",
+        "fa": "مگا من زی‌اکس (راکمن زی‌اکس)",
+        "aliases": [
+          "Mega Man ZX Soundtrack: ZX Tunes",
+          "ZX Tunes Rockman ZX Soundtrack",
+          "Rockman ZX OST"
+        ],
+        "albums": {
+          "ost-557-rockman-zx-soundtrack-zx-tunes": "Rockman ZX Soundtrack: ZX Tunes"
         }
       }
     ]
