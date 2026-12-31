@@ -2826,6 +2826,20 @@
         "albums": {
           "ost-578-metal-gear-solid-v-original-soundtrack-the-lost-tapes": "Original Soundtrack"
         }
+      },
+      {
+        "name": "Astral Chain",
+        "fa": "آسترال چین",
+        "aliases": [
+          "Astral Chain Platinum Sound Selection",
+          "ASTRAL CHAIN Sélection musicale",
+          "Astral Chain OST",
+          "Astral Chain soundtrack",
+          "Astral Chain music selection"
+        ],
+        "albums": {
+          "ost-586-astral-chain-sound-selection": "Sound Selection"
+        }
       }
     ]
   },
@@ -4370,6 +4384,49 @@
         "albums": {
           "ost-583-monster-hunter-4-original-soundtrack": "Original Soundtrack"
         }
+      },
+      {
+        "name": "Fire Emblem series",
+        "fa": "مجموعه فایر امبلم",
+        "aliases": [
+          "Fire Emblem Premium Arrange Album",
+          "Fire Emblem Premium Arrange OST",
+          "ファイアーエムブレム プレミアムアレンジアルバム",
+          "Fire Emblem Expo soundtrack",
+          "Fire Emblem arrange album"
+        ],
+        "albums": {
+          "ost-585-fire-emblem-premium-arrange": "FIRE EMBLEM PREMIUM ARRANGE"
+        }
+      },
+      {
+        "name": "God Eater 2 & God Eater 2 Rage Burst",
+        "fa": "گاد ایتر ۲ و گاد ایتر ۲ ریج برست",
+        "aliases": [
+          "God Eater 2 Rage Burst Original Soundtrack",
+          "GOD EATER 2 OST",
+          "God Eater 2 Rage Burst OST",
+          "God Eater 2 & Rage Burst soundtrack",
+          "God Eater 2 original soundtrack"
+        ],
+        "albums": {
+          "ost-588-god-eater-2-god-eater-2-rage-burst-original-soundtrack": "ORIGINAL SOUNDTRACK"
+        }
+      },
+      {
+        "name": "Mega Man Battle Network series",
+        "fa": "مگا من بتل نتورک",
+        "aliases": [
+          "ROCKMAN.EXE SOUND BOX",
+          "Rockman EXE Sound BOX",
+          "Mega Man Battle Network soundtrack",
+          "Mega Man Battle Network OST",
+          "Rockman.EXE 15th anniversary Sound Box",
+          "Rockman EXE Sound Box"
+        ],
+        "albums": {
+          "ost-589-mega-man-battle-network-sound-box": "Mega Man Battle Network Sound BOX"
+        }
       }
     ]
   },
@@ -4466,7 +4523,13 @@
           "هف لایف ۲",
           "هالف لایف ۲",
           "HL2",
-          "Kelly Bailey"
+          "Kelly Bailey",
+          "Half-Life 2 Original Soundtrack",
+          "Half-Life 2 Official Soundtrack",
+          "Half-Life 2 OST",
+          "HL2 soundtrack",
+          "The Soundtrack of Half-Life 2",
+          "Half-Life 2 Valve soundtrack"
         ],
         "albums": {
           "half-life-2": "Official Soundtrack"
@@ -6379,6 +6442,21 @@
         ],
         "albums": {
           "ost-581-street-fighter-iii-2nd-impact-giant-attack-original-sound-track": "STREET FIGHTER III 2nd IMPACT GIANT ATTACK OR…"
+        }
+      },
+      {
+        "name": "Dragon Ball Z: Budokai 1 & 2",
+        "fa": "دراگون بال زد: بودوکای ۱ و ۲",
+        "aliases": [
+          "Dragon Ball Z Budokai 1 & 2 Original Soundtrack",
+          "Dragon Ball Z & Z2 Original Soundtrack",
+          "Dragon Ball Z Budokai OST",
+          "Budokai 1 soundtrack",
+          "Budokai 2 soundtrack",
+          "DBZ Budokai 1 2 OST"
+        ],
+        "albums": {
+          "ost-587-dragon-ball-z-z2-original-soundtrack": "DRAGON BALL Z&Z2 Original soundtrack"
         }
       }
     ]
