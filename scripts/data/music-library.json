@@ -973,6 +973,22 @@
         "albums": {
           "ost-580-everhood-official-game-soundtrack": "(Official Game Soundtrack)"
         }
+      },
+      {
+        "name": "Just Shapes & Beats",
+        "fa": "جاست شیپس اند بیتس",
+        "aliases": [
+          "Just Shapes & Beats soundtrack",
+          "Just Shapes and Beats soundtrack",
+          "Just Shapes & Beats OST",
+          "Just Shapes and Beats OST",
+          "JSAB soundtrack",
+          "JSAB OST",
+          "Just Shapes and Beats game soundtrack"
+        ],
+        "albums": {
+          "ost-593-just-shapes-beats": "Original Soundtrack"
+        }
       }
     ]
   },
@@ -4427,6 +4443,51 @@
         "albums": {
           "ost-589-mega-man-battle-network-sound-box": "Mega Man Battle Network Sound BOX"
         }
+      },
+      {
+        "name": "Persona 3 FES",
+        "fa": "پرسونا ۳ فِس",
+        "aliases": [
+          "Persona 3 FES Original Soundtrack",
+          "Shin Megami Tensei: Persona 3 FES",
+          "Persona 3 FES OST",
+          "P3 FES soundtrack",
+          "Persona 3 FES music"
+        ],
+        "albums": {
+          "ost-590-persona3-fes-original-soundtrack": "PERSONA3 FES ORIGINAL SOUNDTRACK"
+        }
+      },
+      {
+        "name": "Kingdom Hearts HD 1.5 ReMIX",
+        "fa": "کینگدام هارتس HD 1.5 ریمیکس",
+        "aliases": [
+          "Kingdom Hearts HD 1.5 ReMIX Original Soundtrack",
+          "Kingdom Hearts HD 1.5 Remix OST",
+          "Kingdom Hearts 1.5 soundtrack",
+          "KH 1.5 ReMIX OST",
+          "Kingdom Hearts Re:Chain of Memories soundtrack",
+          "Kingdom Hearts 358/2 Days soundtrack"
+        ],
+        "albums": {
+          "ost-591-kingdom-hearts-hd-1-5-remix-original-soundtrack": "Original Soundtrack"
+        }
+      },
+      {
+        "name": "Persona 3 Portable",
+        "fa": "پرسونا ۳ پورتابل",
+        "aliases": [
+          "PERSONA3 PORTABLE Original Soundtrack",
+          "Persona 3 Portable Original Soundtrack",
+          "Persona 3 Portable soundtrack",
+          "Persona 3 Portable OST",
+          "P3P soundtrack",
+          "P3P OST",
+          "ペルソナ3 ポータブル オリジナル・サウンドトラック"
+        ],
+        "albums": {
+          "ost-594-persona3-portable-original-soundtrack": "PERSONA3 PORTABLE Original Soundtrack"
+        }
       }
     ]
   },
@@ -6457,6 +6518,21 @@
         ],
         "albums": {
           "ost-587-dragon-ball-z-z2-original-soundtrack": "DRAGON BALL Z&Z2 Original soundtrack"
+        }
+      },
+      {
+        "name": "Persona 4: Dancing All Night",
+        "fa": "پرسونا ۴: رقص تمام‌شب",
+        "aliases": [
+          "Persona 4 Dancing All Night OST + Advanced CD Collector's Edition",
+          "Persona 4: Dancing All Night Original Soundtrack",
+          "Persona 4 Dancing All Night Advanced CD",
+          "P4D soundtrack",
+          "Persona 4 Dancing All Night OST",
+          "ペルソナ4 ダンシング・オールナイト オリジナル・サウンドトラック"
+        ],
+        "albums": {
+          "ost-592-persona4-dancing-all-night-original-soundtrack-advanced-cd-collector-s-edition": "Original Soundtrack"
         }
       }
     ]
